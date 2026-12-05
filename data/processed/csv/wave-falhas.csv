@@ -1,0 +1,12 @@
+﻿Falha;Nome;Situação no WAVE;Elementos apontados como erro;Alertas relacionados;Estado na matriz;Justificativa
+F1;Ausência de texto alternativo;Detecção completa;4 de 4;Nenhum;Detecção completa;Quantidade de erros igual à de imagens informativas sem texto alternativo.
+F2;Ausência de identificação do idioma;Detecção completa;4 de 4;Nenhum;Detecção completa;Um erro em cada uma das quatro páginas.
+F3;Contraste insuficiente de texto;Detecção completa;12 de 12;Nenhum;Detecção completa;Três erros de contraste em cada página, a mesma quantidade de textos catalogados.
+F4;Campos sem identificação acessível;Três erros e um alerta;3 de 4;Select missing label: 1;Detecção parcial;Três campos apontados como erro e um, o campo de seleção, só como alerta. Alertas não contam como detecção.
+F5;Elementos inacessíveis por teclado;Não sinalizada;0 de 6;Nenhum;Não sinalizada;Nenhum item sobre acesso por teclado.
+F6;Ausência de indicação visual de foco;Não sinalizada;0 de 19;Nenhum;Não sinalizada;Nenhum item sobre a indicação visual do foco.
+F7;Relações semânticas inadequadas nos títulos;Alerta geral de estrutura de títulos;0 de 15;No heading structure: 4;Alerta ou apontamento inconclusivo;O alerta é geral, um por página, e não identifica os títulos visuais.
+F8;Links com propósito insuficientemente identificado;Apontamento inconclusivo;0 de 3;Redundant link: 3;Alerta ou apontamento inconclusivo;O alerta indica links vizinhos com o mesmo destino, e não propósito insuficiente. Ele também aparece na versão acessível.
+F9;Ausência de mecanismo para ignorar blocos repetidos;Apontamento inconclusivo;0 de 4;No page regions: 4;Alerta ou apontamento inconclusivo;A ausência de regiões não comprova a ausência de um mecanismo para ignorar blocos.
+F10;Tabelas sem relações semânticas adequadas;Alerta associado a evidência estrutural complementar;0 de 1;Layout table: 1;Alerta ou apontamento inconclusivo;A tabela de dados foi tratada como tabela de layout. Na versão acessível, o WAVE reconheceu a tabela de dados, a legenda e os cabeçalhos.
+F11;Mensagens de status não anunciadas;Não sinalizada;0 de 1;Nenhum;Não sinalizada;Auditoria estática. A mensagem só aparece depois do envio do formulário.

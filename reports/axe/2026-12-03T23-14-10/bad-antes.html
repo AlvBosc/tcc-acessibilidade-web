@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>axe-core: Demonstração W3C (não acessível)</title>
+<style>
+body { margin: 0 auto; max-width: 75rem; padding: 1.5rem; color: #1f2d3d; font: 1rem/1.55 "Segoe UI", Arial, sans-serif; }
+h1, h2, h3, caption { color: #16324f; }
+.rolagem { overflow-x: auto; margin: 1rem 0 2rem; }
+table { border-collapse: collapse; width: 100%; }
+caption { padding: 0.5rem 0; font-weight: 700; text-align: left; }
+th, td { padding: 0.5rem; border: 1px solid #b9c9d8; text-align: left; vertical-align: top; }
+thead th { background: #1d4f80; color: #ffffff; }
+code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<h1>axe-core: Demonstração W3C (não acessível)</h1>
+<p>Endereço: https://www.w3.org/WAI/demos/bad/before/home.html</p>
+<p>Data: 2026-12-04T02:14:35.699Z. axe-core 4.14.1.</p>
+<p>Relatório gerado a partir do resultado do axe-core. Não é um relatório da extensão axe DevTools.</p>
+<div class="rolagem" role="region" tabindex="0" aria-label="Regras por categoria">
+<table>
+<caption>Regras por categoria</caption>
+<thead>
+<tr>
+<th scope="col">Categoria</th>
+<th scope="col">Regras</th>
+<th scope="col">Elementos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Violações (violations)</th>
+<td>5</td>
+<td>44</td>
+</tr>
+<tr>
+<th scope="row">Exigem revisão (incomplete)</th>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<th scope="row">Aprovadas (passes)</th>
+<td>13</td>
+<td>229</td>
+</tr>
+<tr>
+<th scope="row">Não aplicáveis (inapplicable)</th>
+<td>48</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Violações (violations)</h2>
+<h3>color-contrast (2 elementos)</h3>
+<p>Elements must meet minimum color contrast ratio thresholds. <a href="https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright">Documentação da regra color-contrast</a></p>
+<ul>
+<li>
+<p><code>tr[height=&quot;25px&quot;]:nth-child(2) &gt; td[bgcolor=&quot;#A9B8BF&quot;][width=&quot;150px&quot;] &gt; font[color=&quot;#41545D&quot;][size=&quot;2&quot;] &gt; b</code></p>
+<p>Fix any of the following:
+  Element has insufficient color contrast of 3.88 (foreground color: #41545d, background color: #a9b8bf, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1</p>
+</li>
+<li>
+<p><code>tr[height=&quot;25px&quot;]:nth-child(7) &gt; td[bgcolor=&quot;#A9B8BF&quot;][width=&quot;150px&quot;] &gt; font[color=&quot;#41545D&quot;][size=&quot;2&quot;] &gt; b</code></p>
+<p>Fix any of the following:
+  Element has insufficient color contrast of 3.88 (foreground color: #41545d, background color: #a9b8bf, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1</p>
+</li>
+</ul>
+<h3>html-has-lang (1 elementos)</h3>
+<p>&lt;html&gt; element must have a lang attribute. <a href="https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright">Documentação da regra html-has-lang</a></p>
+<ul>
+<li>
+<p><code>html</code></p>
+<p>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</p>
+</li>
+</ul>
+<h3>image-alt (33 elementos)</h3>
+<p>Images must have alternative text. <a href="https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright">Documentação da regra image-alt</a></p>
+<ul>
+<li>
+<p><code>img[src$=&quot;border_left_top.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;border_top.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;border_right_top.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;border_left.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;top_logo_next_end.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;top_weather.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;top_logo_next_start.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;mark.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>td[colspan=&quot;5&quot;][background=&quot;./img/marker2_w.gif&quot;][width=&quot;780px&quot;] &gt; img[src$=&quot;marker2_w.gif&quot;][width=&quot;78px&quot;][height=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>td[width=&quot;155px&quot;][background=&quot;./img/marker2_w.gif&quot;] &gt; img[src$=&quot;marker2_w.gif&quot;][width=&quot;78px&quot;][height=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[width=&quot;1&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[name=&quot;nav_home&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>tr[height=&quot;1px&quot;]:nth-child(3) &gt; td[width=&quot;154px&quot;][background=&quot;./img/marker2_w.gif&quot;] &gt; img[src$=&quot;marker2_w.gif&quot;][width=&quot;78px&quot;][height=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;nav_news.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>tr[height=&quot;1px&quot;]:nth-child(5) &gt; td[width=&quot;154px&quot;][background=&quot;./img/marker2_w.gif&quot;] &gt; img[src$=&quot;marker2_w.gif&quot;][width=&quot;78px&quot;][height=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[name=&quot;nav_facts&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>tr[height=&quot;1px&quot;]:nth-child(7) &gt; td[width=&quot;154px&quot;][background=&quot;./img/marker2_w.gif&quot;] &gt; img[src$=&quot;marker2_w.gif&quot;][width=&quot;78px&quot;][height=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;nav_survey.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>tr[height=&quot;1px&quot;]:nth-child(9) &gt; td[width=&quot;154px&quot;][background=&quot;./img/marker2_w.gif&quot;] &gt; img[src$=&quot;marker2_w.gif&quot;][width=&quot;78px&quot;][height=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>td[width=&quot;20px&quot;]:nth-child(2) &gt; img[src$=&quot;blank_5x5.gif&quot;][height=&quot;5px&quot;][width=&quot;20px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>.newsheadline:nth-child(1) &gt; img[src$=&quot;headline_middle.gif&quot;][width=&quot;23&quot;][height=&quot;24&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>.newsheadline:nth-child(2) &gt; img[src$=&quot;headline_middle.gif&quot;][width=&quot;23&quot;][height=&quot;24&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>.newsheadline:nth-child(3) &gt; img[src$=&quot;headline_middle.gif&quot;][width=&quot;23&quot;][height=&quot;24&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>td[width=&quot;20px&quot;]:nth-child(4) &gt; img[src$=&quot;blank_5x5.gif&quot;][height=&quot;5px&quot;][width=&quot;20px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;marker2_t.gif&quot;][height=&quot;30px&quot;][width=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>td[width=&quot;151px&quot;][background=&quot;./img/marker2_w.gif&quot;] &gt; img[src$=&quot;marker2_w.gif&quot;][width=&quot;78px&quot;][height=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;teaser_right1.jpg&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>td[background=&quot;./img/marker2_w.gif&quot;][width=&quot;150px&quot;] &gt; img[src$=&quot;marker2_w.gif&quot;][width=&quot;78px&quot;][height=&quot;1px&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;teaser_right2.jpg&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;border_right.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;border_bottom_left.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;border_bottom.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;border_bottom_right.gif&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+</ul>
+<h3>link-name (7 elementos)</h3>
+<p>Links must have discernible text. <a href="https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright">Documentação da regra link-name</a></p>
+<ul>
+<li>
+<p><code>#home &gt; a[onfocus=&quot;blur();&quot;]</code></p>
+<p>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</p>
+</li>
+<li>
+<p><code>#news &gt; a[onfocus=&quot;blur();&quot;]</code></p>
+<p>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</p>
+</li>
+<li>
+<p><code>#tickets &gt; a[onfocus=&quot;blur();&quot;]</code></p>
+<p>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</p>
+</li>
+<li>
+<p><code>#survey &gt; a[onfocus=&quot;blur();&quot;]</code></p>
+<p>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</p>
+</li>
+<li>
+<p><code>.story:nth-child(1) &gt; span &gt; a[href$=&quot;news.html&quot;][onfocus=&quot;blur();&quot;]</code></p>
+<p>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</p>
+</li>
+<li>
+<p><code>.story:nth-child(2) &gt; span &gt; a[href$=&quot;news.html&quot;][onfocus=&quot;blur();&quot;]</code></p>
+<p>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</p>
+</li>
+<li>
+<p><code>.story:nth-child(3) &gt; span &gt; a[href$=&quot;news.html&quot;][onfocus=&quot;blur();&quot;]</code></p>
+<p>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</p>
+</li>
+</ul>
+<h3>select-name (1 elementos)</h3>
+<p>Select element must have an accessible name. <a href="https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright">Documentação da regra select-name</a></p>
+<ul>
+<li>
+<p><code>select</code></p>
+<p>Fix any of the following:
+  Element does not have an implicit (wrapped) &lt;label&gt;
+  Element does not have an explicit &lt;label&gt;
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+</ul>
+<h2>Exigem revisão (incomplete)</h2>
+<h3>color-contrast (2 elementos)</h3>
+<p>Elements must meet minimum color contrast ratio thresholds. <a href="https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright">Documentação da regra color-contrast</a></p>
+<ul>
+<li>
+<p><code>.page.current</code></p>
+<p>Fix any of the following:
+  Element&#39;s background color could not be determined due to a background image</p>
+</li>
+<li>
+<p><code>.annotoggle</code></p>
+<p>Fix any of the following:
+  Element&#39;s background color could not be determined due to a background image</p>
+</li>
+</ul>
+</main>
+</body>
+</html>

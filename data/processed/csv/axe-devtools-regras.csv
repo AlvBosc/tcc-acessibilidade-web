@@ -1,0 +1,8 @@
+﻿Regra;Tipo de regra;Impacto;Critérios;Ocorrências no protótipo;Ocorrências no W3C;Páginas com a regra;Falhas experimentais sinalizadas
+color-contrast;Convencional;Sério;1.4.3;12;2;5;F3
+html-has-lang;Convencional;Sério;3.1.1;4;1;5;F2
+image-alt;Convencional;Crítico;1.1.1;4;33;3;F1
+link-name;Convencional;Sério;"2.4.4; 4.1.2";0;7;1;Nenhuma
+select-name;Convencional;Crítico;4.1.2;1;1;2;F4
+advanced/heading-markup;Avançada (IA);Sério;1.3.1;8;2;4;F7
+label;Convencional;Crítico;4.1.2;3;0;1;F4

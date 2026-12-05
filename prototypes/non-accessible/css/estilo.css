@@ -1,0 +1,18 @@
+/*
+ * VERSÃO NÃO ACESSÍVEL
+ * As regras abaixo contêm falhas propositais. Não corrigir.
+ */
+
+/* F3: contraste proposital abaixo de 4,5:1 entre texto e fundo */
+.texto-apoio {
+	color: #93a3b3;
+}
+
+.rodape__texto {
+	color: #5f7d9b;
+}
+
+/* F6: remoção proposital do indicador de foco, sem substituto */
+*:focus {
+	outline: none;
+}

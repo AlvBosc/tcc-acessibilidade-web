@@ -1,0 +1,112 @@
+{
+	"pagina": "prot-acessivel-contato",
+	"resumo": {
+		"errors": 0,
+		"contrastErrors": 0,
+		"alerts": 1,
+		"features": 6,
+		"structuralElements": 7,
+		"aria": 10
+	},
+	"aimScore": 10,
+	"detalhes": {
+		"errors": [],
+		"contrastErrors": [],
+		"alerts": [
+			{
+				"tipo": "Redundant link",
+				"quantidade": 1
+			}
+		],
+		"features": [
+			{
+				"tipo": "Null or empty alternative text",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Form label",
+				"quantidade": 4
+			},
+			{
+				"tipo": "Language",
+				"quantidade": 1
+			}
+		],
+		"structuralElements": [
+			{
+				"tipo": "Heading level 1",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Heading level 2",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Unordered list",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Header",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Navigation",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Main content",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Footer",
+				"quantidade": 1
+			}
+		],
+		"aria": [
+			{
+				"tipo": "ARIA",
+				"quantidade": 2
+			},
+			{
+				"tipo": "ARIA label",
+				"quantidade": 3
+			},
+			{
+				"tipo": "ARIA description",
+				"quantidade": 4
+			},
+			{
+				"tipo": "ARIA tabindex",
+				"quantidade": 1
+			}
+		]
+	},
+	"data": "2026-12-04",
+	"semDetalhamento": [],
+	"capturas": [
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-contatos-print-1.png",
+			"conteudo": "Resumo e AIM Score",
+			"gravadoEm": "2026-12-04T04:56:33Z",
+			"sha256": "50f8f592db3ea884e3ca483bbdd7ef897a5eb5a8451ed47a99e86468369dbbcb"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-contatos-print-2.png",
+			"conteudo": "Alerts e Features",
+			"gravadoEm": "2026-12-04T04:56:57Z",
+			"sha256": "b599f0430f68ad449b47034464818c4b641aca170fa807cb5c26a02cfa615dba"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-contatos-print-3.png",
+			"conteudo": "Structural Elements",
+			"gravadoEm": "2026-12-04T04:57:25Z",
+			"sha256": "6714f4cdd284cb7f27585c52f06a82fb8e07caabf11360b8814bb431973121ba"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-contatos-print-4.png",
+			"conteudo": "ARIA",
+			"gravadoEm": "2026-12-04T04:58:11Z",
+			"sha256": "4fa809cd6e3888b99bc88be838c302fbe89ef20da42e0c3be3cd23e116d06acf"
+		}
+	]
+}

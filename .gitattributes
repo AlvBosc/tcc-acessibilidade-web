@@ -1,0 +1,3 @@
+# Mantém os bytes dos relatórios e dos protótipos, sem conversão de quebras de linha.
+# Os resumos SHA-256 da coleta dependem disso.
+* -text

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="Cobertura das falhas F1 a F11 por ferramenta. Percentual das 11 falhas do catálogo experimental. Lighthouse: Cobertura estrita, 45,5%; Cobertura ampliada, 45,5%. WAVE: Cobertura estrita, 27,3%; Cobertura ampliada, 36,4%. axe-core: Cobertura estrita, 36,4%; Cobertura ampliada, 36,4%. axe DevTools: Cobertura estrita, 36,4%; Cobertura ampliada, 45,5%." font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2d3d">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="0" y="20" font-size="17" font-weight="700" fill="#16324f">Cobertura das falhas F1 a F11 por ferramenta</text>
+<text x="0" y="42" fill="#51616f">Percentual das 11 falhas do catálogo experimental</text>
+<rect x="240" y="57" width="12" height="12" rx="3" fill="#2a6fb5"/>
+<text x="258" y="68">Cobertura estrita</text>
+<rect x="430" y="57" width="12" height="12" rx="3" fill="#8a5a00"/>
+<text x="448" y="68">Cobertura ampliada</text>
+<text x="228" y="110" text-anchor="end">Lighthouse</text>
+<path fill="#2a6fb5" d="M240 86h191q4 0 4 4v10q0 4 -4 4h-191z"><title>Lighthouse, Cobertura estrita: 45,5%</title></path>
+<text x="443" y="100">45,5%</text>
+<path fill="#8a5a00" d="M240 106h191q4 0 4 4v10q0 4 -4 4h-191z"><title>Lighthouse, Cobertura ampliada: 45,5%</title></path>
+<text x="443" y="120">45,5%</text>
+<text x="228" y="170" text-anchor="end">WAVE</text>
+<path fill="#2a6fb5" d="M240 146h113q4 0 4 4v10q0 4 -4 4h-113z"><title>WAVE, Cobertura estrita: 27,3%</title></path>
+<text x="365" y="160">27,3%</text>
+<path fill="#8a5a00" d="M240 166h152q4 0 4 4v10q0 4 -4 4h-152z"><title>WAVE, Cobertura ampliada: 36,4%</title></path>
+<text x="404" y="180">36,4%</text>
+<text x="228" y="230" text-anchor="end">axe-core</text>
+<path fill="#2a6fb5" d="M240 206h152q4 0 4 4v10q0 4 -4 4h-152z"><title>axe-core, Cobertura estrita: 36,4%</title></path>
+<text x="404" y="220">36,4%</text>
+<path fill="#8a5a00" d="M240 226h152q4 0 4 4v10q0 4 -4 4h-152z"><title>axe-core, Cobertura ampliada: 36,4%</title></path>
+<text x="404" y="240">36,4%</text>
+<text x="228" y="290" text-anchor="end">axe DevTools</text>
+<path fill="#2a6fb5" d="M240 266h152q4 0 4 4v10q0 4 -4 4h-152z"><title>axe DevTools, Cobertura estrita: 36,4%</title></path>
+<text x="404" y="280">36,4%</text>
+<path fill="#8a5a00" d="M240 286h191q4 0 4 4v10q0 4 -4 4h-191z"><title>axe DevTools, Cobertura ampliada: 45,5%</title></path>
+<text x="443" y="300">45,5%</text>
+<path d="M240 80V318" stroke="#8fa0b0"/>
+</svg>

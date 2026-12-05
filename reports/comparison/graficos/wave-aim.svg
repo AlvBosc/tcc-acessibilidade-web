@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" aria-label="AIM Score no WAVE. Escala de 1 a 10, própria da ferramenta e sem equivalência com o Lighthouse. Demonstração W3C: Versão não acessível, 3,2; Versão acessível, 9,8. Protótipo – Início: Versão não acessível, 6,4; Versão acessível, 10,0. Protótipo – Sobre: Versão não acessível, 6,3; Versão acessível, 10,0. Protótipo – Dados: Versão não acessível, 7,5; Versão acessível, 10,0. Protótipo – Contato: Versão não acessível, 6,3; Versão acessível, 10,0." font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2d3d">
+<rect width="760" height="390" fill="#ffffff"/>
+<text x="0" y="20" font-size="17" font-weight="700" fill="#16324f">AIM Score no WAVE</text>
+<text x="0" y="42" fill="#51616f">Escala de 1 a 10, própria da ferramenta e sem equivalência com o Lighthouse</text>
+<rect x="240" y="57" width="12" height="12" rx="3" fill="#c2571a"/>
+<text x="258" y="68">Versão não acessível</text>
+<rect x="430" y="57" width="12" height="12" rx="3" fill="#2a6fb5"/>
+<text x="448" y="68">Versão acessível</text>
+<text x="228" y="110" text-anchor="end">Demonstração W3C</text>
+<path fill="#c2571a" d="M240 86h134q4 0 4 4v10q0 4 -4 4h-134z"><title>Demonstração W3C, Versão não acessível: 3,2</title></path>
+<text x="386" y="100">3,2</text>
+<path fill="#2a6fb5" d="M240 106h417q4 0 4 4v10q0 4 -4 4h-417z"><title>Demonstração W3C, Versão acessível: 9,8</title></path>
+<text x="669" y="120">9,8</text>
+<text x="228" y="170" text-anchor="end">Protótipo – Início</text>
+<path fill="#c2571a" d="M240 146h271q4 0 4 4v10q0 4 -4 4h-271z"><title>Protótipo – Início, Versão não acessível: 6,4</title></path>
+<text x="523" y="160">6,4</text>
+<path fill="#2a6fb5" d="M240 166h426q4 0 4 4v10q0 4 -4 4h-426z"><title>Protótipo – Início, Versão acessível: 10,0</title></path>
+<text x="678" y="180">10,0</text>
+<text x="228" y="230" text-anchor="end">Protótipo – Sobre</text>
+<path fill="#c2571a" d="M240 206h267q4 0 4 4v10q0 4 -4 4h-267z"><title>Protótipo – Sobre, Versão não acessível: 6,3</title></path>
+<text x="519" y="220">6,3</text>
+<path fill="#2a6fb5" d="M240 226h426q4 0 4 4v10q0 4 -4 4h-426z"><title>Protótipo – Sobre, Versão acessível: 10,0</title></path>
+<text x="678" y="240">10,0</text>
+<text x="228" y="290" text-anchor="end">Protótipo – Dados</text>
+<path fill="#c2571a" d="M240 266h319q4 0 4 4v10q0 4 -4 4h-319z"><title>Protótipo – Dados, Versão não acessível: 7,5</title></path>
+<text x="571" y="280">7,5</text>
+<path fill="#2a6fb5" d="M240 286h426q4 0 4 4v10q0 4 -4 4h-426z"><title>Protótipo – Dados, Versão acessível: 10,0</title></path>
+<text x="678" y="300">10,0</text>
+<text x="228" y="350" text-anchor="end">Protótipo – Contato</text>
+<path fill="#c2571a" d="M240 326h267q4 0 4 4v10q0 4 -4 4h-267z"><title>Protótipo – Contato, Versão não acessível: 6,3</title></path>
+<text x="519" y="340">6,3</text>
+<path fill="#2a6fb5" d="M240 346h426q4 0 4 4v10q0 4 -4 4h-426z"><title>Protótipo – Contato, Versão acessível: 10,0</title></path>
+<text x="678" y="360">10,0</text>
+<path d="M240 80V378" stroke="#8fa0b0"/>
+</svg>

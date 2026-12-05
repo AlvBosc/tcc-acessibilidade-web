@@ -1,0 +1,5 @@
+﻿Ferramenta;Detecções completas;Detecções parciais;Só alerta ou inconclusivas;Não sinalizadas;Total de falhas;Cobertura estrita (principal);Cobertura ampliada (complementar)
+Lighthouse;5;0;1;5;11;45,5%;45,5%
+WAVE;3;1;4;3;11;27,3%;36,4%
+axe-core;4;0;1;6;11;36,4%;36,4%
+axe DevTools;4;1;0;6;11;36,4%;45,5%

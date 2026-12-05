@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>axe-core: Protótipo não acessível – Início</title>
+<style>
+body { margin: 0 auto; max-width: 75rem; padding: 1.5rem; color: #1f2d3d; font: 1rem/1.55 "Segoe UI", Arial, sans-serif; }
+h1, h2, h3, caption { color: #16324f; }
+.rolagem { overflow-x: auto; margin: 1rem 0 2rem; }
+table { border-collapse: collapse; width: 100%; }
+caption { padding: 0.5rem 0; font-weight: 700; text-align: left; }
+th, td { padding: 0.5rem; border: 1px solid #b9c9d8; text-align: left; vertical-align: top; }
+thead th { background: #1d4f80; color: #ffffff; }
+code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<h1>axe-core: Protótipo não acessível – Início</h1>
+<p>Endereço: http://127.0.0.1:4173/prototypes/non-accessible/index.html</p>
+<p>Data: 2026-12-03T00:35:34.727Z. axe-core 4.14.1.</p>
+<p>Relatório gerado a partir do resultado do axe-core. Não é um relatório da extensão axe DevTools.</p>
+<div class="rolagem" role="region" tabindex="0" aria-label="Regras por categoria">
+<table>
+<caption>Regras por categoria</caption>
+<thead>
+<tr>
+<th scope="col">Categoria</th>
+<th scope="col">Regras</th>
+<th scope="col">Elementos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Violações (violations)</th>
+<td>3</td>
+<td>6</td>
+</tr>
+<tr>
+<th scope="row">Exigem revisão (incomplete)</th>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<th scope="row">Aprovadas (passes)</th>
+<td>7</td>
+<td>31</td>
+</tr>
+<tr>
+<th scope="row">Não aplicáveis (inapplicable)</th>
+<td>54</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Violações (violations)</h2>
+<h3>color-contrast (3 elementos)</h3>
+<p>Elements must meet minimum color contrast ratio thresholds. <a href="https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright">Documentação da regra color-contrast</a></p>
+<ul>
+<li>
+<p><code>.texto-apoio</code></p>
+<p>Fix any of the following:
+  Element has insufficient color contrast of 2.31 (foreground color: #93a3b3, background color: #edf3f9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1</p>
+</li>
+<li>
+<p><code>.rodape__texto:nth-child(1)</code></p>
+<p>Fix any of the following:
+  Element has insufficient color contrast of 3.05 (foreground color: #5f7d9b, background color: #16324f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1</p>
+</li>
+<li>
+<p><code>.rodape__texto:nth-child(2)</code></p>
+<p>Fix any of the following:
+  Element has insufficient color contrast of 3.05 (foreground color: #5f7d9b, background color: #16324f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1</p>
+</li>
+</ul>
+<h3>html-has-lang (1 elementos)</h3>
+<p>&lt;html&gt; element must have a lang attribute. <a href="https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright">Documentação da regra html-has-lang</a></p>
+<ul>
+<li>
+<p><code>html</code></p>
+<p>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</p>
+</li>
+</ul>
+<h3>image-alt (2 elementos)</h3>
+<p>Images must have alternative text. <a href="https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright">Documentação da regra image-alt</a></p>
+<ul>
+<li>
+<p><code>.secao--destaque.secao:nth-child(1) &gt; .container &gt; .colunas &gt; .ilustracao[width=&quot;640&quot;][height=&quot;400&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+<li>
+<p><code>img[src$=&quot;entrada.svg&quot;]</code></p>
+<p>Fix any of the following:
+  Element does not have an alt attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</p>
+</li>
+</ul>
+<h2>Exigem revisão (incomplete)</h2>
+<h3>bypass (1 elementos)</h3>
+<p>Page must have means to bypass repeated blocks. <a href="https://dequeuniversity.com/rules/axe/4.14/bypass?application=playwright">Documentação da regra bypass</a></p>
+<ul>
+<li>
+<p><code>html</code></p>
+<p>Fix any of the following:
+  No valid skip link found
+  Page does not have a heading
+  Page does not have a landmark region</p>
+</li>
+</ul>
+</main>
+</body>
+</html>

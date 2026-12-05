@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+	<rect width="640" height="400" fill="#e4ecf4"/>
+	<rect y="310" width="640" height="90" fill="#c3cfda"/>
+	<!-- Painel de senhas na parede -->
+	<rect x="230" y="50" width="180" height="90" rx="8" fill="#16324f"/>
+	<path d="M262 78h26v17h-26v18h26M308 78h26v35h-26zM354 78h26v17h-26v18h26v-18" stroke="#9cc4ea" stroke-width="7" fill="none"/>
+	<!-- Fileira de quatro cadeiras azuis vazias -->
+	<g fill="#1d4f80">
+		<rect x="90" y="200" width="80" height="80" rx="8"/>
+		<rect x="200" y="200" width="80" height="80" rx="8"/>
+		<rect x="310" y="200" width="80" height="80" rx="8"/>
+		<rect x="420" y="200" width="80" height="80" rx="8"/>
+	</g>
+	<g fill="#2f6ba6">
+		<rect x="84" y="276" width="92" height="20" rx="6"/>
+		<rect x="194" y="276" width="92" height="20" rx="6"/>
+		<rect x="304" y="276" width="92" height="20" rx="6"/>
+		<rect x="414" y="276" width="92" height="20" rx="6"/>
+	</g>
+	<path d="M100 296v50M160 296v50M210 296v50M270 296v50M320 296v50M380 296v50M430 296v50M490 296v50" stroke="#5a6b7b" stroke-width="7"/>
+	<!-- Vaso com planta -->
+	<path d="M545 300h60l-8 50h-44z" fill="#a8643c"/>
+	<path d="M575 300c-34-30-34-70-20-94 18 22 22 56 20 94zM575 300c34-30 36-60 24-84-20 20-26 50-24 84z" fill="#5c8f6b"/>
+</svg>

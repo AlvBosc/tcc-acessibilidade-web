@@ -1,0 +1,5 @@
+﻿Ferramenta;Unidade contada;Cinco páginas não acessíveis;Cinco páginas acessíveis;Redução;Cobertura estrita (principal);Cobertura ampliada (complementar);Falhas detectadas;Falhas em parte;Falhas só com alerta
+Lighthouse;Auditorias reprovadas (WCAG 2.1 A/AA);18;0;100,0%;45,5%;45,5%;"F1; F2; F3; F4; F10";Nenhuma;F9
+axe-core;Elementos afetados;68;0;100,0%;36,4%;36,4%;"F1; F2; F3; F4";Nenhuma;F9
+axe DevTools;Ocorrências (Total Issues);78;0;100,0%;36,4%;45,5%;"F1; F2; F3; F4";F7;Nenhuma
+WAVE;Errors + Contrast Errors;62;0;100,0%;27,3%;36,4%;"F1; F2; F3";F4;"F7; F8; F9; F10"

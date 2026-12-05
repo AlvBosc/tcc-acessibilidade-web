@@ -1,0 +1,12 @@
+﻿Falha;Nome;Critério;Lighthouse;WAVE;axe-core;axe DevTools
+F1;Ausência de texto alternativo;1.1.1;Detecção completa (4/4 elementos);Detecção completa (4/4 elementos);Detecção completa (4/4 elementos);Detecção completa (4/4 elementos)
+F2;Ausência de identificação do idioma;3.1.1;Detecção completa (4/4 elementos);Detecção completa (4/4 elementos);Detecção completa (4/4 elementos);Detecção completa (4/4 elementos)
+F3;Contraste insuficiente de texto;1.4.3;Detecção completa (12/12 elementos);Detecção completa (12/12 elementos);Detecção completa (12/12 elementos);Detecção completa (12/12 elementos)
+F4;Campos sem identificação acessível;4.1.2;Detecção completa (4/4 elementos);Detecção parcial (3/4 elementos, 1 em alerta);Detecção completa (4/4 elementos);Detecção completa (4/4 elementos)
+F5;Elementos inacessíveis por teclado;2.1.1;Não sinalizada (0/6 elementos);Não sinalizada (0/6 elementos);Não sinalizada (0/6 elementos);Não sinalizada (0/6 elementos)
+F6;Ausência de indicação visual de foco;2.4.7;Não sinalizada (0/19 elementos);Não sinalizada (0/19 elementos);Não sinalizada (0/19 elementos);Não sinalizada (0/19 elementos)
+F7;Relações semânticas inadequadas nos títulos;1.3.1;Não sinalizada (0/15 elementos);Alerta ou apontamento inconclusivo (0/15 elementos);Não sinalizada (0/15 elementos);Detecção parcial (8/15 elementos)
+F8;Links com propósito insuficientemente identificado;2.4.4;Não sinalizada (0/3 elementos);Alerta ou apontamento inconclusivo (0/3 elementos);Não sinalizada (0/3 elementos);Não sinalizada (0/3 elementos)
+F9;Ausência de mecanismo para ignorar blocos repetidos;2.4.1;Alerta ou apontamento inconclusivo (0/4 elementos);Alerta ou apontamento inconclusivo (0/4 elementos);Alerta ou apontamento inconclusivo (0/4 elementos);Não sinalizada (0/4 elementos)
+F10;Tabelas sem relações semânticas adequadas;1.3.1;Detecção completa (1/1 elementos);Alerta ou apontamento inconclusivo (0/1 elementos);Não sinalizada (0/1 elementos);Não sinalizada (0/1 elementos)
+F11;Mensagens de status não anunciadas;4.1.3;Não sinalizada (0/1 elementos);Não sinalizada (0/1 elementos);Não sinalizada (0/1 elementos);Não sinalizada (0/1 elementos)

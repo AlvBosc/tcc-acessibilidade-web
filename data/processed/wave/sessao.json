@@ -1,0 +1,163 @@
+{
+	"sessao": "2026-12-04",
+	"ferramenta": "WAVE",
+	"modo": "Extensão do navegador operada pelo pesquisador. Valores transcritos das capturas, sem nova análise.",
+	"coleta": {
+		"data": "2026-12-04",
+		"periodo": "Madrugada, no horário de Brasília",
+		"horarios": "As capturas não mostram data nem hora. O campo gravadoEm é o horário, em UTC, em que cada arquivo foi gravado no computador, e não o horário da análise."
+	},
+	"naoInformado": [
+		"versão da extensão",
+		"versão do navegador",
+		"dimensões da janela",
+		"endereço da página",
+		"seletores dos elementos",
+		"horário da análise"
+	],
+	"origem": {
+		"arquivo": "reports/wave/resultados-wave.json",
+		"sha256": "88ef4367516d4401734d5e81acc9ffc8c4b94f6502ed9b7e1c8f8a8a2053b061"
+	},
+	"importadoEm": "2026-12-04T05:39:50.748Z",
+	"ambiente": {
+		"hashPrototipos": "05e7438907832ff68bca6acb1aa7a708c08b5177b54d7eb68f26a99d3990dda5"
+	},
+	"execucoes": [
+		{
+			"pagina": "bad-antes",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/bad-antes.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {}
+		},
+		{
+			"pagina": "bad-depois",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/bad-depois.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {}
+		},
+		{
+			"pagina": "prot-nao-acessivel-index",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/prot-nao-acessivel-index.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {
+				"F1": 2,
+				"F2": 1,
+				"F3": 3,
+				"F5": 2,
+				"F6": 6,
+				"F7": 5,
+				"F8": 2,
+				"F9": 1
+			}
+		},
+		{
+			"pagina": "prot-nao-acessivel-sobre",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/prot-nao-acessivel-sobre.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {
+				"F1": 2,
+				"F2": 1,
+				"F3": 3,
+				"F5": 1,
+				"F6": 5,
+				"F7": 6,
+				"F8": 1,
+				"F9": 1
+			}
+		},
+		{
+			"pagina": "prot-nao-acessivel-dados",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/prot-nao-acessivel-dados.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {
+				"F2": 1,
+				"F3": 3,
+				"F5": 1,
+				"F6": 4,
+				"F7": 2,
+				"F9": 1,
+				"F10": 1
+			}
+		},
+		{
+			"pagina": "prot-nao-acessivel-contato",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/prot-nao-acessivel-contato.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {
+				"F2": 1,
+				"F3": 3,
+				"F4": 4,
+				"F5": 2,
+				"F6": 4,
+				"F7": 2,
+				"F9": 1,
+				"F11": 1
+			}
+		},
+		{
+			"pagina": "prot-acessivel-index",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/prot-acessivel-index.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {}
+		},
+		{
+			"pagina": "prot-acessivel-sobre",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/prot-acessivel-sobre.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {}
+		},
+		{
+			"pagina": "prot-acessivel-dados",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/prot-acessivel-dados.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {}
+		},
+		{
+			"pagina": "prot-acessivel-contato",
+			"execucao": 1,
+			"dataHora": "2026-12-04",
+			"versaoFerramenta": null,
+			"arquivoJson": "data/processed/wave/prot-acessivel-contato.json",
+			"valida": true,
+			"motivo": null,
+			"elementosPorFalha": {}
+		}
+	]
+}

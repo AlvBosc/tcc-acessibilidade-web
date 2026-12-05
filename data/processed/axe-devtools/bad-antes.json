@@ -1,0 +1,4238 @@
+{
+	"url": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+	"extensionVersion": "4.141.0",
+	"axeVersion": "4.13.0",
+	"standard": "WCAG 2.1 AA",
+	"testingStartDate": "2026-12-04T01:52:17.030Z",
+	"testingEndDate": "2026-12-04T01:52:17.030Z",
+	"bestPracticesEnabled": false,
+	"experimentalEnabled": false,
+	"issueSummary": {
+		"critical": 34,
+		"serious": 12,
+		"moderate": 0,
+		"minor": 0,
+		"bestPractices": 0,
+		"needsReview": 0
+	},
+	"remainingTestingSummary": {
+		"run": false
+	},
+	"igtSummary": [],
+	"failedRules": [
+		{
+			"name": "color-contrast",
+			"count": 2,
+			"mode": "automated"
+		},
+		{
+			"name": "html-has-lang",
+			"count": 1,
+			"mode": "automated"
+		},
+		{
+			"name": "image-alt",
+			"count": 33,
+			"mode": "automated"
+		},
+		{
+			"name": "link-name",
+			"count": 7,
+			"mode": "automated"
+		},
+		{
+			"name": "select-name",
+			"count": 1,
+			"mode": "automated"
+		},
+		{
+			"name": "advanced/heading-markup",
+			"count": 2,
+			"mode": "automated"
+		}
+	],
+	"needsReview": [],
+	"source": {
+		"productName": "axe-devtools-html",
+		"productVersion": "4.141.0",
+		"productComponentName": "extension-chrome"
+	},
+	"testDetails": {
+		"testId": "",
+		"testName": "",
+		"axeVersion": "4.13.0",
+		"engine": "axe-core",
+		"standard": "WCAG 2.1 AA",
+		"createdBy": "[removido]",
+		"startDate": "2026-12-04T01:52:17.030Z",
+		"endDate": "2026-12-04T01:52:17.030Z",
+		"bestPracticesEnabled": false,
+		"experimentalEnabled": false,
+		"integrationTestId": null
+	},
+	"allIssues": [
+		{
+			"issueId": null,
+			"ruleId": "color-contrast",
+			"description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+			"help": "Elements must meet minimum color contrast ratio thresholds",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"tr[height=\"25px\"]:nth-child(2) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"] > font[color=\"#41545D\"][size=\"2\"] > b"
+			],
+			"summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.88 (foreground color: #41545d, background color: #a9b8bf, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1",
+			"source": "<b>Free Penguins</b>",
+			"tags": [
+				"cat.color",
+				"wcag2aa",
+				"wcag143",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.4.3",
+				"ACT",
+				"RGAAv4",
+				"RGAA-3.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"83f3b66d5c9aa401f1e9c6a84e8bc004ecaf87e5ed5a5737e1c6067b15a435b7"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "color-contrast",
+						"data": {
+							"fgColor": "#41545d",
+							"bgColor": "#a9b8bf",
+							"contrastRatio": 3.88,
+							"fontSize": "9.8pt (13px)",
+							"fontWeight": "bold",
+							"messageKey": null,
+							"expectedContrastRatio": "4.5:1"
+						},
+						"impact": "serious",
+						"message": "Element has insufficient color contrast of 3.88 (foreground color: #41545d, background color: #a9b8bf, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1",
+						"relatedNodes": [
+							{
+								"html": "<td width=\"150px\" bgcolor=\"#A9B8BF\"><font color=\"#41545D\" face=\"Verdana\" size=\"2\">&nbsp;<b>Free Penguins</b></font></td>",
+								"target": [
+									"tr[height=\"25px\"]:nth-child(2) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"]"
+								],
+								"advanced": {
+									"visibleBoundingRect": {
+										"x": 676,
+										"y": 354.671875,
+										"width": 150,
+										"height": 25
+									},
+									"clippingRect": {
+										"x": 0,
+										"y": 0,
+										"width": 887,
+										"height": 1279
+									},
+									"windowCoordinate": {
+										"x": 0,
+										"y": 0
+									}
+								}
+							}
+						]
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": [
+				{
+					"selector": [
+						"tr[height=\"25px\"]:nth-child(2) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"]"
+					],
+					"source": "<td width=\"150px\" bgcolor=\"#A9B8BF\"><font color=\"#41545D\" face=\"Verdana\" size=\"2\">&nbsp;<b>Free Penguins</b></font></td>"
+				}
+			]
+		},
+		{
+			"issueId": null,
+			"ruleId": "color-contrast",
+			"description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+			"help": "Elements must meet minimum color contrast ratio thresholds",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"tr[height=\"25px\"]:nth-child(7) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"] > font[color=\"#41545D\"][size=\"2\"] > b"
+			],
+			"summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.88 (foreground color: #41545d, background color: #a9b8bf, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1",
+			"source": "<b>More City Parks</b>",
+			"tags": [
+				"cat.color",
+				"wcag2aa",
+				"wcag143",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.4.3",
+				"ACT",
+				"RGAAv4",
+				"RGAA-3.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"a4bf77e5ead967c2c12b21adb11b08d73815d12e047a6e7107529b901996eb7a"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "color-contrast",
+						"data": {
+							"fgColor": "#41545d",
+							"bgColor": "#a9b8bf",
+							"contrastRatio": 3.88,
+							"fontSize": "9.8pt (13px)",
+							"fontWeight": "bold",
+							"messageKey": null,
+							"expectedContrastRatio": "4.5:1"
+						},
+						"impact": "serious",
+						"message": "Element has insufficient color contrast of 3.88 (foreground color: #41545d, background color: #a9b8bf, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1",
+						"relatedNodes": [
+							{
+								"html": "<td width=\"150px\" bgcolor=\"#A9B8BF\"><font color=\"#41545D\" face=\"Verdana\" size=\"2\">&nbsp;<b>More City Parks</b></font></td>",
+								"target": [
+									"tr[height=\"25px\"]:nth-child(7) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"]"
+								],
+								"advanced": {
+									"visibleBoundingRect": {
+										"x": 676,
+										"y": 636.671875,
+										"width": 150,
+										"height": 25
+									},
+									"clippingRect": {
+										"x": 0,
+										"y": 0,
+										"width": 887,
+										"height": 1279
+									},
+									"windowCoordinate": {
+										"x": 0,
+										"y": 0
+									}
+								}
+							}
+						]
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": [
+				{
+					"selector": [
+						"tr[height=\"25px\"]:nth-child(7) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"]"
+					],
+					"source": "<td width=\"150px\" bgcolor=\"#A9B8BF\"><font color=\"#41545D\" face=\"Verdana\" size=\"2\">&nbsp;<b>More City Parks</b></font></td>"
+				}
+			]
+		},
+		{
+			"issueId": null,
+			"ruleId": "html-has-lang",
+			"description": "Ensure every HTML document has a lang attribute",
+			"help": "<html> element must have a lang attribute",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"html"
+			],
+			"summary": "Fix any of the following:\\n  The <html> element does not have a lang attribute",
+			"source": "<html>",
+			"tags": [
+				"cat.language",
+				"wcag2a",
+				"wcag311",
+				"TTv5",
+				"TT11.a",
+				"EN-301-549",
+				"EN-9.3.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-8.3.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"40af9617813c81434194b9b7e41b7c7b1b41dd1e383f37e2f04d31e6f881fa47"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-lang",
+						"data": {
+							"messageKey": "noLang"
+						},
+						"impact": "serious",
+						"message": "The <html> element does not have a lang attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"border_left_top.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/border_left_top.gif\" width=\"10px\" height=\"10px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"bfc8d7f171a6c05a04c4a9f1ea17473af979b9fdcaa4c7887e64c193736b1887"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"border_top.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/border_top.gif\" height=\"10px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"38d96d32402d4a0793f174f697e4536b32b4b276e5df8fa33aae7adf8ea57200"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"border_right_top.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/border_right_top.gif\" width=\"10px\" height=\"10px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"bbcafd599f7c5a6059b29ef88930df25d8114dc3052fde3925d3c9ff6e455ca2"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"border_left.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/border_left.gif\" width=\"10px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"c4556895fbd6372da8675820121201c92f268b8befae9e110503fa97b2f6d89f"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"top_logo_next_end.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/top_logo_next_end.gif\" width=\"24px\" height=\"86px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"b4670e4cf3dd9bd919484b5dd1a2262839b973936e5735c1dd13574279a70eaa"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"top_weather.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/top_weather.gif\" width=\"128px\" height=\"86px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"728f78e18b908e471520d0f3b8ac0a5c821f50db6b6b2a59ccd4104eb3b92d9b"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"top_logo_next_start.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/top_logo_next_start.gif\" width=\"22px\" height=\"86px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"034c67efee91a25008b31e7163eff37be294747c7ddad64908216ef2280e0ae4"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"mark.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/mark.gif\" width=\"158px\" height=\"7px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"daede895abe515c69b5102512b015e8f7d79c2adedb81fea8dcb99d0d2ab0c4c"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"td[colspan=\"5\"][background=\"./img/marker2_w.gif\"][width=\"780px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\".img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"9f712477f1390761b2afd4e3057b23db009f67bc46141a26ea538a3575f55511"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"td[width=\"155px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"3ff2b7d666458ae5a0044bcd4218177560401b9f1603fc2fdd45d6bcee40fb73"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[width=\"1\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_t.gif\" width=\"1\" height=\"30px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"ad302ef47991d9e6fb1408f98a56834e4e3ae07fc4eb7f79ca2e3c9ec45763ef"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[name=\"nav_home\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\" hspace=\"15\" border=\"0px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"0faa31dc4334be6e8020565bbe7aa53ba274bc222f2c0fafb5cb49c496c86253"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"tr[height=\"1px\"]:nth-child(3) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"fe2e99dc9a7bb0580b5740bfb612b6c9a371b9b84dbbe5afcc7c58234716712d"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"nav_news.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\" hspace=\"12\" border=\"0px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"b62c0956f1fe306daa567e9bce5f98dca2ab94a6de0d264d86aa68cba6b756de"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"tr[height=\"1px\"]:nth-child(5) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"b34b1cfea8a7e02592538bf41214d2dd66eda9ed6cbee5a32f80538df2f3ca3a"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[name=\"nav_facts\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\" hspace=\"9\" border=\"0px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"ea2048936f88de70c20d1adc18ea6c941bcc589229133c4f8bc8ac9c34d69cc0"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"tr[height=\"1px\"]:nth-child(7) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"7b24b20e73b8f36e24e29f702e34262160f8787a0af316459d7d10bc96150900"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"nav_survey.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\" hspace=\"8\" border=\"0px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"ae6a2b764b16cdb796be8c986da48cef55e125d26803bd88953d4acc529b48e1"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"tr[height=\"1px\"]:nth-child(9) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"e8d942df24a602132f01689cb46ff6d9e09e4d7b89cbbadbdf79bf225edc5ba7"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"td[width=\"20px\"]:nth-child(2) > img[src$=\"blank_5x5.gif\"][height=\"5px\"][width=\"20px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/blank_5x5.gif\" width=\"20px\" height=\"5px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"1d5a17beef20ee20dcca1c07cd2497c9aa83f004ee0b595f1203007590a767cd"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".newsheadline:nth-child(1) > img[src$=\"headline_middle.gif\"][width=\"23\"][height=\"24\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/headline_middle.gif\" width=\"23\" height=\"24\" align=\"absmiddle\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"0a654261ffcf0884a8dadf8f3dbb20ba19e7f62f256aeca844136be755fe1b79"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".newsheadline:nth-child(2) > img[src$=\"headline_middle.gif\"][width=\"23\"][height=\"24\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/headline_middle.gif\" width=\"23\" height=\"24\" align=\"absmiddle\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"01af3ad4e6e5b838473b9e8d8353a305957503cc3cde4c05829ac55757aef8e9"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".newsheadline:nth-child(3) > img[src$=\"headline_middle.gif\"][width=\"23\"][height=\"24\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/headline_middle.gif\" width=\"23\" height=\"24\" align=\"absmiddle\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"ccbf63d7596b9a340403341cb052ccf092e2e9c76edf93e10b3a20deff56f8b3"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"td[width=\"20px\"]:nth-child(4) > img[src$=\"blank_5x5.gif\"][height=\"5px\"][width=\"20px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/blank_5x5.gif\" width=\"20px\" height=\"5px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"97ae2101afc7cdedcb73d8d403c7b01b724c342e2a2d73a3a93c5fd67bbe08f1"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"marker2_t.gif\"][height=\"30px\"][width=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_t.gif\" width=\"1px\" height=\"30px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"9e734ec61659539db8305abb9ef61ea7dc8ae7f11abb92e4d0f8fb584b0645d3"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"td[width=\"151px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"6c6d2c76d837cda7c504adc0e4e84132e541fb5ced8957157051f4a5a454b249"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"teaser_right1.jpg\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/teaser_right1.jpg\" width=\"150px\" height=\"106px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"04106a84f5c9dc5dbf8fc2cc3439f0d70aa69c66aac6b74d0562d4c09f0d8dc3"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"td[background=\"./img/marker2_w.gif\"][width=\"150px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"15a464f0cabbe7f5f9269a15fd2486b5b2586200f96435ceea64a8c39c704dfa"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"teaser_right2.jpg\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/teaser_right2.jpg\" width=\"150px\" height=\"154px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"5dfbbb9e072806a744662d0cd89d1f36872b0ce205788514d379891a85e69546"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"border_right.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/border_right.gif\" width=\"10px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"5a100fbdcb74efa8c03ef890e5d7347219dc5cfc79d49cf8f20cf14d956747fc"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"border_bottom_left.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/border_bottom_left.gif\" width=\"10px\" height=\"10px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"a87bb778ae426f5332c0ffca26406755bc4f94e58742bdd56645fd1093ac24bb"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"border_bottom.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/border_bottom.gif\" height=\"10px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"aebf297cd274430e6ade6011ce11072517da808da93d291343d38e5493435f8b"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"border_bottom_right.gif\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img src=\"./img/border_bottom_right.gif\" width=\"10px\" height=\"10px\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"f32b2681d320ca9647cfd20d2cd835161c5ff76f4571bec081bf7301e8844462"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "link-name",
+			"description": "Ensure links have discernible text",
+			"help": "Links must have discernible text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"#home > a[onfocus=\"blur();\"]"
+			],
+			"summary": "Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute",
+			"source": "<a href=\"javascript:location.href='home.html';\" onfocus=\"blur();\"><img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\" hspace=\"15\" border=\"0px\"></a>",
+			"tags": [
+				"cat.name-role-value",
+				"wcag2a",
+				"wcag244",
+				"wcag412",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT6.a",
+				"EN-301-549",
+				"EN-9.2.4.4",
+				"EN-9.4.1.2",
+				"ACT",
+				"RGAAv4",
+				"RGAA-6.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"13204c3e9748a5840c7445c214dc52f6389d692a4c1421b3c0ecfe9620eadab9"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-visible-text",
+						"data": null,
+						"impact": "serious",
+						"message": "Element does not have text that is visible to screen readers",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "serious",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": [
+					{
+						"id": "focusable-no-name",
+						"data": null,
+						"impact": "serious",
+						"message": "Element is in tab order and does not have accessible text",
+						"relatedNodes": []
+					}
+				]
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "link-name",
+			"description": "Ensure links have discernible text",
+			"help": "Links must have discernible text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"#news > a[onfocus=\"blur();\"]"
+			],
+			"summary": "Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute",
+			"source": "<a href=\"javascript:location.href='news.html';\" onfocus=\"blur();\"><img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\" hspace=\"12\" border=\"0px\"></a>",
+			"tags": [
+				"cat.name-role-value",
+				"wcag2a",
+				"wcag244",
+				"wcag412",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT6.a",
+				"EN-301-549",
+				"EN-9.2.4.4",
+				"EN-9.4.1.2",
+				"ACT",
+				"RGAAv4",
+				"RGAA-6.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"851d0733ecbf9b17dff16841665d117d24bb54c89553f213395f5a9de98cca1f"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-visible-text",
+						"data": null,
+						"impact": "serious",
+						"message": "Element does not have text that is visible to screen readers",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "serious",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": [
+					{
+						"id": "focusable-no-name",
+						"data": null,
+						"impact": "serious",
+						"message": "Element is in tab order and does not have accessible text",
+						"relatedNodes": []
+					}
+				]
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "link-name",
+			"description": "Ensure links have discernible text",
+			"help": "Links must have discernible text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"#tickets > a[onfocus=\"blur();\"]"
+			],
+			"summary": "Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute",
+			"source": "<a href=\"javascript:location.href='tickets.html';\" onfocus=\"blur();\"><img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\" hspace=\"9\" border=\"0px\"></a>",
+			"tags": [
+				"cat.name-role-value",
+				"wcag2a",
+				"wcag244",
+				"wcag412",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT6.a",
+				"EN-301-549",
+				"EN-9.2.4.4",
+				"EN-9.4.1.2",
+				"ACT",
+				"RGAAv4",
+				"RGAA-6.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"262e5b3f5d2ae8d6c7238338921dcf3cd2708021881c514d0d068c04c95e7efa"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-visible-text",
+						"data": null,
+						"impact": "serious",
+						"message": "Element does not have text that is visible to screen readers",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "serious",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": [
+					{
+						"id": "focusable-no-name",
+						"data": null,
+						"impact": "serious",
+						"message": "Element is in tab order and does not have accessible text",
+						"relatedNodes": []
+					}
+				]
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "link-name",
+			"description": "Ensure links have discernible text",
+			"help": "Links must have discernible text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"#survey > a[onfocus=\"blur();\"]"
+			],
+			"summary": "Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute",
+			"source": "<a href=\"javascript:location.href='survey.html';\" onfocus=\"blur();\"><img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\" hspace=\"8\" border=\"0px\"></a>",
+			"tags": [
+				"cat.name-role-value",
+				"wcag2a",
+				"wcag244",
+				"wcag412",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT6.a",
+				"EN-301-549",
+				"EN-9.2.4.4",
+				"EN-9.4.1.2",
+				"ACT",
+				"RGAAv4",
+				"RGAA-6.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"f9fc7e8a8375d1221ab1be75d37b34d01eb9995fdb271604a9a7fddb43b0e8c3"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-visible-text",
+						"data": null,
+						"impact": "serious",
+						"message": "Element does not have text that is visible to screen readers",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "serious",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": [
+					{
+						"id": "focusable-no-name",
+						"data": null,
+						"impact": "serious",
+						"message": "Element is in tab order and does not have accessible text",
+						"relatedNodes": []
+					}
+				]
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "link-name",
+			"description": "Ensure links have discernible text",
+			"help": "Links must have discernible text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".story:nth-child(1) > span > a[href$=\"news.html\"][onfocus=\"blur();\"]"
+			],
+			"summary": "Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute",
+			"source": "<a href=\"news.html\" onfocus=\"blur();\"><img src=\"./img/morearrow.gif\" width=\"48\" height=\"10\" alt=\"\" border=\"0\" onmouseover=\"this.src='./img/morearrow_a.gif'\" onmouseout=\"this.src='./img/morearrow.gif'\" style=\"vertical-align: bottom\"></a>",
+			"tags": [
+				"cat.name-role-value",
+				"wcag2a",
+				"wcag244",
+				"wcag412",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT6.a",
+				"EN-301-549",
+				"EN-9.2.4.4",
+				"EN-9.4.1.2",
+				"ACT",
+				"RGAAv4",
+				"RGAA-6.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"6154d2a57f9e5a72081f1a35ee3b6311f93528a842ad2acc0a2b494173400592"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-visible-text",
+						"data": null,
+						"impact": "serious",
+						"message": "Element does not have text that is visible to screen readers",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "serious",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": [
+					{
+						"id": "focusable-no-name",
+						"data": null,
+						"impact": "serious",
+						"message": "Element is in tab order and does not have accessible text",
+						"relatedNodes": []
+					}
+				]
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "link-name",
+			"description": "Ensure links have discernible text",
+			"help": "Links must have discernible text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".story:nth-child(2) > span > a[href$=\"news.html\"][onfocus=\"blur();\"]"
+			],
+			"summary": "Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute",
+			"source": "<a href=\"news.html\" onfocus=\"blur();\"><img src=\"./img/morearrow.gif\" width=\"48\" height=\"10\" alt=\"\" border=\"0\" onmouseover=\"this.src='./img/morearrow_a.gif'\" onmouseout=\"this.src='./img/morearrow.gif'\" style=\"vertical-align: bottom\"></a>",
+			"tags": [
+				"cat.name-role-value",
+				"wcag2a",
+				"wcag244",
+				"wcag412",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT6.a",
+				"EN-301-549",
+				"EN-9.2.4.4",
+				"EN-9.4.1.2",
+				"ACT",
+				"RGAAv4",
+				"RGAA-6.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"9050440da9249497d53d7cdbe8b0301dd818fc844e1325ebb554ca3a7375eee5"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-visible-text",
+						"data": null,
+						"impact": "serious",
+						"message": "Element does not have text that is visible to screen readers",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "serious",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": [
+					{
+						"id": "focusable-no-name",
+						"data": null,
+						"impact": "serious",
+						"message": "Element is in tab order and does not have accessible text",
+						"relatedNodes": []
+					}
+				]
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "link-name",
+			"description": "Ensure links have discernible text",
+			"help": "Links must have discernible text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".story:nth-child(3) > span > a[href$=\"news.html\"][onfocus=\"blur();\"]"
+			],
+			"summary": "Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute",
+			"source": "<a href=\"news.html\" onfocus=\"blur();\"><img src=\"./img/morearrow.gif\" width=\"48\" height=\"10\" alt=\"\" border=\"0\" onmouseover=\"this.src='./img/morearrow_a.gif'\" onmouseout=\"this.src='./img/morearrow.gif'\" style=\"vertical-align: bottom\"></a>",
+			"tags": [
+				"cat.name-role-value",
+				"wcag2a",
+				"wcag244",
+				"wcag412",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT6.a",
+				"EN-301-549",
+				"EN-9.2.4.4",
+				"EN-9.4.1.2",
+				"ACT",
+				"RGAAv4",
+				"RGAA-6.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"a89288aebdedf5876bd072863545343ea1b52c8cff50abf0e44297d98457a47f"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-visible-text",
+						"data": null,
+						"impact": "serious",
+						"message": "Element does not have text that is visible to screen readers",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "serious",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "serious",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": [
+					{
+						"id": "focusable-no-name",
+						"data": null,
+						"impact": "serious",
+						"message": "Element is in tab order and does not have accessible text",
+						"relatedNodes": []
+					}
+				]
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "select-name",
+			"description": "Ensure select element has an accessible name",
+			"help": "Select element must have an accessible name",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/select-name?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"select"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an implicit (wrapped) <label>\\n  Element does not have an explicit <label>\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<select onchange=\"location.href = this.value;\">",
+			"tags": [
+				"cat.forms",
+				"wcag2a",
+				"wcag412",
+				"section508",
+				"section508.22.n",
+				"TTv5",
+				"TT5.c",
+				"EN-301-549",
+				"EN-9.4.1.2",
+				"ACT",
+				"RGAAv4",
+				"RGAA-11.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"1dafde530416f76bd0c9c458973cd1ec51ba2ac856678a2f99d7e358521d0d18"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "implicit-label",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an implicit (wrapped) <label>",
+						"relatedNodes": []
+					},
+					{
+						"id": "explicit-label",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an explicit <label>",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "advanced/heading-markup",
+			"description": "Ensure each heading is marked up as a heading element or with a heading role",
+			"help": "Headings must use heading markup",
+			"helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/heading-markup?lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": true,
+			"selector": [
+				".headline"
+			],
+			"summary": "Fix any of the following:\\n  Change the element to a heading or add role=\"heading\" and aria-level (confidence: 95%)",
+			"source": "<p class=\"headline\">Welcome to CityLights</p>",
+			"tags": [
+				"cat.semantics",
+				"wcag2aa",
+				"wcag131",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.3.1",
+				"RGAAv4",
+				"RGAA-9.1.3",
+				"advanced",
+				"non-deterministic",
+				"AI"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"1dc3de0a9573f8123560a91da7cc0c99caeea4152e51c913002af249f092ea10",
+				"09db99a05b49cc8b27aa846f68d0a5cbd494c557fc8f65cf2d99937e0a55f538"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "advanced/heading-markup",
+						"data": {
+							"iou": 0.7455688775751611,
+							"modelConfidence": 0.9843469858169556,
+							"confidencePercentage": 95,
+							"roles": [
+								"table",
+								"rowgroup",
+								"row",
+								"cell",
+								"table",
+								"rowgroup",
+								"row",
+								"cell",
+								"table",
+								"rowgroup",
+								"row",
+								"cell"
+							]
+						},
+						"message": "Change the element to a heading or add role=\"heading\" and aria-level (confidence: 95%)",
+						"impact": "serious"
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "advanced/heading-markup",
+			"description": "Ensure each heading is marked up as a heading element or with a heading role",
+			"help": "Headings must use heading markup",
+			"helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/heading-markup?lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": true,
+			"selector": [
+				".subheadline"
+			],
+			"summary": "Fix any of the following:\\n  Change the element to a heading or add role=\"heading\" and aria-level (confidence: 92%)",
+			"source": "<p class=\"subheadline\">Elsewhere on the Web</p>",
+			"tags": [
+				"cat.semantics",
+				"wcag2aa",
+				"wcag131",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.3.1",
+				"RGAAv4",
+				"RGAA-9.1.3",
+				"advanced",
+				"non-deterministic",
+				"AI"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:52:17.030Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"f37cb8ccf7e80c6dc9175df559dc6bf3430dd4bd5f8df3322578661f905c1fbf",
+				"6a82aaaf1160c8f4830bf2701d292d39a4ef87a6eece2bbae2befa45c6fdd49c"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "advanced/heading-markup",
+						"data": {
+							"iou": 0.811619283065513,
+							"modelConfidence": 0.974551260471344,
+							"confidencePercentage": 92,
+							"roles": [
+								"table",
+								"rowgroup",
+								"row",
+								"cell",
+								"table",
+								"rowgroup",
+								"row",
+								"cell",
+								"table",
+								"rowgroup",
+								"row",
+								"cell"
+							]
+						},
+						"message": "Change the element to a heading or add role=\"heading\" and aria-level (confidence: 92%)",
+						"impact": "serious"
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Welcome to CityLights! [Inaccessible Home Page]",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		}
+	]
+}

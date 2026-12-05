@@ -1,0 +1,120 @@
+{
+	"pagina": "prot-acessivel-dados",
+	"resumo": {
+		"errors": 0,
+		"contrastErrors": 0,
+		"alerts": 1,
+		"features": 2,
+		"structuralElements": 19,
+		"aria": 5
+	},
+	"aimScore": 10,
+	"detalhes": {
+		"errors": [],
+		"contrastErrors": [],
+		"alerts": [
+			{
+				"tipo": "Redundant link",
+				"quantidade": 1
+			}
+		],
+		"features": [
+			{
+				"tipo": "Null or empty alternative text",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Language",
+				"quantidade": 1
+			}
+		],
+		"structuralElements": [
+			{
+				"tipo": "Data table",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Table caption",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Column header cell",
+				"quantidade": 5
+			},
+			{
+				"tipo": "Row header cell",
+				"quantidade": 5
+			},
+			{
+				"tipo": "Heading level 1",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Heading level 2",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Unordered list",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Header",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Navigation",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Main content",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Footer",
+				"quantidade": 1
+			}
+		],
+		"aria": [
+			{
+				"tipo": "ARIA",
+				"quantidade": 1
+			},
+			{
+				"tipo": "ARIA label",
+				"quantidade": 3
+			},
+			{
+				"tipo": "ARIA tabindex",
+				"quantidade": 1
+			}
+		]
+	},
+	"data": "2026-12-04",
+	"semDetalhamento": [],
+	"capturas": [
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-dados-print-1.png",
+			"conteudo": "Resumo e AIM Score",
+			"gravadoEm": "2026-12-04T04:42:32Z",
+			"sha256": "42de1c10ec6eeec23f34f1894f7bb52195233c7a45273edf21bc627aba5e069b"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-dados-print-2.png",
+			"conteudo": "Alerts e Features",
+			"gravadoEm": "2026-12-04T04:43:17Z",
+			"sha256": "05054708edef4098c4a7be416f0cd2ded0b198c754642e9151acb772223b2319"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-dados-print-3.png",
+			"conteudo": "Structural Elements",
+			"gravadoEm": "2026-12-04T04:43:50Z",
+			"sha256": "dee8258b3bcb73c2bae8e755f43d5187a1a924681d58418df9a59d7708c0b3e5"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-dados-print-4.png",
+			"conteudo": "ARIA",
+			"gravadoEm": "2026-12-04T04:44:19Z",
+			"sha256": "2846d920be232e6349f32bd9ed6d90fa8c1a1ada61928300379144d8f1465d06"
+		}
+	]
+}

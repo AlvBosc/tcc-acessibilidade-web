@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<!-- F2: ausência proposital do atributo lang -->
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Contato | Central Cidadã Vale Claro</title>
+		<link rel="icon" href="../shared/images/logo.svg" type="image/svg+xml">
+		<link rel="stylesheet" href="../shared/assets/base.css">
+		<link rel="stylesheet" href="css/estilo.css">
+		<script src="js/navegacao-mouse.js" defer></script>
+		<script src="../shared/assets/validacao.js" defer></script>
+		<script src="js/contato.js" defer></script>
+	</head>
+	<body>
+		<!-- F9: ausência de link para pular o menu, de regiões e de títulos -->
+		<div class="cabecalho">
+			<div class="container cabecalho__conteudo">
+				<a class="marca" href="index.html">
+					<img src="../shared/images/logo.svg" alt="" width="48" height="48">
+					<span>
+						Central Cidadã Vale Claro
+					</span>
+				</a>
+				<div class="menu">
+					<div class="menu__lista">
+						<a class="menu__link" href="index.html">
+							Início
+						</a>
+						<a class="menu__link" href="sobre.html">
+							Sobre
+						</a>
+						<a class="menu__link" href="dados.html">
+							Dados
+						</a>
+						<!-- F5: item de menu em span, acionado somente pelo mouse -->
+						<span class="menu__link menu__link--atual" data-destino="contato.html">
+							Contato
+						</span>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div>
+			<div class="secao secao--destaque">
+				<div class="container">
+					<!-- F7: título apenas visual, sem elemento de título -->
+					<div class="titulo-1">
+						Fale com a Central
+					</div>
+					<p class="paragrafo">
+						Envie uma dúvida ou sugestão. Todos os campos são obrigatórios.
+					</p>
+					<!-- F3: contraste insuficiente entre texto e fundo (css/estilo.css) -->
+					<p class="paragrafo texto-apoio">
+						Demonstração: a mensagem não é enviada nem armazenada.
+					</p>
+				</div>
+			</div>
+
+			<div class="secao">
+				<div class="container">
+					<!-- F7: título apenas visual, sem elemento de título -->
+					<div class="titulo-2">
+						Formulário de contato
+					</div>
+					<form id="formulario-contato" class="formulario" novalidate>
+						<div class="campo">
+							<!-- F4: rótulo visível sem associação com o campo -->
+							<span class="campo__rotulo">
+								Nome
+							</span>
+							<input
+								class="campo__controle"
+								id="nome"
+								name="nome"
+								type="text"
+								autocomplete="name"
+								required
+							>
+							<p class="campo__erro" id="erro-nome"></p>
+						</div>
+						<div class="campo">
+							<!-- F4: rótulo visível sem associação com o campo -->
+							<span class="campo__rotulo">
+								E-mail
+							</span>
+							<input
+								class="campo__controle"
+								id="email"
+								name="email"
+								type="email"
+								autocomplete="email"
+								required
+							>
+							<p class="campo__erro" id="erro-email"></p>
+						</div>
+						<div class="campo">
+							<!-- F4: rótulo visível sem associação com o campo -->
+							<span class="campo__rotulo">
+								Assunto
+							</span>
+							<select
+								class="campo__controle"
+								id="assunto"
+								name="assunto"
+								required
+							>
+								<option value="">Selecione</option>
+								<option value="duvida">Dúvida</option>
+								<option value="sugestao">Sugestão</option>
+								<option value="reclamacao">Reclamação</option>
+							</select>
+							<p class="campo__erro" id="erro-assunto"></p>
+						</div>
+						<div class="campo">
+							<!-- F4: rótulo visível sem associação com o campo -->
+							<span class="campo__rotulo">
+								Mensagem
+							</span>
+							<textarea
+								class="campo__controle"
+								id="mensagem"
+								name="mensagem"
+								rows="5"
+								required
+							></textarea>
+							<p class="campo__erro" id="erro-mensagem"></p>
+						</div>
+						<!-- F5: botão em div, acionado somente pelo mouse -->
+						<div id="botao-enviar" class="botao">
+							Enviar mensagem
+						</div>
+						<!-- F11: mensagem dinâmica sem região de status -->
+						<div id="mensagem-status" class="mensagem"></div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div class="rodape">
+			<div class="container">
+				<!-- F3: contraste insuficiente entre texto e fundo (css/estilo.css) -->
+				<p class="rodape__texto">
+					Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.
+				</p>
+				<p class="rodape__texto">
+					Nenhum serviço ou dado apresentado neste site é real.
+				</p>
+			</div>
+		</div>
+	</body>
+</html>

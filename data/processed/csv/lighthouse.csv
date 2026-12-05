@@ -1,0 +1,11 @@
+﻿Página;Grupo;Execução 1;Execução 2;Execução 3;Mediana;Versão;Navegador
+Demonstração W3C (não acessível);principal;50;50;50;50;13.7.0;Chrome/158.0.8127.89
+Demonstração W3C (acessível);principal;91;91;91;91;13.7.0;Chrome/158.0.8127.89
+Protótipo não acessível – Início;principal;61;61;61;61;13.7.0;Chrome/158.0.8127.89
+Protótipo não acessível – Sobre;complementar;61;61;61;61;13.7.0;Chrome/158.0.8127.89
+Protótipo não acessível – Dados;complementar;78;78;78;78;13.7.0;Chrome/158.0.8127.89
+Protótipo não acessível – Contato;complementar;59;59;59;59;13.7.0;Chrome/158.0.8127.89
+Protótipo acessível – Início;principal;100;100;100;100;13.7.0;Chrome/158.0.8127.89
+Protótipo acessível – Sobre;complementar;100;100;100;100;13.7.0;Chrome/158.0.8127.89
+Protótipo acessível – Dados;complementar;100;100;100;100;13.7.0;Chrome/158.0.8127.89
+Protótipo acessível – Contato;complementar;100;100;100;100;13.7.0;Chrome/158.0.8127.89

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210" role="img" aria-label="Regras violadas no axe-core: páginas principais. Quantidade de regras da WCAG 2.1 A e AA. Demonstração W3C: Versão não acessível, 5; Versão acessível, 0. Protótipo – Início: Versão não acessível, 3; Versão acessível, 0." font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2d3d">
+<rect width="760" height="210" fill="#ffffff"/>
+<text x="0" y="20" font-size="17" font-weight="700" fill="#16324f">Regras violadas no axe-core: páginas principais</text>
+<text x="0" y="42" fill="#51616f">Quantidade de regras da WCAG 2.1 A e AA</text>
+<rect x="240" y="57" width="12" height="12" rx="3" fill="#c2571a"/>
+<text x="258" y="68">Versão não acessível</text>
+<rect x="430" y="57" width="12" height="12" rx="3" fill="#2a6fb5"/>
+<text x="448" y="68">Versão acessível</text>
+<text x="228" y="110" text-anchor="end">Demonstração W3C</text>
+<path fill="#c2571a" d="M240 86h426q4 0 4 4v10q0 4 -4 4h-426z"><title>Demonstração W3C, Versão não acessível: 5</title></path>
+<text x="678" y="100">5</text>
+
+<text x="248" y="120">0</text>
+<text x="228" y="170" text-anchor="end">Protótipo – Início</text>
+<path fill="#c2571a" d="M240 146h254q4 0 4 4v10q0 4 -4 4h-254z"><title>Protótipo – Início, Versão não acessível: 3</title></path>
+<text x="506" y="160">3</text>
+
+<text x="248" y="180">0</text>
+<path d="M240 80V198" stroke="#8fa0b0"/>
+</svg>

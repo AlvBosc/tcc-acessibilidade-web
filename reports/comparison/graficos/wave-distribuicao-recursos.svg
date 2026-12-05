@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" role="img" aria-label="Recursos, estrutura e ARIA no WAVE, por conjunto. Quantidade de itens reconhecidos, que não são violações. Protótipo não acessível: Features, 4; Structural Elements, 0; ARIA, 0. Protótipo acessível: Features, 16; Structural Elements, 47; ARIA, 27. Demonstração W3C não acessível: Features, 5; Structural Elements, 3; ARIA, 0. Demonstração W3C acessível: Features, 17; Structural Elements, 14; ARIA, 0." font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2d3d">
+<rect width="760" height="410" fill="#ffffff"/>
+<text x="0" y="20" font-size="17" font-weight="700" fill="#16324f">Recursos, estrutura e ARIA no WAVE, por conjunto</text>
+<text x="0" y="42" fill="#51616f">Quantidade de itens reconhecidos, que não são violações</text>
+<rect x="240" y="57" width="12" height="12" rx="3" fill="#c2571a"/>
+<text x="258" y="68">Features</text>
+<rect x="430" y="57" width="12" height="12" rx="3" fill="#2a6fb5"/>
+<text x="448" y="68">Structural Elements</text>
+<rect x="620" y="57" width="12" height="12" rx="3" fill="#1f2d3d"/>
+<text x="638" y="68">ARIA</text>
+<text x="228" y="120" text-anchor="end">Protótipo não acessível</text>
+<path fill="#c2571a" d="M240 86h33q4 0 4 4v10q0 4 -4 4h-33z"><title>Protótipo não acessível, Features: 4</title></path>
+<text x="285" y="100">4</text>
+
+<text x="248" y="120">0</text>
+
+<text x="248" y="140">0</text>
+<text x="228" y="200" text-anchor="end">Protótipo acessível</text>
+<path fill="#c2571a" d="M240 166h142q4 0 4 4v10q0 4 -4 4h-142z"><title>Protótipo acessível, Features: 16</title></path>
+<text x="394" y="180">16</text>
+<path fill="#2a6fb5" d="M240 186h426q4 0 4 4v10q0 4 -4 4h-426z"><title>Protótipo acessível, Structural Elements: 47</title></path>
+<text x="678" y="200">47</text>
+<path fill="#1f2d3d" d="M240 206h243q4 0 4 4v10q0 4 -4 4h-243z"><title>Protótipo acessível, ARIA: 27</title></path>
+<text x="495" y="220">27</text>
+<text x="228" y="280" text-anchor="end">Demonstração W3C não acessível</text>
+<path fill="#c2571a" d="M240 246h42q4 0 4 4v10q0 4 -4 4h-42z"><title>Demonstração W3C não acessível, Features: 5</title></path>
+<text x="294" y="260">5</text>
+<path fill="#2a6fb5" d="M240 266h23q4 0 4 4v10q0 4 -4 4h-23z"><title>Demonstração W3C não acessível, Structural Elements: 3</title></path>
+<text x="275" y="280">3</text>
+
+<text x="248" y="300">0</text>
+<text x="228" y="360" text-anchor="end">Demonstração W3C acessível</text>
+<path fill="#c2571a" d="M240 326h152q4 0 4 4v10q0 4 -4 4h-152z"><title>Demonstração W3C acessível, Features: 17</title></path>
+<text x="404" y="340">17</text>
+<path fill="#2a6fb5" d="M240 346h124q4 0 4 4v10q0 4 -4 4h-124z"><title>Demonstração W3C acessível, Structural Elements: 14</title></path>
+<text x="376" y="360">14</text>
+
+<text x="248" y="380">0</text>
+<path d="M240 80V398" stroke="#8fa0b0"/>
+</svg>

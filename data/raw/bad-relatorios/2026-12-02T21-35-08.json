@@ -1,0 +1,1077 @@
+{
+	"sessao": "2026-12-02T21-35-08",
+	"fonte": "W3C Web Accessibility Initiative (WAI). Before and After Demonstration.",
+	"relatorios": [
+		{
+			"pagina": "bad-antes",
+			"titulo": "Inaccessible Home Page Report",
+			"url": "https://www.w3.org/WAI/demos/bad/before/reports/home.html",
+			"acessadoEm": "2026-12-03T00:35:18.604Z",
+			"sha256": "0db3656ee7f3038ae829c9d01f758fb1d5f9d066531b1adb73bcefcfbde167e3",
+			"norma": "WCAG 2.0",
+			"criterios": [
+				{
+					"id": "1.1.1",
+					"nome": "Non-text Content",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F3 - Failure of Success Criterion 1.1.1 due to using CSS to include images that convey important information",
+						"Failure F20 - Failure of Success Criterion 1.1.1 and 4.1.2 due to not updating text alternatives when changes to non-text content occur",
+						"Failure F30 - Failure of Success Criterion 1.1.1 and 1.2.1 due to using text alternatives that are not alternatives (e.g. filenames or placeholder text)",
+						"Failure F38 - Failure of Success Criterion 1.1.1 due to omitting the alt-attribute for non-text content used for decorative purposes only in HTML",
+						"Failure F39 - Failure of Success Criterion 1.1.1 due to providing a text alternative that is not null. (e.g. alt=\"spacer\" or alt=\"image\") for images that should be ignored by assistive technology",
+						"Failure F65 - Failure of Success Criterion 1.1.1 due to omitting the alt attribute on img elements, area elements, and input elements of type \"image\"",
+						"Failure F71 - Failure of Success Criterion 1.1.1 due to using text look-alikes to represent text without providing a text alternative"
+					]
+				},
+				{
+					"id": "1.2.1",
+					"nome": "Audio-only and Video-only (Prerecorded)",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.2",
+					"nome": "Captions (Prerecorded)",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.3",
+					"nome": "Audio Description or Media Alternative (Prerecorded)",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.4",
+					"nome": "Captions (Live)",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.5",
+					"nome": "Audio Description (Prerecorded)",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.6",
+					"nome": "Sign Language (Prerecorded)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.7",
+					"nome": "Extended Audio Description (Prerecorded)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.8",
+					"nome": "Media Alternative (Prerecorded)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.9",
+					"nome": "Audio-only (Live)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.3.1",
+					"nome": "Info and Relationships",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F2 - Failure of Success Criterion 1.3.1 due to using changes in text presentation to convey information without using the appropriate markup or text",
+						"Failure F68 - Failure of Success Criterion 1.3.1 and 4.1.2 due to the association of label and user interface controls not being programmatically determinable"
+					]
+				},
+				{
+					"id": "1.3.2",
+					"nome": "Meaningful Sequence",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F1 - Failure of Success Criterion 1.3.2 due to changing the meaning of content by positioning information with CSS",
+						"Failure F49 - Failure of Success Criterion 1.3.2 due to using an HTML layout table that does not make sense when linearized"
+					]
+				},
+				{
+					"id": "1.3.3",
+					"nome": "Sensory Characteristics",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.4.1",
+					"nome": "Use of Color",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "1.4.2",
+					"nome": "Audio Control",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.4.3",
+					"nome": "Contrast (Minimum)",
+					"nivel": "AA",
+					"resultado": "Fail",
+					"observacoes": [
+						"The visual presentation of text does not have a contrast ratio of at least 4.5:1",
+						"Failure F24 - Failure of Success Criterion 1.4.3, 1.4.6 and 1.4.8 due to specifying foreground colors without specifying background colors or vice versa"
+					]
+				},
+				{
+					"id": "1.4.4",
+					"nome": "Resize text",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G142 - Using a technology that has commonly-available user agents that support zoom",
+						"Technique G179 - Ensuring that there is no loss of content or functionality when the text resizes and text containers do not resize"
+					]
+				},
+				{
+					"id": "1.4.5",
+					"nome": "Images of Text",
+					"nivel": "AA",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "1.4.6",
+					"nome": "Contrast (Enhanced)",
+					"nivel": "AAA",
+					"resultado": "Fail",
+					"observacoes": [
+						"The visual presentation of text does not have a contrast ratio of at least 7:1",
+						"Failure F24 - Failure of Success Criterion 1.4.3, 1.4.6 and 1.4.8 due to specifying foreground colors without specifying background colors or vice versa"
+					]
+				},
+				{
+					"id": "1.4.7",
+					"nome": "Low or No Background Audio",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.4.8",
+					"nome": "Visual Presentation",
+					"nivel": "AAA",
+					"resultado": "Fail",
+					"observacoes": [
+						"Line spacing can not be adjusted to 1.5 times larger without losing information or functionality",
+						"Failure F24 - Failure of Success Criterion 1.4.3, 1.4.6 and 1.4.8 due to specifying foreground colors without specifying background colors or vice versa"
+					]
+				},
+				{
+					"id": "1.4.9",
+					"nome": "Images of Text (No Exception)",
+					"nivel": "AAA",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "2.1.1",
+					"nome": "Keyboard",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F54 - Failure of Success Criterion 2.1.1 due to using only pointing-device-specific event handlers (including gesture) for a function",
+						"Failure F55 - Failure of Success Criteria 2.1.1, 2.4.7, and 3.2.1 due to using script to remove focus when focus is received"
+					]
+				},
+				{
+					"id": "2.1.2",
+					"nome": "No Keyboard Trap",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.1.3",
+					"nome": "Keyboard (No Exception)",
+					"nivel": "AAA",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F54 - Failure of Success Criterion 2.1.1 due to using only pointing-device-specific event handlers (including gesture) for a function",
+						"Failure F55 - Failure of Success Criteria 2.1.1, 2.4.7, and 3.2.1 due to using script to remove focus when focus is received"
+					]
+				},
+				{
+					"id": "2.2.1",
+					"nome": "Timing Adjustable",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.2",
+					"nome": "Pause, Stop, Hide",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.3",
+					"nome": "No Timing",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.4",
+					"nome": "Interruptions",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.5",
+					"nome": "Re-authenticating",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.3.1",
+					"nome": "Three Flashes or Below Threshold",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.3.2",
+					"nome": "Three Flashes",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.4.1",
+					"nome": "Bypass Blocks",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "2.4.2",
+					"nome": "Page Titled",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "2.4.3",
+					"nome": "Focus Order",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.4.4",
+					"nome": "Link Purpose (In Context)",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F63 - Failure of Success Criterion 2.4.4 due to providing link context only in content that is not related to the link",
+						"Failure F89 - Failure of 2.4.4, 2.4.9 and 4.1.2 due to using null alt on an image where the image is the only content in a link"
+					]
+				},
+				{
+					"id": "2.4.5",
+					"nome": "Multiple Ways",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G125 - Providing links to navigate to related Web pages",
+						"Technique G126 - Providing a list of links to all other Web pages",
+						"Technique G185 - Linking to all of the pages on the site from the home page"
+					]
+				},
+				{
+					"id": "2.4.6",
+					"nome": "Headings and Labels",
+					"nivel": "AA",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "2.4.7",
+					"nome": "Focus Visible",
+					"nivel": "AA",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F55 - Failure of Success Criteria 2.1.1, 2.4.7, and 3.2.1 due to using script to remove focus when focus is received",
+						"Failure F78 - Failure of Success Criterion 2.4.7 due to styling element outlines and borders in a way that removes or renders non-visible the visual focus indicator"
+					]
+				},
+				{
+					"id": "2.4.8",
+					"nome": "Location",
+					"nivel": "AAA",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "2.4.9",
+					"nome": "Link Purpose (Link Only)",
+					"nivel": "AAA",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F84 - Failure of Success Criterion 2.4.9 due to using a non-specific link such as \"click here\" or \"more\" without a mechanism to change the link text to specific text",
+						"Failure F89 - Failure of 2.4.4, 2.4.9 and 4.1.2 due to using null alt on an image where the image is the only content in a link"
+					]
+				},
+				{
+					"id": "2.4.10",
+					"nome": "Section Headings",
+					"nivel": "AAA",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.1",
+					"nome": "Language of Page",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.2",
+					"nome": "Language of Parts",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.3",
+					"nome": "Unusual Words",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.4",
+					"nome": "Abbreviations",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.5",
+					"nome": "Reading Level",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.6",
+					"nome": "Pronunciation",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.2.1",
+					"nome": "On Focus",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "3.2.2",
+					"nome": "On Input",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "3.2.3",
+					"nome": "Consistent Navigation",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Future Link - Using templates to ensure consistency across multiple Web pages"
+					]
+				},
+				{
+					"id": "3.2.4",
+					"nome": "Consistent Identification",
+					"nivel": "AA",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "3.2.5",
+					"nome": "Change on Request",
+					"nivel": "AAA",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.1",
+					"nome": "Error Identification",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.2",
+					"nome": "Labels or Instructions",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.3",
+					"nome": "Error Suggestion",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.4",
+					"nome": "Error Prevention (Legal, Financial, Data)",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.5",
+					"nome": "Help",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.6",
+					"nome": "Error Prevention (All)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "4.1.1",
+					"nome": "Parsing",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": []
+				},
+				{
+					"id": "4.1.2",
+					"nome": "Name, Role, Value",
+					"nivel": "A",
+					"resultado": "Fail",
+					"observacoes": [
+						"Failure F68 - Failure of Success Criterion 1.3.1 and 4.1.2 due to the association of label and user interface controls not being programmatically determinable",
+						"Failure F79 - Failure of Success Criterion 4.1.2 due to the focus state of a user interface component not being programmatically determinable or no notification of change of focus state available",
+						"Failure F89 - Failure of 2.4.4, 2.4.9 and 4.1.2 due to using null alt on an image where the image is the only content in a link"
+					]
+				}
+			]
+		},
+		{
+			"pagina": "bad-depois",
+			"titulo": "Accessible Home Page Report",
+			"url": "https://www.w3.org/WAI/demos/bad/after/reports/home.html",
+			"acessadoEm": "2026-12-03T00:35:18.957Z",
+			"sha256": "1c3654269488193415fe60001f40bedb2aefe0b1b7add1f2d9a6ee06c0fdf9dd",
+			"norma": "WCAG 2.0",
+			"criterios": [
+				{
+					"id": "1.1.1",
+					"nome": "Non-text Content",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G94 - Providing short text alternative for non-text content that serves the same purpose and presents the same information as the non-text content Technique H2 - Combining adjacent image and text links for the same resource Technique H30 - Providing link text that describes the purpose of a link for anchor elements Technique H37 - Using alt attributes on img elements",
+						"Technique H2 - Combining adjacent image and text links for the same resource",
+						"Technique H30 - Providing link text that describes the purpose of a link for anchor elements",
+						"Technique H37 - Using alt attributes on img elements",
+						"Technique C9 - Using CSS to include decorative images",
+						"Technique H67 - Using null alt text and no title attribute on img elements for images that AT should ignore"
+					]
+				},
+				{
+					"id": "1.2.1",
+					"nome": "Audio-only and Video-only (Prerecorded)",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.2",
+					"nome": "Captions (Prerecorded)",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.3",
+					"nome": "Audio Description or Media Alternative (Prerecorded)",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.4",
+					"nome": "Captions (Live)",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.5",
+					"nome": "Audio Description (Prerecorded)",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.6",
+					"nome": "Sign Language (Prerecorded)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.7",
+					"nome": "Extended Audio Description (Prerecorded)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.8",
+					"nome": "Media Alternative (Prerecorded)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.2.9",
+					"nome": "Audio-only (Live)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.3.1",
+					"nome": "Info and Relationships",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G115 - Using semantic elements to mark up structure AND Technique H49 - Using semantic markup to mark emphasized or special text",
+						"Technique G138 - Using semantic markup whenever color cues are used",
+						"Technique G140 - Separating information and structure from presentation to enable different presentations",
+						"Technique H42 - Using h1-h6 to identify headings",
+						"Technique H48 - Using ol, ul and dl for lists",
+						"Technique H65 - Using the title attribute to identify form controls when the label element cannot be used",
+						"Technique SCR21 - Using functions of the Document Object Model (DOM) to add content to a page",
+						"Technique C22 - Using CSS to control visual presentation of text",
+						"Future Link - Using CSS rather than tables for page layout",
+						"Technique G141 - Organizing a page using headings"
+					]
+				},
+				{
+					"id": "1.3.2",
+					"nome": "Meaningful Sequence",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G57 - Ordering the content in a meaningful sequence Technique C6 - Positioning content based on structural markup",
+						"Technique C6 - Positioning content based on structural markup",
+						"Technique C27 - Making the DOM order match the visual order",
+						"Future Link - Using left-justified text for languages that are written left to right and right-justified text for languages that are written right-to-left"
+					]
+				},
+				{
+					"id": "1.3.3",
+					"nome": "Sensory Characteristics",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.4.1",
+					"nome": "Use of Color",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G14 - Ensuring that information conveyed by color differences is also available in text",
+						"Technique G122 - Including a text cue whenever color cues are used",
+						"Technique G182 - Ensuring that additional visual cues are available when text color differences are used to convey information",
+						"Technique G183 - Using a contrast ratio of 3:1 with surrounding text and providing additional visual cues on focus for links or controls where color alone is used to identify them",
+						"Technique C15 - Using CSS to change the presentation of a user interface component when it receives focus"
+					]
+				},
+				{
+					"id": "1.4.2",
+					"nome": "Audio Control",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.4.3",
+					"nome": "Contrast (Minimum)",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G18 - Ensuring that a contrast ratio of at least 4.5:1 exists between text (and images of text) and background behind the text",
+						"Technique G156 - Using a technology that has commonly-available user agents that can change the foreground and background of blocks of text",
+						"Future Link - Using Unicode text and style sheets instead of images of text",
+						"Future Link - Using a 3:1 contrast ratio or higher as the default presentation"
+					]
+				},
+				{
+					"id": "1.4.4",
+					"nome": "Resize text",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G142 - Using a technology that has commonly-available user agents that support zoom",
+						"Ensuring that text containers resize when the text resizes AND using measurements that are relative to other measurements in the content Technique C13 - Using named font sizes Technique C14 - Using em units for font sizes Technique C28 - Specifying the size of text containers using em units",
+						"Technique C13 - Using named font sizes",
+						"Technique C14 - Using em units for font sizes",
+						"Technique C28 - Specifying the size of text containers using em units",
+						"Technique G179 - Ensuring that there is no loss of content or functionality when the text resizes and text containers do not resize",
+						"Future Link - Avoiding justified text",
+						"Future Link - Providing sufficient inter-line and inter-column spacing",
+						"Technique C22 - Using CSS to control visual presentation of text"
+					]
+				},
+				{
+					"id": "1.4.5",
+					"nome": "Images of Text",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique C22 - Using CSS to control visual presentation of text",
+						"Technique G140 - Separating information and structure from presentation to enable different presentations",
+						"Technique C6 - Positioning content based on structural markup",
+						"Technique C13 - Using named font sizes",
+						"Technique C14 - Using em units for font sizes"
+					]
+				},
+				{
+					"id": "1.4.6",
+					"nome": "Contrast (Enhanced)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G17 - Ensuring that a contrast ratio of at least 7:1 exists between text (and images of text) and background behind the text",
+						"Technique G156 - Using a technology that has commonly-available user agents that can change the foreground and background of blocks of text",
+						"Future Link - Using Unicode text and style sheets instead of images of text",
+						"Future Link - Using a 3:1 contrast ratio or higher as the default presentation"
+					]
+				},
+				{
+					"id": "1.4.7",
+					"nome": "Low or No Background Audio",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "1.4.8",
+					"nome": "Visual Presentation",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": [
+						"First Requirement: Technique C23 - Specifying text and background colors of secondary content such as banners, features and navigation in CSS while not specifying text and background colors of the main content Technique G156 - Using a technology that has commonly-available user agents that can change the foreground and background of blocks of text",
+						"Technique C23 - Specifying text and background colors of secondary content such as banners, features and navigation in CSS while not specifying text and background colors of the main content",
+						"Technique G156 - Using a technology that has commonly-available user agents that can change the foreground and background of blocks of text",
+						"Second Requirement: Technique H87 - Not interfering with the user agent's reflow of text as the viewing window is narrowed",
+						"Technique H87 - Not interfering with the user agent's reflow of text as the viewing window is narrowed",
+						"Third Requirement: Technique C19 - Specifying alignment either to the left OR right in CSS Technique G169 - Aligning text on only one side",
+						"Technique C19 - Specifying alignment either to the left OR right in CSS",
+						"Technique G169 - Aligning text on only one side",
+						"Fourth Requirement: Technique C21 - Specifying line spacing in CSS",
+						"Technique C21 - Specifying line spacing in CSS",
+						"Fifth Requirement: Technique H87 - Not interfering with the user agent's reflow of text as the viewing window is narrowed",
+						"Technique H87 - Not interfering with the user agent's reflow of text as the viewing window is narrowed",
+						"Future Link - Presenting text in sans serif font or providing a mechanism to achieve this",
+						"Future Link - Using upper and lower case according to the spelling conventions of the text language",
+						"Future Link - Providing sufficient inter-column spacing",
+						"Future Link - Avoiding centrally aligned text",
+						"Future Link - Avoiding chunks of italic text",
+						"Future Link - Avoiding overuse of different styles on individual pages and in sites",
+						"Future Link - Making links visually distinct"
+					]
+				},
+				{
+					"id": "1.4.9",
+					"nome": "Images of Text (No Exception)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique C22 - Using CSS to control visual presentation of text",
+						"Technique G140 - Separating information and structure from presentation to enable different presentations",
+						"Technique C6 - Positioning content based on structural markup",
+						"Technique C13 - Using named font sizes",
+						"Technique C14 - Using em units for font sizes"
+					]
+				},
+				{
+					"id": "2.1.1",
+					"nome": "Keyboard",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.1.2",
+					"nome": "No Keyboard Trap",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.1.3",
+					"nome": "Keyboard (No Exception)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.1",
+					"nome": "Timing Adjustable",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.2",
+					"nome": "Pause, Stop, Hide",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.3",
+					"nome": "No Timing",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.4",
+					"nome": "Interruptions",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.2.5",
+					"nome": "Re-authenticating",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.3.1",
+					"nome": "Three Flashes or Below Threshold",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.3.2",
+					"nome": "Three Flashes",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "2.4.1",
+					"nome": "Bypass Blocks",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G1 - Adding a link at the top of each page that goes directly to the main content area",
+						"Technique H50 - Using structural elements to group links",
+						"Technique H69 - Providing heading elements at the beginning of each section of content",
+						"Technique C6 - Positioning content based on structural markup",
+						"Future Link - Providing keyboard access to important links and form controls",
+						"Future Link - Providing skip links to enhance page navigation",
+						"Future Link - Using accessibility supported technologies which allow structured navigation by user agents and assistive technologies"
+					]
+				},
+				{
+					"id": "2.4.2",
+					"nome": "Page Titled",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G127 - Identifying a Web page's relationship to a larger collection of Web pages",
+						"Future Link - Identifying the subject of the Web page",
+						"Future Link - Using unique titles for Web pages",
+						"Future Link - Providing a descriptive top-level page heading"
+					]
+				},
+				{
+					"id": "2.4.3",
+					"nome": "Focus Order",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G59 - Placing the interactive elements in an order that follows sequences and relationships within the content",
+						"Technique H4 - Creating a logical tab order through links, form controls, and objects",
+						"Technique C27 - Making the DOM order match the visual order",
+						"Future Link - Providing a highly visible highlighting mechanism for links or controls when they receive keyboard focus"
+					]
+				},
+				{
+					"id": "2.4.4",
+					"nome": "Link Purpose (In Context)",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G91 - Providing link text that describes the purpose of a link AND Technique H30 - Providing link text that describes the purpose of a link for anchor elements",
+						"Technique H78 - Identifying the purpose of a link using link text combined with its enclosing paragraph",
+						"Technique H80 - Identifying the purpose of a link using link text combined with the preceding heading element",
+						"Technique H2 - Combining adjacent image and text links for the same resource"
+					]
+				},
+				{
+					"id": "2.4.5",
+					"nome": "Multiple Ways",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G125 - Providing links to navigate to related Web pages",
+						"Technique G126 - Providing a list of links to all other Web pages",
+						"Technique G185 - Linking to all of the pages on the site from the home page"
+					]
+				},
+				{
+					"id": "2.4.6",
+					"nome": "Headings and Labels",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G130 - Providing descriptive headings",
+						"Technique G131 - Providing descriptive labels"
+					]
+				},
+				{
+					"id": "2.4.7",
+					"nome": "Focus Visible",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G149 - Using user interface components that are highlighted by the user agent when they receive focus",
+						"Technique G165 - Using the default focus indicator for the platform so that high visibility default focus indicators will carry over",
+						"Technique G195 - Using an author-supplied, highly visible focus indicator",
+						"Technique C15 - Using CSS to change the presentation of a user interface component when it receives focus",
+						"Future Link - Highlighting a link or control when the mouse hovers over it",
+						"Future Link - Providing a highly visible highlighting mechanism for links or controls when they receive keyboard focus"
+					]
+				},
+				{
+					"id": "2.4.8",
+					"nome": "Location",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Future Link - Providing a link to the home page or main page"
+					]
+				},
+				{
+					"id": "2.4.9",
+					"nome": "Link Purpose (Link Only)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G91 - Providing link text that describes the purpose of a link AND Technique H30 - Providing link text that describes the purpose of a link for anchor elements",
+						"Technique H78 - Identifying the purpose of a link using link text combined with its enclosing paragraph",
+						"Technique H2 - Combining adjacent image and text links for the same resource"
+					]
+				},
+				{
+					"id": "2.4.10",
+					"nome": "Section Headings",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.1",
+					"nome": "Language of Page",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.2",
+					"nome": "Language of Parts",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.3",
+					"nome": "Unusual Words",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.4",
+					"nome": "Abbreviations",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.5",
+					"nome": "Reading Level",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.1.6",
+					"nome": "Pronunciation",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.2.1",
+					"nome": "On Focus",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.2.2",
+					"nome": "On Input",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G80 - Providing a submit button to initiate a change of context Technique H32 - Providing submit buttons Technique H84 - Using a button with a select element to perform an action",
+						"Technique H32 - Providing submit buttons",
+						"Technique H84 - Using a button with a select element to perform an action"
+					]
+				},
+				{
+					"id": "3.2.3",
+					"nome": "Consistent Navigation",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": [
+						"Future Link - Using templates to ensure consistency across multiple Web pages"
+					]
+				},
+				{
+					"id": "3.2.4",
+					"nome": "Consistent Identification",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.2.5",
+					"nome": "Change on Request",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.1",
+					"nome": "Error Identification",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.2",
+					"nome": "Labels or Instructions",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G131 - Providing descriptive labels AND Technique G162 - Positioning labels to maximize predictability of relationships",
+						"Technique G167 - Using an adjacent button to label the purpose of a field",
+						"Technique H65 - Using the title attribute to identify form controls when the label element cannot be used"
+					]
+				},
+				{
+					"id": "3.3.3",
+					"nome": "Error Suggestion",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.4",
+					"nome": "Error Prevention (Legal, Financial, Data)",
+					"nivel": "AA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.5",
+					"nome": "Help",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "3.3.6",
+					"nome": "Error Prevention (All)",
+					"nivel": "AAA",
+					"resultado": "Pass",
+					"observacoes": []
+				},
+				{
+					"id": "4.1.1",
+					"nome": "Parsing",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G134 - Validating Web pages",
+						"Technique G192 - Fully conforming to specifications",
+						"Technique H74 - Ensuring that opening and closing tags are used according to specification",
+						"Technique H75 - Ensuring that Web pages are well-formed",
+						"Technique H88 - Using HTML according to spec"
+					]
+				},
+				{
+					"id": "4.1.2",
+					"nome": "Name, Role, Value",
+					"nivel": "A",
+					"resultado": "Pass",
+					"observacoes": [
+						"Technique G108 - Using markup features to expose the name and role, allow user-settable properties to be directly set, and provide notification of changes Technique H65 - Using the title attribute to identify form controls when the label element cannot be used Technique H88 - Using HTML according to spec Technique H91 - Using HTML form controls and links Technique SCR21 - Using functions of the Document Object Model (DOM) to add content to a page",
+						"Technique H65 - Using the title attribute to identify form controls when the label element cannot be used",
+						"Technique H88 - Using HTML according to spec",
+						"Technique H91 - Using HTML form controls and links",
+						"Technique SCR21 - Using functions of the Document Object Model (DOM) to add content to a page"
+					]
+				}
+			]
+		}
+	]
+}

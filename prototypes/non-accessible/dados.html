@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<!-- F2: ausência proposital do atributo lang -->
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Dados | Central Cidadã Vale Claro</title>
+		<link rel="icon" href="../shared/images/logo.svg" type="image/svg+xml">
+		<link rel="stylesheet" href="../shared/assets/base.css">
+		<link rel="stylesheet" href="css/estilo.css">
+		<script src="js/navegacao-mouse.js" defer></script>
+	</head>
+	<body>
+		<!-- F9: ausência de link para pular o menu, de regiões e de títulos -->
+		<div class="cabecalho">
+			<div class="container cabecalho__conteudo">
+				<a class="marca" href="index.html">
+					<img src="../shared/images/logo.svg" alt="" width="48" height="48">
+					<span>
+						Central Cidadã Vale Claro
+					</span>
+				</a>
+				<div class="menu">
+					<div class="menu__lista">
+						<a class="menu__link" href="index.html">
+							Início
+						</a>
+						<a class="menu__link" href="sobre.html">
+							Sobre
+						</a>
+						<a class="menu__link menu__link--atual" href="dados.html">
+							Dados
+						</a>
+						<!-- F5: item de menu em span, acionado somente pelo mouse -->
+						<span class="menu__link" data-destino="contato.html">
+							Contato
+						</span>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div>
+			<div class="secao secao--destaque">
+				<div class="container">
+					<!-- F7: título apenas visual, sem elemento de título -->
+					<div class="titulo-1">
+						Dados de atendimento
+					</div>
+					<p class="paragrafo">
+						Consulte quantos atendimentos cada serviço realizou entre janeiro e março.
+					</p>
+					<!-- F3: contraste insuficiente entre texto e fundo (css/estilo.css) -->
+					<p class="paragrafo texto-apoio">
+						Todos os números desta página são fictícios.
+					</p>
+				</div>
+			</div>
+
+			<div class="secao">
+				<div class="container">
+					<!-- F7: título apenas visual, sem elemento de título -->
+					<div class="titulo-2">
+						Atendimentos por serviço e mês
+					</div>
+					<p class="paragrafo">
+						Cada linha traz um serviço e cada coluna traz um mês. A última coluna soma os três meses.
+					</p>
+					<!-- F10: legenda fora da tabela e cabeçalhos marcados como células comuns -->
+					<div class="tabela__legenda">
+						Número de atendimentos no primeiro trimestre de 2026 (dados fictícios)
+					</div>
+					<table class="tabela">
+						<tbody>
+							<tr>
+								<td class="tabela__celula tabela__celula--linha tabela__celula--coluna">
+									Serviço
+								</td>
+								<td class="tabela__celula tabela__celula--coluna">
+									Janeiro
+								</td>
+								<td class="tabela__celula tabela__celula--coluna">
+									Fevereiro
+								</td>
+								<td class="tabela__celula tabela__celula--coluna">
+									Março
+								</td>
+								<td class="tabela__celula tabela__celula--coluna">
+									Total
+								</td>
+							</tr>
+							<tr>
+								<td class="tabela__celula tabela__celula--linha">
+									Emissão de documentos
+								</td>
+								<td class="tabela__celula">
+									420
+								</td>
+								<td class="tabela__celula">
+									385
+								</td>
+								<td class="tabela__celula">
+									460
+								</td>
+								<td class="tabela__celula">
+									1.265
+								</td>
+							</tr>
+							<tr>
+								<td class="tabela__celula tabela__celula--linha">
+									Programas sociais
+								</td>
+								<td class="tabela__celula">
+									310
+								</td>
+								<td class="tabela__celula">
+									342
+								</td>
+								<td class="tabela__celula">
+									365
+								</td>
+								<td class="tabela__celula">
+									1.017
+								</td>
+							</tr>
+							<tr>
+								<td class="tabela__celula tabela__celula--linha">
+									Orientação jurídica
+								</td>
+								<td class="tabela__celula">
+									128
+								</td>
+								<td class="tabela__celula">
+									140
+								</td>
+								<td class="tabela__celula">
+									151
+								</td>
+								<td class="tabela__celula">
+									419
+								</td>
+							</tr>
+							<tr>
+								<td class="tabela__celula tabela__celula--linha">
+									Cadastro de moradia
+								</td>
+								<td class="tabela__celula">
+									96
+								</td>
+								<td class="tabela__celula">
+									88
+								</td>
+								<td class="tabela__celula">
+									117
+								</td>
+								<td class="tabela__celula">
+									301
+								</td>
+							</tr>
+							<tr>
+								<td class="tabela__celula tabela__celula--linha">
+									Apoio ao emprego
+								</td>
+								<td class="tabela__celula">
+									205
+								</td>
+								<td class="tabela__celula">
+									231
+								</td>
+								<td class="tabela__celula">
+									248
+								</td>
+								<td class="tabela__celula">
+									684
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+
+		<div class="rodape">
+			<div class="container">
+				<!-- F3: contraste insuficiente entre texto e fundo (css/estilo.css) -->
+				<p class="rodape__texto">
+					Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.
+				</p>
+				<p class="rodape__texto">
+					Nenhum serviço ou dado apresentado neste site é real.
+				</p>
+			</div>
+		</div>
+	</body>
+</html>

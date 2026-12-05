@@ -1,0 +1,284 @@
+/*
+ * Estilos compartilhados pelas duas versões do protótipo.
+ *
+ * Este arquivo define o layout e a identidade visual e NÃO contém diferenças
+ * experimentais. O que muda entre as versões (contraste e foco) está em
+ * css/estilo.css de cada versão.
+ */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: #ffffff;
+	color: #1f2d3d;
+	font-family: "Segoe UI", Arial, sans-serif;
+	font-size: 1rem;
+	line-height: 1.6;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+a {
+	color: #1d4f80;
+}
+
+.container {
+	width: 100%;
+	max-width: 70rem;
+	margin: 0 auto;
+	padding: 0 1.25rem;
+}
+
+/* Cabeçalho e menu */
+
+.cabecalho {
+	border-bottom: 4px solid #1d4f80;
+	background: #f5f8fb;
+}
+
+.cabecalho__conteudo {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem 2rem;
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+}
+
+.marca {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	color: #16324f;
+	font-size: 1.2rem;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.menu__lista {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.menu__link {
+	display: block;
+	padding: 0.5rem 0.85rem;
+	border-bottom: 3px solid transparent;
+	color: #1d4f80;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.menu__link:hover {
+	text-decoration: underline;
+}
+
+.menu__link--atual {
+	border-bottom-color: #1d4f80;
+	color: #16324f;
+}
+
+/* Títulos: a aparência depende da classe, e não do elemento HTML */
+
+.titulo-1,
+.titulo-2,
+.titulo-3 {
+	margin: 0 0 0.75rem;
+	color: #16324f;
+	font-weight: 700;
+	line-height: 1.25;
+}
+
+.titulo-1 {
+	font-size: 2rem;
+}
+
+.titulo-2 {
+	font-size: 1.5rem;
+}
+
+.titulo-3 {
+	font-size: 1.15rem;
+}
+
+/* Blocos de conteúdo */
+
+.secao {
+	padding: 2.5rem 0;
+}
+
+.secao--destaque {
+	background: #edf3f9;
+}
+
+.colunas {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+	align-items: center;
+	gap: 2rem;
+}
+
+.paragrafo {
+	max-width: 42rem;
+	margin: 0 0 1rem;
+}
+
+.ilustracao {
+	width: 100%;
+	border-radius: 0.5rem;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+	gap: 1.25rem;
+	margin-top: 1.5rem;
+}
+
+.card {
+	padding: 1.25rem;
+	border: 1px solid #b9c9d8;
+	border-radius: 0.5rem;
+	background: #ffffff;
+}
+
+.card__acao {
+	margin-top: 0.75rem;
+}
+
+.botao {
+	display: inline-block;
+	padding: 0.75rem 1.5rem;
+	border: 0;
+	border-radius: 0.375rem;
+	background: #1d4f80;
+	color: #ffffff;
+	font: inherit;
+	font-weight: 600;
+	line-height: 1.6;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.botao:hover {
+	background: #16324f;
+}
+
+/* Tabela */
+
+.tabela {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.tabela__legenda {
+	padding: 0 0 0.75rem;
+	color: #16324f;
+	font-weight: 600;
+	text-align: left;
+}
+
+.tabela__celula {
+	padding: 0.6rem 0.75rem;
+	border: 1px solid #b9c9d8;
+	font-weight: 400;
+	text-align: right;
+}
+
+.tabela__celula--linha {
+	font-weight: 600;
+	text-align: left;
+}
+
+.tabela__celula--coluna {
+	background: #1d4f80;
+	color: #ffffff;
+	font-weight: 600;
+}
+
+/* Formulário */
+
+.formulario {
+	max-width: 36rem;
+}
+
+.campo {
+	margin-bottom: 1.25rem;
+}
+
+.campo__rotulo {
+	display: block;
+	margin-bottom: 0.35rem;
+	font-weight: 600;
+}
+
+.campo__controle {
+	display: block;
+	width: 100%;
+	padding: 0.65rem 0.75rem;
+	border: 1px solid #5a6b7b;
+	border-radius: 0.375rem;
+	background: #ffffff;
+	color: #1f2d3d;
+	font: inherit;
+}
+
+.campo__erro {
+	margin: 0.35rem 0 0;
+	color: #a32020;
+	font-weight: 600;
+}
+
+.campo__erro:empty {
+	display: none;
+}
+
+/*
+ * A região de mensagem vazia não usa display: none, para permanecer na árvore
+ * de acessibilidade e poder ser anunciada quando o texto mudar.
+ */
+.mensagem:not(:empty) {
+	margin: 1.25rem 0 0;
+	padding: 0.85rem 1rem;
+	border-left: 5px solid #1d4f80;
+	background: #edf3f9;
+	font-weight: 600;
+}
+
+/* Rodapé */
+
+.rodape {
+	padding: 1.75rem 0;
+	background: #16324f;
+}
+
+.rodape__texto {
+	margin: 0 0 0.35rem;
+}
+
+@media (max-width: 30rem) {
+	.titulo-1 {
+		font-size: 1.6rem;
+	}
+
+	.tabela {
+		font-size: 0.7rem;
+	}
+
+	.tabela__celula {
+		padding: 0.35rem 0.2rem;
+	}
+}

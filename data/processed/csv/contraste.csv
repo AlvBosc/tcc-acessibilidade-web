@@ -1,0 +1,101 @@
+﻿Página;Elemento;Exemplo;Cor do texto;Cor do fundo;Razão;Tamanho (px);Peso;Texto grande;Limite;Resultado;Critério;Falha F3;Elementos
+Protótipo não acessível – Início;span;Central Cidadã Vale Claro;#16324f;#f5f8fb;12,28:1;19.2;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Início;a.menu__link.menu__link--atual;Início;#16324f;#f5f8fb;12,28:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Início;a.menu__link;Sobre;#1d4f80;#f5f8fb;7,93:1;16;600;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo não acessível – Início;div.titulo-1;Serviços e informações para a população;#16324f;#edf3f9;11,71:1;32;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Início;p.paragrafo;A Central Cidadã reúne, em um só lugar, orientações sobre documentos, programas ;#1f2d3d;#edf3f9;12,51:1;16;400;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo não acessível – Início;p.paragrafo.texto-apoio;Atendimento de segunda a sexta-feira, das 8h às 17h.;#93a3b3;#edf3f9;2,31:1;16;400;Não;4.5;Reprovado;1.4.3;Sim;1
+Protótipo não acessível – Início;div.botao;Falar com a Central;#ffffff;#1d4f80;8,45:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Início;div.titulo-2;Conteúdos em destaque;#16324f;#ffffff;13,09:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Início;p.paragrafo;Conheça a instituição e consulte as informações mais procuradas.;#1f2d3d;#ffffff;13,99:1;16;400;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo não acessível – Início;div.titulo-3;Quem somos;#16324f;#ffffff;13,09:1;18.4;700;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo não acessível – Início;a;Clique aqui;#1d4f80;#ffffff;8,45:1;16;400;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo não acessível – Início;div.titulo-2;Visite a unidade;#16324f;#edf3f9;11,71:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Início;p.rodape__texto;Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.;#5f7d9b;#16324f;3,05:1;16;400;Não;4.5;Reprovado;1.4.3;Sim;2
+Protótipo não acessível – Sobre;span;Central Cidadã Vale Claro;#16324f;#f5f8fb;12,28:1;19.2;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Sobre;a.menu__link;Início;#1d4f80;#f5f8fb;7,93:1;16;600;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo não acessível – Sobre;a.menu__link.menu__link--atual;Sobre;#16324f;#f5f8fb;12,28:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Sobre;div.titulo-1;Sobre a Central Cidadã;#16324f;#edf3f9;11,71:1;32;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Sobre;p.paragrafo;A Central Cidadã Vale Claro orienta moradores sobre serviços públicos e encaminh;#1f2d3d;#edf3f9;12,51:1;16;400;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo não acessível – Sobre;p.paragrafo.texto-apoio;Informações institucionais de caráter fictício.;#93a3b3;#edf3f9;2,31:1;16;400;Não;4.5;Reprovado;1.4.3;Sim;1
+Protótipo não acessível – Sobre;div.titulo-2;Nossa história;#16324f;#ffffff;13,09:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Sobre;p.paragrafo;A Central foi criada em 2012 para reduzir o deslocamento entre setores. O atendi;#1f2d3d;#ffffff;13,99:1;16;400;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo não acessível – Sobre;div.titulo-3;Ampliação da unidade;#16324f;#ffffff;13,09:1;18.4;700;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Sobre;div.titulo-2;Como trabalhamos;#16324f;#edf3f9;11,71:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Sobre;div.titulo-3;Planejamento;#16324f;#edf3f9;11,71:1;18.4;700;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo não acessível – Sobre;a;Clique aqui;#1d4f80;#edf3f9;7,56:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Sobre;p.rodape__texto;Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.;#5f7d9b;#16324f;3,05:1;16;400;Não;4.5;Reprovado;1.4.3;Sim;2
+Protótipo não acessível – Dados;span;Central Cidadã Vale Claro;#16324f;#f5f8fb;12,28:1;19.2;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Dados;a.menu__link;Início;#1d4f80;#f5f8fb;7,93:1;16;600;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo não acessível – Dados;a.menu__link.menu__link--atual;Dados;#16324f;#f5f8fb;12,28:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Dados;div.titulo-1;Dados de atendimento;#16324f;#edf3f9;11,71:1;32;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Dados;p.paragrafo;Consulte quantos atendimentos cada serviço realizou entre janeiro e março.;#1f2d3d;#edf3f9;12,51:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Dados;p.paragrafo.texto-apoio;Todos os números desta página são fictícios.;#93a3b3;#edf3f9;2,31:1;16;400;Não;4.5;Reprovado;1.4.3;Sim;1
+Protótipo não acessível – Dados;div.titulo-2;Atendimentos por serviço e mês;#16324f;#ffffff;13,09:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Dados;p.paragrafo;Cada linha traz um serviço e cada coluna traz um mês. A última coluna soma os tr;#1f2d3d;#ffffff;13,99:1;16;400;Não;4.5;Aprovado;1.4.3;Não;21
+Protótipo não acessível – Dados;div.tabela__legenda;Número de atendimentos no primeiro trimestre de 2026 (dados fictícios);#16324f;#ffffff;13,09:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Dados;td.tabela__celula.tabela__celula--linha.tabela__celula--coluna;Serviço;#ffffff;#1d4f80;8,45:1;16;600;Não;4.5;Aprovado;1.4.3;Não;5
+Protótipo não acessível – Dados;td.tabela__celula.tabela__celula--linha;Emissão de documentos;#1f2d3d;#ffffff;13,99:1;16;600;Não;4.5;Aprovado;1.4.3;Não;5
+Protótipo não acessível – Dados;p.rodape__texto;Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.;#5f7d9b;#16324f;3,05:1;16;400;Não;4.5;Reprovado;1.4.3;Sim;2
+Protótipo não acessível – Contato;span;Central Cidadã Vale Claro;#16324f;#f5f8fb;12,28:1;19.2;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Contato;a.menu__link;Início;#1d4f80;#f5f8fb;7,93:1;16;600;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo não acessível – Contato;span.menu__link.menu__link--atual;Contato;#16324f;#f5f8fb;12,28:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Contato;div.titulo-1;Fale com a Central;#16324f;#edf3f9;11,71:1;32;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Contato;p.paragrafo;Envie uma dúvida ou sugestão. Todos os campos são obrigatórios.;#1f2d3d;#edf3f9;12,51:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Contato;p.paragrafo.texto-apoio;Demonstração: a mensagem não é enviada nem armazenada.;#93a3b3;#edf3f9;2,31:1;16;400;Não;4.5;Reprovado;1.4.3;Sim;1
+Protótipo não acessível – Contato;div.titulo-2;Formulário de contato;#16324f;#ffffff;13,09:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Contato;span.campo__rotulo;Nome;#1f2d3d;#ffffff;13,99:1;16;600;Não;4.5;Aprovado;1.4.3;Não;4
+Protótipo não acessível – Contato;div.botao;Enviar mensagem;#ffffff;#1d4f80;8,45:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo não acessível – Contato;p.rodape__texto;Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.;#5f7d9b;#16324f;3,05:1;16;400;Não;4.5;Reprovado;1.4.3;Sim;2
+Protótipo acessível – Início;a.pular;Ir para o conteúdo principal;#16324f;#ffffff;13,09:1;16;700;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Início;span;Central Cidadã Vale Claro;#16324f;#f5f8fb;12,28:1;19.2;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Início;a.menu__link.menu__link--atual;Início;#16324f;#f5f8fb;12,28:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Início;a.menu__link;Sobre;#1d4f80;#f5f8fb;7,93:1;16;600;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo acessível – Início;h1.titulo-1;Serviços e informações para a população;#16324f;#edf3f9;11,71:1;32;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Início;p.paragrafo;A Central Cidadã reúne, em um só lugar, orientações sobre documentos, programas ;#1f2d3d;#edf3f9;12,51:1;16;400;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo acessível – Início;p.paragrafo.texto-apoio;Atendimento de segunda a sexta-feira, das 8h às 17h.;#51616f;#edf3f9;5,71:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Início;a.botao;Falar com a Central;#ffffff;#1d4f80;8,45:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Início;h2.titulo-2;Conteúdos em destaque;#16324f;#ffffff;13,09:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Início;p.paragrafo;Conheça a instituição e consulte as informações mais procuradas.;#1f2d3d;#ffffff;13,99:1;16;400;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo acessível – Início;h3.titulo-3;Quem somos;#16324f;#ffffff;13,09:1;18.4;700;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo acessível – Início;a;Conhecer a instituição;#1d4f80;#ffffff;8,45:1;16;400;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo acessível – Início;h2.titulo-2;Visite a unidade;#16324f;#edf3f9;11,71:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Início;p.rodape__texto;Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.;#d6e0ea;#16324f;9,79:1;16;400;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo acessível – Sobre;a.pular;Ir para o conteúdo principal;#16324f;#ffffff;13,09:1;16;700;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;span;Central Cidadã Vale Claro;#16324f;#f5f8fb;12,28:1;19.2;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;a.menu__link;Início;#1d4f80;#f5f8fb;7,93:1;16;600;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo acessível – Sobre;a.menu__link.menu__link--atual;Sobre;#16324f;#f5f8fb;12,28:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;h1.titulo-1;Sobre a Central Cidadã;#16324f;#edf3f9;11,71:1;32;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;p.paragrafo;A Central Cidadã Vale Claro orienta moradores sobre serviços públicos e encaminh;#1f2d3d;#edf3f9;12,51:1;16;400;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo acessível – Sobre;p.paragrafo.texto-apoio;Informações institucionais de caráter fictício.;#51616f;#edf3f9;5,71:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;h2.titulo-2;Nossa história;#16324f;#ffffff;13,09:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;p.paragrafo;A Central foi criada em 2012 para reduzir o deslocamento entre setores. O atendi;#1f2d3d;#ffffff;13,99:1;16;400;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo acessível – Sobre;h3.titulo-3;Ampliação da unidade;#16324f;#ffffff;13,09:1;18.4;700;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;h2.titulo-2;Como trabalhamos;#16324f;#edf3f9;11,71:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;h3.titulo-3;Planejamento;#16324f;#edf3f9;11,71:1;18.4;700;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo acessível – Sobre;a;Consultar a tabela de atendimentos;#1d4f80;#edf3f9;7,56:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Sobre;p.rodape__texto;Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.;#d6e0ea;#16324f;9,79:1;16;400;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo acessível – Dados;a.pular;Ir para o conteúdo principal;#16324f;#ffffff;13,09:1;16;700;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Dados;span;Central Cidadã Vale Claro;#16324f;#f5f8fb;12,28:1;19.2;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Dados;a.menu__link;Início;#1d4f80;#f5f8fb;7,93:1;16;600;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo acessível – Dados;a.menu__link.menu__link--atual;Dados;#16324f;#f5f8fb;12,28:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Dados;h1.titulo-1;Dados de atendimento;#16324f;#edf3f9;11,71:1;32;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Dados;p.paragrafo;Consulte quantos atendimentos cada serviço realizou entre janeiro e março.;#1f2d3d;#edf3f9;12,51:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Dados;p.paragrafo.texto-apoio;Todos os números desta página são fictícios.;#51616f;#edf3f9;5,71:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Dados;h2.titulo-2;Atendimentos por serviço e mês;#16324f;#ffffff;13,09:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Dados;p.paragrafo;Cada linha traz um serviço e cada coluna traz um mês. A última coluna soma os tr;#1f2d3d;#ffffff;13,99:1;16;400;Não;4.5;Aprovado;1.4.3;Não;21
+Protótipo acessível – Dados;caption.tabela__legenda;Número de atendimentos no primeiro trimestre de 2026 (dados fictícios);#16324f;#ffffff;13,09:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Dados;th.tabela__celula.tabela__celula--linha.tabela__celula--coluna;Serviço;#ffffff;#1d4f80;8,45:1;16;600;Não;4.5;Aprovado;1.4.3;Não;5
+Protótipo acessível – Dados;th.tabela__celula.tabela__celula--linha;Emissão de documentos;#1f2d3d;#ffffff;13,99:1;16;600;Não;4.5;Aprovado;1.4.3;Não;5
+Protótipo acessível – Dados;p.rodape__texto;Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.;#d6e0ea;#16324f;9,79:1;16;400;Não;4.5;Aprovado;1.4.3;Não;2
+Protótipo acessível – Contato;a.pular;Ir para o conteúdo principal;#16324f;#ffffff;13,09:1;16;700;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Contato;span;Central Cidadã Vale Claro;#16324f;#f5f8fb;12,28:1;19.2;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Contato;a.menu__link;Início;#1d4f80;#f5f8fb;7,93:1;16;600;Não;4.5;Aprovado;1.4.3;Não;3
+Protótipo acessível – Contato;a.menu__link.menu__link--atual;Contato;#16324f;#f5f8fb;12,28:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Contato;h1.titulo-1;Fale com a Central;#16324f;#edf3f9;11,71:1;32;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Contato;p.paragrafo;Envie uma dúvida ou sugestão. Todos os campos são obrigatórios.;#1f2d3d;#edf3f9;12,51:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Contato;p.paragrafo.texto-apoio;Demonstração: a mensagem não é enviada nem armazenada.;#51616f;#edf3f9;5,71:1;16;400;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Contato;h2.titulo-2;Formulário de contato;#16324f;#ffffff;13,09:1;24;700;Sim;3;Aprovado;1.4.3;Não;1
+Protótipo acessível – Contato;label.campo__rotulo;Nome;#1f2d3d;#ffffff;13,99:1;16;600;Não;4.5;Aprovado;1.4.3;Não;4
+Protótipo acessível – Contato;button.botao;Enviar mensagem;#ffffff;#1d4f80;8,45:1;16;600;Não;4.5;Aprovado;1.4.3;Não;1
+Protótipo acessível – Contato;p.rodape__texto;Central Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.;#d6e0ea;#16324f;9,79:1;16;400;Não;4.5;Aprovado;1.4.3;Não;2

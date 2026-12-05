@@ -1,0 +1,66 @@
+{
+	"sessao": "2026-12-02T21-46-11",
+	"metodo": "GET com redirecionamentos",
+	"verificacoes": [
+		{
+			"id": "bad-antes",
+			"nome": "Demonstração W3C (não acessível)",
+			"url": "https://www.w3.org/WAI/demos/bad/before/home.html",
+			"dataHora": "2026-12-03T00:46:10.541Z",
+			"disponivel": true,
+			"statusHttp": 200,
+			"urlFinal": "https://www.w3.org/WAI/demos/bad/before/home.html",
+			"erro": null
+		},
+		{
+			"id": "bad-antes-relatorio",
+			"nome": "Demonstração W3C (não acessível) – relatório oficial",
+			"url": "https://www.w3.org/WAI/demos/bad/before/reports/home.html",
+			"dataHora": "2026-12-03T00:46:10.620Z",
+			"disponivel": true,
+			"statusHttp": 200,
+			"urlFinal": "https://www.w3.org/WAI/demos/bad/before/reports/home.html",
+			"erro": null
+		},
+		{
+			"id": "bad-depois",
+			"nome": "Demonstração W3C (acessível)",
+			"url": "https://www.w3.org/WAI/demos/bad/after/home.html",
+			"dataHora": "2026-12-03T00:46:10.650Z",
+			"disponivel": true,
+			"statusHttp": 200,
+			"urlFinal": "https://www.w3.org/WAI/demos/bad/after/home.html",
+			"erro": null
+		},
+		{
+			"id": "bad-depois-relatorio",
+			"nome": "Demonstração W3C (acessível) – relatório oficial",
+			"url": "https://www.w3.org/WAI/demos/bad/after/reports/home.html",
+			"dataHora": "2026-12-03T00:46:10.667Z",
+			"disponivel": true,
+			"statusHttp": 200,
+			"urlFinal": "https://www.w3.org/WAI/demos/bad/after/reports/home.html",
+			"erro": null
+		},
+		{
+			"id": "govbr-acessivel",
+			"nome": "gov.br – exemplo acessível",
+			"url": "https://www.gov.br/gestaodeconteudo/pt-br/modelo-de-capa/exemplo-de-pagina-acessivel",
+			"dataHora": "2026-12-03T00:46:10.686Z",
+			"disponivel": false,
+			"statusHttp": 404,
+			"urlFinal": "https://www.gov.br/gestaodeconteudo/pt-br/modelo-de-capa/exemplo-de-pagina-acessivel",
+			"erro": "HTTP 404"
+		},
+		{
+			"id": "govbr-nao-acessivel",
+			"nome": "gov.br – exemplo não acessível",
+			"url": "https://www.gov.br/gestaodeconteudo/pt-br/modelo-de-capa/exemplo-de-pagina-nao-acessivel",
+			"dataHora": "2026-12-03T00:46:10.876Z",
+			"disponivel": false,
+			"statusHttp": 404,
+			"urlFinal": "https://www.gov.br/gestaodeconteudo/pt-br/modelo-de-capa/exemplo-de-pagina-nao-acessivel",
+			"erro": "HTTP 404"
+		}
+	]
+}

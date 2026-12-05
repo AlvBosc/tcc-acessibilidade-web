@@ -1,0 +1,107 @@
+{
+	"pagina": "bad-depois",
+	"resumo": {
+		"errors": 0,
+		"contrastErrors": 0,
+		"alerts": 7,
+		"features": 17,
+		"structuralElements": 14,
+		"aria": 0
+	},
+	"aimScore": 9.8,
+	"detalhes": {
+		"errors": [],
+		"contrastErrors": [],
+		"alerts": [
+			{
+				"tipo": "No page regions",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Redundant link",
+				"quantidade": 4
+			},
+			{
+				"tipo": "Noscript element",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Very small text",
+				"quantidade": 1
+			}
+		],
+		"features": [
+			{
+				"tipo": "Alternative text",
+				"quantidade": 3
+			},
+			{
+				"tipo": "Null or empty alternative text",
+				"quantidade": 3
+			},
+			{
+				"tipo": "Linked image with alternative text",
+				"quantidade": 3
+			},
+			{
+				"tipo": "Form label",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Skip link",
+				"quantidade": 3
+			},
+			{
+				"tipo": "Skip link target",
+				"quantidade": 3
+			},
+			{
+				"tipo": "Language",
+				"quantidade": 1
+			}
+		],
+		"structuralElements": [
+			{
+				"tipo": "Heading level 1",
+				"quantidade": 2
+			},
+			{
+				"tipo": "Heading level 2",
+				"quantidade": 7
+			},
+			{
+				"tipo": "Unordered list",
+				"quantidade": 5
+			}
+		],
+		"aria": []
+	},
+	"data": "2026-12-04",
+	"semDetalhamento": [],
+	"capturas": [
+		{
+			"arquivo": "reports/wave/screenshots/wave-w3c-acessivel-print-1.png",
+			"conteudo": "Resumo e AIM Score",
+			"gravadoEm": "2026-12-04T05:20:46Z",
+			"sha256": "b3f3ea416e33292b5e9bb35f9af587355d1513bd70d38dabca8eb465acc1ded1"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-w3c-acessivel-print-2.png",
+			"conteudo": "Alerts",
+			"gravadoEm": "2026-12-04T05:21:17Z",
+			"sha256": "1007f7e9cf9348f88c39788f00ed04f5b7b2087c86b00d0cc2c3ec29316ae461"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-w3c-acessivel-print-3.png",
+			"conteudo": "Features",
+			"gravadoEm": "2026-12-04T05:21:56Z",
+			"sha256": "a0b5b93ccff04eb92bf3152aebdf001d951cfede3a6eb281944e33818c18565d"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-w3c-acessivel-print-4.png",
+			"conteudo": "Structural Elements",
+			"gravadoEm": "2026-12-04T05:23:08Z",
+			"sha256": "b3efc7921583667dcb3570d516eab63cc0175082d0deda92b99c9ad338facbf4"
+		}
+	]
+}

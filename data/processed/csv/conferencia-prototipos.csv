@@ -1,0 +1,12 @@
+﻿Falha;Nome;Critério;Implementação conferida
+F1;Ausência de texto alternativo;1.1.1;Sim
+F2;Ausência de identificação do idioma;3.1.1;Sim
+F3;Contraste insuficiente de texto;1.4.3;Sim
+F4;Campos sem identificação acessível;4.1.2;Sim
+F5;Elementos inacessíveis por teclado;2.1.1;Sim
+F6;Ausência de indicação visual de foco;2.4.7;Sim
+F7;Relações semânticas inadequadas nos títulos;1.3.1;Sim
+F8;Links com propósito insuficientemente identificado;2.4.4;Sim
+F9;Ausência de mecanismo para ignorar blocos repetidos;2.4.1;Sim
+F10;Tabelas sem relações semânticas adequadas;1.3.1;Sim
+F11;Mensagens de status não anunciadas;4.1.3;Sim

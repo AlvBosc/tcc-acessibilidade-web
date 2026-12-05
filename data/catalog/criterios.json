@@ -1,0 +1,407 @@
+{
+	"fonte": "https://www.w3.org/TR/WCAG21/",
+	"versao": "Recomendação de 6 de maio de 2025",
+	"observacao": "Nomes em português de uso corrente, sem valor normativo. Número, nome oficial e nível foram extraídos da especificação em inglês.",
+	"criterios": [
+		{
+			"id": "1.1.1",
+			"nome": "Conteúdo não textual",
+			"nomeOficial": "Non-text Content",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.2.1",
+			"nome": "Apenas áudio e apenas vídeo (pré-gravado)",
+			"nomeOficial": "Audio-only and Video-only (Prerecorded)",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.2.2",
+			"nome": "Legendas (pré-gravadas)",
+			"nomeOficial": "Captions (Prerecorded)",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.2.3",
+			"nome": "Audiodescrição ou mídia alternativa (pré-gravada)",
+			"nomeOficial": "Audio Description or Media Alternative (Prerecorded)",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.2.4",
+			"nome": "Legendas (ao vivo)",
+			"nomeOficial": "Captions (Live)",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.2.5",
+			"nome": "Audiodescrição (pré-gravada)",
+			"nomeOficial": "Audio Description (Prerecorded)",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.3.1",
+			"nome": "Informações e relações",
+			"nomeOficial": "Info and Relationships",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.3.2",
+			"nome": "Sequência com significado",
+			"nomeOficial": "Meaningful Sequence",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.3.3",
+			"nome": "Características sensoriais",
+			"nomeOficial": "Sensory Characteristics",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.3.4",
+			"nome": "Orientação",
+			"nomeOficial": "Orientation",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "1.3.5",
+			"nome": "Identificar o objetivo de entrada",
+			"nomeOficial": "Identify Input Purpose",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "1.4.1",
+			"nome": "Utilização de cores",
+			"nomeOficial": "Use of Color",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.4.2",
+			"nome": "Controle de áudio",
+			"nomeOficial": "Audio Control",
+			"nivel": "A",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.4.3",
+			"nome": "Contraste (mínimo)",
+			"nomeOficial": "Contrast (Minimum)",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.4.4",
+			"nome": "Redimensionar texto",
+			"nomeOficial": "Resize Text",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.4.5",
+			"nome": "Imagens de texto",
+			"nomeOficial": "Images of Text",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "1.4.10",
+			"nome": "Realinhar (reflow)",
+			"nomeOficial": "Reflow",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "1.4.11",
+			"nome": "Contraste não textual",
+			"nomeOficial": "Non-text Contrast",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "1.4.12",
+			"nome": "Espaçamento de texto",
+			"nomeOficial": "Text Spacing",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "1.4.13",
+			"nome": "Conteúdo em foco por mouse ou teclado",
+			"nomeOficial": "Content on Hover or Focus",
+			"nivel": "AA",
+			"principio": "Perceptível",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "2.1.1",
+			"nome": "Teclado",
+			"nomeOficial": "Keyboard",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.1.2",
+			"nome": "Sem bloqueio do teclado",
+			"nomeOficial": "No Keyboard Trap",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.1.4",
+			"nome": "Atalhos de teclado por caractere",
+			"nomeOficial": "Character Key Shortcuts",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "2.2.1",
+			"nome": "Ajustável por temporização",
+			"nomeOficial": "Timing Adjustable",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.2.2",
+			"nome": "Colocar em pausa, parar, ocultar",
+			"nomeOficial": "Pause, Stop, Hide",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.3.1",
+			"nome": "Três flashes ou abaixo do limite",
+			"nomeOficial": "Three Flashes or Below Threshold",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.4.1",
+			"nome": "Ignorar blocos",
+			"nomeOficial": "Bypass Blocks",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.4.2",
+			"nome": "Página com título",
+			"nomeOficial": "Page Titled",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.4.3",
+			"nome": "Ordem do foco",
+			"nomeOficial": "Focus Order",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.4.4",
+			"nome": "Finalidade do link (em contexto)",
+			"nomeOficial": "Link Purpose (In Context)",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.4.5",
+			"nome": "Várias formas",
+			"nomeOficial": "Multiple Ways",
+			"nivel": "AA",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.4.6",
+			"nome": "Cabeçalhos e rótulos",
+			"nomeOficial": "Headings and Labels",
+			"nivel": "AA",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.4.7",
+			"nome": "Foco visível",
+			"nomeOficial": "Focus Visible",
+			"nivel": "AA",
+			"principio": "Operável",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "2.5.1",
+			"nome": "Gestos de acionamento",
+			"nomeOficial": "Pointer Gestures",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "2.5.2",
+			"nome": "Cancelamento de acionamento",
+			"nomeOficial": "Pointer Cancellation",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "2.5.3",
+			"nome": "Rótulo no nome acessível",
+			"nomeOficial": "Label in Name",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "2.5.4",
+			"nome": "Atuação em movimento",
+			"nomeOficial": "Motion Actuation",
+			"nivel": "A",
+			"principio": "Operável",
+			"introduzidoNa": "2.1"
+		},
+		{
+			"id": "3.1.1",
+			"nome": "Idioma da página",
+			"nomeOficial": "Language of Page",
+			"nivel": "A",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.1.2",
+			"nome": "Idioma das partes",
+			"nomeOficial": "Language of Parts",
+			"nivel": "AA",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.2.1",
+			"nome": "Em foco",
+			"nomeOficial": "On Focus",
+			"nivel": "A",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.2.2",
+			"nome": "Em entrada",
+			"nomeOficial": "On Input",
+			"nivel": "A",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.2.3",
+			"nome": "Navegação consistente",
+			"nomeOficial": "Consistent Navigation",
+			"nivel": "AA",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.2.4",
+			"nome": "Identificação consistente",
+			"nomeOficial": "Consistent Identification",
+			"nivel": "AA",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.3.1",
+			"nome": "Identificação do erro",
+			"nomeOficial": "Error Identification",
+			"nivel": "A",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.3.2",
+			"nome": "Rótulos ou instruções",
+			"nomeOficial": "Labels or Instructions",
+			"nivel": "A",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.3.3",
+			"nome": "Sugestão de erro",
+			"nomeOficial": "Error Suggestion",
+			"nivel": "AA",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "3.3.4",
+			"nome": "Prevenção de erros (legal, financeiro, dados)",
+			"nomeOficial": "Error Prevention (Legal, Financial, Data)",
+			"nivel": "AA",
+			"principio": "Compreensível",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "4.1.1",
+			"nome": "Análise (parsing)",
+			"nomeOficial": "Parsing",
+			"nivel": "A",
+			"principio": "Robusto",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "4.1.2",
+			"nome": "Nome, função, valor",
+			"nomeOficial": "Name, Role, Value",
+			"nivel": "A",
+			"principio": "Robusto",
+			"introduzidoNa": "2.0"
+		},
+		{
+			"id": "4.1.3",
+			"nome": "Mensagens de status",
+			"nomeOficial": "Status Messages",
+			"nivel": "AA",
+			"principio": "Robusto",
+			"introduzidoNa": "2.1"
+		}
+	]
+}

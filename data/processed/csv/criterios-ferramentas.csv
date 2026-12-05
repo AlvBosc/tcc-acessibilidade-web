@@ -1,0 +1,13 @@
+﻿Critério;Lighthouse;WAVE;axe-core;axe DevTools;Falhas do catálogo com este critério principal
+1.1.1;3;4;3;3;F1
+1.3.1;1;1;0;4;"F7; F10"
+1.4.3;5;5;5;5;F3
+2.1.1;0;0;0;0;F5
+2.4.1;0;0;0;0;F9
+2.4.4;1;1;1;1;F8
+2.4.6;0;1;0;0;Nenhuma
+2.4.7;0;0;0;0;F6
+3.1.1;5;5;5;5;F2
+3.3.2;0;1;0;0;Nenhuma
+4.1.2;2;0;2;2;F4
+4.1.3;0;0;0;0;F11

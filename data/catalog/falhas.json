@@ -1,0 +1,344 @@
+{
+	"origem": "Falhas previstas na implementação do protótipo não acessível. Os identificadores F1 a F11 são os do quadro da seção 7.5 do TCC. A associação com critérios e elementos é uma operacionalização deste projeto, ainda não aprovada pela orientação. O catálogo é uma referência de implementação, e não uma comprovação independente de todas as barreiras.",
+	"falhas": [
+		{
+			"id": "F1",
+			"nome": "Ausência de texto alternativo",
+			"descricao": "Imagens informativas sem o atributo alt e sem outra alternativa textual.",
+			"justificativaNormativa": "As imagens transmitem informação e não se enquadram nas exceções do critério. Não há alt, aria-label, aria-labelledby, title ou texto equivalente próximo. O logotipo não faz parte da falha: ele é decorativo, porque o nome da instituição está escrito ao lado.",
+			"criterioPrincipal": "1.1.1",
+			"criteriosSecundarios": [],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "index",
+					"seletor": "img.ilustracao"
+				},
+				{
+					"pagina": "sobre",
+					"seletor": "img.ilustracao"
+				}
+			],
+			"impactoPotencial": "Quem usa leitor de tela não recebe a informação da imagem e pode ouvir o nome do arquivo.",
+			"deteccaoAutomatica": "Presença do atributo: sim. Qualidade do texto: não.",
+			"conferenciaAutomatizada": "O teste lê o atributo alt das imagens: ausente na versão não acessível e com mais de 20 caracteres na acessível.",
+			"codigoAntes": "<img\n\tclass=\"ilustracao\"\n\tsrc=\"../shared/images/atendimento.svg\"\n>",
+			"codigoDepois": "<img\n\tclass=\"ilustracao\"\n\tsrc=\"../shared/images/atendimento.svg\"\n\talt=\"Atendente atrás de um balcão entrega uma folha a uma cidadã\"\n>"
+		},
+		{
+			"id": "F2",
+			"nome": "Ausência de identificação do idioma",
+			"descricao": "O elemento html não declara o idioma da página.",
+			"justificativaNormativa": "O idioma padrão não pode ser determinado por software, pois não há lang no elemento html nem outro mecanismo.",
+			"criterioPrincipal": "3.1.1",
+			"criteriosSecundarios": [],
+			"abrangencia": "pagina",
+			"elementos": [
+				{
+					"pagina": "index",
+					"seletor": "html"
+				},
+				{
+					"pagina": "sobre",
+					"seletor": "html"
+				},
+				{
+					"pagina": "dados",
+					"seletor": "html"
+				},
+				{
+					"pagina": "contato",
+					"seletor": "html"
+				}
+			],
+			"impactoPotencial": "O leitor de tela pode usar a pronúncia de outro idioma.",
+			"deteccaoAutomatica": "Sim, por presença e validade do atributo.",
+			"conferenciaAutomatizada": "O teste lê o atributo lang do elemento html: ausente na versão não acessível e pt-BR na acessível.",
+			"codigoAntes": "<html>",
+			"codigoDepois": "<html lang=\"pt-BR\">"
+		},
+		{
+			"id": "F3",
+			"nome": "Contraste insuficiente de texto",
+			"descricao": "Textos de apoio e do rodapé com razão de contraste abaixo de 4,5:1.",
+			"justificativaNormativa": "São textos comuns (16 px, peso normal), sem as exceções de texto grande, incidental ou logotipo.",
+			"criterioPrincipal": "1.4.3",
+			"criteriosSecundarios": [],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "index",
+					"seletor": ".texto-apoio, .rodape__texto"
+				},
+				{
+					"pagina": "sobre",
+					"seletor": ".texto-apoio, .rodape__texto"
+				},
+				{
+					"pagina": "dados",
+					"seletor": ".texto-apoio, .rodape__texto"
+				},
+				{
+					"pagina": "contato",
+					"seletor": ".texto-apoio, .rodape__texto"
+				}
+			],
+			"impactoPotencial": "Dificulta a leitura para pessoas com baixa visão ou em telas com reflexo.",
+			"deteccaoAutomatica": "Sim, sobre fundos de cor sólida.",
+			"conferenciaAutomatizada": "O teste calcula a razão de contraste a partir das cores do navegador: abaixo de 4,5:1 na versão não acessível e igual ou acima na acessível.",
+			"codigoAntes": ".texto-apoio {\n\tcolor: #93a3b3;\n}",
+			"codigoDepois": ".texto-apoio {\n\tcolor: #51616f;\n}"
+		},
+		{
+			"id": "F4",
+			"nome": "Campos sem identificação acessível",
+			"descricao": "O rótulo é visível, mas não está associado ao campo.",
+			"justificativaNormativa": "O critério 3.3.2 não é violado, porque o rótulo está visível. São violados o 4.1.2, pois o campo não tem nome acessível, e o 1.3.1, pois a relação visual entre rótulo e campo não é determinável por software. Os campos não têm placeholder nem title, que poderiam fornecer um nome.",
+			"criterioPrincipal": "4.1.2",
+			"criteriosSecundarios": [
+				"1.3.1"
+			],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "contato",
+					"seletor": ".campo__controle"
+				}
+			],
+			"impactoPotencial": "O leitor de tela anuncia o tipo do campo sem dizer o que deve ser preenchido.",
+			"deteccaoAutomatica": "Sim, pela ausência de nome acessível.",
+			"conferenciaAutomatizada": "O teste lê o nome de cada campo na árvore de acessibilidade do Chrome: vazio na versão não acessível e igual ao rótulo na acessível.",
+			"codigoAntes": "<span class=\"campo__rotulo\">\n\tNome\n</span>\n<input id=\"nome\" type=\"text\">",
+			"codigoDepois": "<label class=\"campo__rotulo\" for=\"nome\">\n\tNome\n</label>\n<input id=\"nome\" type=\"text\">"
+		},
+		{
+			"id": "F5",
+			"nome": "Elementos inacessíveis por teclado",
+			"descricao": "Um item de menu, um botão de chamada e o botão de envio são div ou span acionados só pelo clique.",
+			"justificativaNormativa": "A função não pode ser operada pelo teclado: os elementos não recebem foco e não tratam teclas. Também não expõem função (4.1.2). O formulário tem mais de um campo de texto e nenhum botão nativo, então Enter não o envia.",
+			"criterioPrincipal": "2.1.1",
+			"criteriosSecundarios": [
+				"4.1.2"
+			],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "index",
+					"seletor": "span.menu__link"
+				},
+				{
+					"pagina": "sobre",
+					"seletor": "span.menu__link"
+				},
+				{
+					"pagina": "dados",
+					"seletor": "span.menu__link"
+				},
+				{
+					"pagina": "contato",
+					"seletor": "span.menu__link"
+				},
+				{
+					"pagina": "index",
+					"seletor": "div.botao"
+				},
+				{
+					"pagina": "contato",
+					"seletor": "div.botao"
+				}
+			],
+			"impactoPotencial": "Quem não usa mouse não chega à página Contato pelo menu e não envia o formulário.",
+			"deteccaoAutomatica": "Limitada: o evento de clique é registrado por JavaScript, e um div não revela sua função.",
+			"conferenciaAutomatizada": "O teste aciona a tecla Tab por script e confere se o item Contato e o botão de envio recebem foco. Também aciona Enter e Espaço no envio.",
+			"codigoAntes": "<div class=\"botao\" data-destino=\"contato.html\">\n\tFalar com a Central\n</div>",
+			"codigoDepois": "<a class=\"botao\" href=\"contato.html\">\n\tFalar com a Central\n</a>"
+		},
+		{
+			"id": "F6",
+			"nome": "Ausência de indicação visual de foco",
+			"descricao": "O contorno de foco foi removido sem substituto.",
+			"justificativaNormativa": "Remover o outline só viola o critério quando não há outro indicador. Nos links, nenhum outro estilo muda com o foco. Nos campos de texto, o cursor de digitação ainda é visível, por isso a falha é catalogada somente nos links.",
+			"criterioPrincipal": "2.4.7",
+			"criteriosSecundarios": [],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "index",
+					"seletor": "a[href]"
+				},
+				{
+					"pagina": "sobre",
+					"seletor": "a[href]"
+				},
+				{
+					"pagina": "dados",
+					"seletor": "a[href]"
+				},
+				{
+					"pagina": "contato",
+					"seletor": "a[href]"
+				}
+			],
+			"impactoPotencial": "Quem navega pelo teclado não sabe em que ponto da página está.",
+			"deteccaoAutomatica": "Limitada: depende de comparar a aparência com e sem foco.",
+			"conferenciaAutomatizada": "O teste aciona a tecla Tab por script e lê a espessura do contorno de cada elemento focado: zero na versão não acessível e ao menos 2 px na acessível.",
+			"codigoAntes": "*:focus {\n\toutline: none;\n}",
+			"codigoDepois": ":focus-visible {\n\toutline: 3px solid #b34700;\n\toutline-offset: 3px;\n}"
+		},
+		{
+			"id": "F7",
+			"nome": "Relações semânticas inadequadas nos títulos",
+			"descricao": "Textos com aparência e função de título são elementos div.",
+			"justificativaNormativa": "A estrutura transmitida pela apresentação visual não é determinável por software. A falha não consiste em pular níveis de título, o que isoladamente é só uma recomendação.",
+			"criterioPrincipal": "1.3.1",
+			"criteriosSecundarios": [],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "index",
+					"seletor": ".titulo-1, .titulo-2, .titulo-3"
+				},
+				{
+					"pagina": "sobre",
+					"seletor": ".titulo-1, .titulo-2, .titulo-3"
+				},
+				{
+					"pagina": "dados",
+					"seletor": ".titulo-1, .titulo-2, .titulo-3"
+				},
+				{
+					"pagina": "contato",
+					"seletor": ".titulo-1, .titulo-2, .titulo-3"
+				}
+			],
+			"impactoPotencial": "O leitor de tela não lista os títulos nem permite saltar entre as seções.",
+			"deteccaoAutomatica": "Limitada: exige interpretar a função visual do texto.",
+			"conferenciaAutomatizada": "O teste conta os títulos visuais e os elementos de título: nenhum elemento de título na versão não acessível e a mesma quantidade, em níveis coerentes, na acessível.",
+			"codigoAntes": "<div class=\"titulo-1\">\n\tServiços e informações para a população\n</div>",
+			"codigoDepois": "<h1 class=\"titulo-1\">\n\tServiços e informações para a população\n</h1>"
+		},
+		{
+			"id": "F8",
+			"nome": "Links com propósito insuficientemente identificado",
+			"descricao": "Links com o texto \"Clique aqui\", isolados em um bloco próprio.",
+			"justificativaNormativa": "Texto genérico só viola o critério quando o contexto determinável por software também não esclarece o destino. Aqui o link não está na mesma frase, parágrafo, item de lista ou célula que o descreve, e não há título semântico, aria-label ou aria-describedby.",
+			"criterioPrincipal": "2.4.4",
+			"criteriosSecundarios": [],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "index",
+					"seletor": ".card__acao a"
+				},
+				{
+					"pagina": "sobre",
+					"seletor": ".card__acao a"
+				}
+			],
+			"impactoPotencial": "Na lista de links do leitor de tela, os destinos não se distinguem.",
+			"deteccaoAutomatica": "Limitada: algumas ferramentas comparam o texto com listas de termos genéricos.",
+			"conferenciaAutomatizada": "O teste lê o texto dos links e confere se há um contexto determinável por software.",
+			"codigoAntes": "<a href=\"sobre.html\">\n\tClique aqui\n</a>",
+			"codigoDepois": "<a href=\"sobre.html\">\n\tConhecer a instituição\n</a>"
+		},
+		{
+			"id": "F9",
+			"nome": "Ausência de mecanismo para ignorar blocos repetidos",
+			"descricao": "Não há link para pular o menu, regiões semânticas nem títulos.",
+			"justificativaNormativa": "Títulos ou regiões já são técnicas aceitas para este critério. Por isso a falha só existe porque nenhum deles está presente, o que a torna dependente da F7.",
+			"criterioPrincipal": "2.4.1",
+			"criteriosSecundarios": [],
+			"abrangencia": "pagina",
+			"elementos": [
+				{
+					"pagina": "index",
+					"seletor": "html"
+				},
+				{
+					"pagina": "sobre",
+					"seletor": "html"
+				},
+				{
+					"pagina": "dados",
+					"seletor": "html"
+				},
+				{
+					"pagina": "contato",
+					"seletor": "html"
+				}
+			],
+			"impactoPotencial": "Quem usa teclado ou leitor de tela percorre o menu de novo em cada página.",
+			"deteccaoAutomatica": "Sim, pela ausência conjunta dos mecanismos conhecidos.",
+			"conferenciaAutomatizada": "O teste procura regiões e links internos na versão não acessível. Na acessível, aciona o link de pular por script e confere o destino do foco.",
+			"codigoAntes": "<div class=\"cabecalho\">\n\t<!-- menu -->\n</div>\n<div>\n\t<!-- conteúdo -->\n</div>",
+			"codigoDepois": "<a class=\"pular\" href=\"#conteudo\">\n\tIr para o conteúdo principal\n</a>\n<header class=\"cabecalho\">\n\t<!-- menu -->\n</header>\n<main id=\"conteudo\" tabindex=\"-1\">\n\t<!-- conteúdo -->\n</main>"
+		},
+		{
+			"id": "F10",
+			"nome": "Tabelas sem relações semânticas adequadas",
+			"descricao": "Cabeçalhos de linha e coluna são células comuns, e a legenda está fora da tabela.",
+			"justificativaNormativa": "A relação entre célula e cabeçalho, transmitida por cor e negrito, não é determinável por software. A falta de caption, isoladamente, não seria uma violação.",
+			"criterioPrincipal": "1.3.1",
+			"criteriosSecundarios": [],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "dados",
+					"seletor": "table.tabela"
+				}
+			],
+			"impactoPotencial": "O leitor de tela lê o número sem informar o serviço e o mês.",
+			"deteccaoAutomatica": "Limitada: depende de reconhecer uma tabela de dados sem cabeçalhos.",
+			"conferenciaAutomatizada": "O teste conta caption, th e scope: ausentes na versão não acessível e presentes na acessível.",
+			"codigoAntes": "<td class=\"tabela__celula\">\n\tServiço\n</td>",
+			"codigoDepois": "<th scope=\"col\" class=\"tabela__celula\">\n\tServiço\n</th>"
+		},
+		{
+			"id": "F11",
+			"nome": "Mensagens de status não anunciadas",
+			"descricao": "Resumo de erros e confirmação mudam na tela sem região de status.",
+			"justificativaNormativa": "São mensagens de status: informam erro ou resultado sem mudança de contexto. Nenhuma função ou propriedade permite que sejam apresentadas sem receber foco. Os erros estão em texto, por isso o critério 3.3.1 não é violado.",
+			"criterioPrincipal": "4.1.3",
+			"criteriosSecundarios": [],
+			"abrangencia": "elemento",
+			"elementos": [
+				{
+					"pagina": "contato",
+					"seletor": "#mensagem-status"
+				}
+			],
+			"impactoPotencial": "Quem usa leitor de tela não sabe se o envio deu certo ou falhou.",
+			"deteccaoAutomatica": "Limitada: a mensagem só existe depois da interação.",
+			"conferenciaAutomatizada": "O teste procura uma região de status em torno da mensagem: ausente na versão não acessível e presente na acessível.",
+			"codigoAntes": "<div id=\"mensagem-status\"></div>",
+			"codigoDepois": "<div id=\"mensagem-status\" role=\"status\"></div>"
+		}
+	],
+	"diferencasAuxiliares": [
+		{
+			"id": "D1",
+			"descricao": "aria-current=\"page\" no item de menu da página atual, só na versão acessível.",
+			"natureza": "Boa prática associada ao critério 1.3.1; não é contada como falha experimental."
+		},
+		{
+			"id": "D2",
+			"descricao": "Menu em lista (ul/li) e cards em article na versão acessível; div na não acessível.",
+			"natureza": "Marcação semântica prevista na seção 7.5 do TCC; não é contada como falha."
+		},
+		{
+			"id": "D3",
+			"descricao": "Na versão acessível, aria-describedby, aria-invalid e foco no primeiro campo com erro.",
+			"natureza": "Complemento da correção F11, associado aos critérios 1.3.1 e 4.1.2."
+		},
+		{
+			"id": "D4",
+			"descricao": "O texto do link de pular existe somente na versão acessível.",
+			"natureza": "Consequência da correção F9."
+		},
+		{
+			"id": "D5",
+			"descricao": "O texto dos links da falha F8 é diferente nas duas versões.",
+			"natureza": "Consequência da correção F8."
+		}
+	]
+}

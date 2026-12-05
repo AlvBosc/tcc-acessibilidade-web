@@ -1,0 +1,53 @@
+/* Página de apresentação do projeto */
+
+body {
+	margin: 0;
+	background: #f3f6f9;
+	color: #1f2d3d;
+	font-family: "Segoe UI", Arial, sans-serif;
+	line-height: 1.6;
+}
+
+main {
+	max-width: 46rem;
+	margin: 0 auto;
+	padding: 2.5rem 1.5rem;
+}
+
+h1,
+h2 {
+	color: #16324f;
+	line-height: 1.25;
+}
+
+h2 {
+	margin: 0 0 0.5rem;
+	font-size: 1.25rem;
+}
+
+a {
+	color: #1d4f80;
+	font-weight: 600;
+}
+
+:focus-visible {
+	outline: 3px solid #b34700;
+	outline-offset: 2px;
+}
+
+.cartao {
+	margin: 1.25rem 0;
+	padding: 1.25rem 1.5rem;
+	border: 1px solid #b9c9d8;
+	border-left: 6px solid #1d4f80;
+	border-radius: 0.4rem;
+	background: #ffffff;
+}
+
+.cartao--alerta {
+	border-left-color: #b34700;
+}
+
+.cartao p:last-child {
+	margin-bottom: 0;
+}

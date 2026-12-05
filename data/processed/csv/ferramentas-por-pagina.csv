@@ -1,0 +1,11 @@
+﻿Página;Grupo;Lighthouse: mediana;Lighthouse: reprovadas;Lighthouse: reprovadas WCAG 2.1 A/AA;axe-core: regras;axe-core: elementos;axe-core: inconclusivas;WAVE: errors;WAVE: contrast errors;WAVE: alerts;axe DevTools: issues;axe DevTools: regras
+Demonstração W3C (não acessível);principal;50;7;5;5;44;1;37;2;35;46;6
+Demonstração W3C (acessível);principal;91;2;0;0;0;1;0;0;7;0;0
+Protótipo não acessível – Início;principal;61;4;3;3;6;1;3;3;3;6;3
+Protótipo não acessível – Sobre;complementar;61;4;3;3;6;1;3;3;4;10;4
+Protótipo não acessível – Dados;complementar;78;4;3;2;4;1;1;3;4;6;3
+Protótipo não acessível – Contato;complementar;59;5;4;4;8;1;4;3;4;10;5
+Protótipo acessível – Início;principal;100;0;0;0;0;0;0;0;2;0;0
+Protótipo acessível – Sobre;complementar;100;0;0;0;0;0;0;0;1;0;0
+Protótipo acessível – Dados;complementar;100;0;0;0;0;0;0;0;1;0;0
+Protótipo acessível – Contato;complementar;100;0;0;0;0;0;0;0;1;0;0

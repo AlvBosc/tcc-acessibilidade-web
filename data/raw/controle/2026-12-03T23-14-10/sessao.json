@@ -1,0 +1,150 @@
+{
+	"sessao": "2026-12-03T23-14-10",
+	"ferramenta": "controle-playwright",
+	"modo": "Confirmação técnica das falhas e correções. Não é verificação manual.",
+	"dataHora": "2026-12-04T02:14:30.928Z",
+	"ambiente": {
+		"sistema": "Windows_NT 10.0.26200",
+		"node": "v24.18.0",
+		"viewport": {
+			"width": 1350,
+			"height": 940
+		},
+		"hashPrototipos": "05e7438907832ff68bca6acb1aa7a708c08b5177b54d7eb68f26a99d3990dda5"
+	},
+	"falhas": {
+		"F1": "confirmada",
+		"F2": "confirmada",
+		"F3": "confirmada",
+		"F4": "confirmada",
+		"F5": "confirmada",
+		"F6": "confirmada",
+		"F7": "confirmada",
+		"F8": "confirmada",
+		"F9": "confirmada",
+		"F10": "confirmada",
+		"F11": "confirmada"
+	},
+	"testes": [
+		{
+			"titulo": "F1 em index: texto alternativo",
+			"aprovado": true
+		},
+		{
+			"titulo": "F1 em sobre: texto alternativo",
+			"aprovado": true
+		},
+		{
+			"titulo": "F2 em index: idioma",
+			"aprovado": true
+		},
+		{
+			"titulo": "F3 em index: contraste",
+			"aprovado": true
+		},
+		{
+			"titulo": "F5 e F6 em index: teclado e foco visível",
+			"aprovado": true
+		},
+		{
+			"titulo": "F7 em index: títulos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F9 em index: ignorar blocos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F2 em sobre: idioma",
+			"aprovado": true
+		},
+		{
+			"titulo": "F3 em sobre: contraste",
+			"aprovado": true
+		},
+		{
+			"titulo": "F5 e F6 em sobre: teclado e foco visível",
+			"aprovado": true
+		},
+		{
+			"titulo": "F7 em sobre: títulos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F9 em sobre: ignorar blocos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F2 em dados: idioma",
+			"aprovado": true
+		},
+		{
+			"titulo": "F3 em dados: contraste",
+			"aprovado": true
+		},
+		{
+			"titulo": "F5 e F6 em dados: teclado e foco visível",
+			"aprovado": true
+		},
+		{
+			"titulo": "F7 em dados: títulos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F9 em dados: ignorar blocos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F2 em contato: idioma",
+			"aprovado": true
+		},
+		{
+			"titulo": "F3 em contato: contraste",
+			"aprovado": true
+		},
+		{
+			"titulo": "F5 e F6 em contato: teclado e foco visível",
+			"aprovado": true
+		},
+		{
+			"titulo": "F7 em contato: títulos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F9 em contato: ignorar blocos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F4: nome acessível dos campos",
+			"aprovado": true
+		},
+		{
+			"titulo": "F5: Enter em um campo não envia o formulário da versão não acessível",
+			"aprovado": true
+		},
+		{
+			"titulo": "F5: a versão acessível envia o formulário com Enter",
+			"aprovado": true
+		},
+		{
+			"titulo": "F5: a versão acessível envia o formulário com Space",
+			"aprovado": true
+		},
+		{
+			"titulo": "F8 em index: propósito dos links",
+			"aprovado": true
+		},
+		{
+			"titulo": "F8 em sobre: propósito dos links",
+			"aprovado": true
+		},
+		{
+			"titulo": "F10: cabeçalhos da tabela",
+			"aprovado": true
+		},
+		{
+			"titulo": "F11: mensagens de status",
+			"aprovado": true
+		}
+	]
+}

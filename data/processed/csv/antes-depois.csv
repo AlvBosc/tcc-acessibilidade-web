@@ -1,0 +1,71 @@
+﻿Par;Grupo;Ferramenta;Métrica;Não acessível;Acessível;Variação ou redução
+Demonstração W3C;principal;Lighthouse;Pontuação (mediana);50;91;41 pontos
+Demonstração W3C;principal;Lighthouse;Auditorias reprovadas;7;2;71,4%
+Demonstração W3C;principal;Lighthouse;Auditorias reprovadas (WCAG 2.1 A/AA);5;0;100,0%
+Demonstração W3C;principal;Lighthouse;Elementos afetados;47;3;93,6%
+Demonstração W3C;principal;axe-core;Regras violadas;5;0;100,0%
+Demonstração W3C;principal;axe-core;Elementos afetados;44;0;100,0%
+Demonstração W3C;principal;axe-core;Regras inconclusivas (incomplete);1;1;0,0%
+Demonstração W3C;principal;WAVE;Errors;37;0;100,0%
+Demonstração W3C;principal;WAVE;Contrast Errors;2;0;100,0%
+Demonstração W3C;principal;WAVE;Alerts;35;7;80,0%
+Demonstração W3C;principal;axe DevTools;Total Issues;46;0;100,0%
+Demonstração W3C;principal;axe DevTools;Regras violadas;6;0;100,0%
+Demonstração W3C;principal;axe DevTools;Issues de regras convencionais;44;0;100,0%
+Demonstração W3C;principal;axe DevTools;Issues de regras avançadas (IA);2;0;100,0%
+Protótipo – Início;principal;Lighthouse;Pontuação (mediana);61;100;39 pontos
+Protótipo – Início;principal;Lighthouse;Auditorias reprovadas;4;0;100,0%
+Protótipo – Início;principal;Lighthouse;Auditorias reprovadas (WCAG 2.1 A/AA);3;0;100,0%
+Protótipo – Início;principal;Lighthouse;Elementos afetados;7;0;100,0%
+Protótipo – Início;principal;axe-core;Regras violadas;3;0;100,0%
+Protótipo – Início;principal;axe-core;Elementos afetados;6;0;100,0%
+Protótipo – Início;principal;axe-core;Regras inconclusivas (incomplete);1;0;100,0%
+Protótipo – Início;principal;WAVE;Errors;3;0;100,0%
+Protótipo – Início;principal;WAVE;Contrast Errors;3;0;100,0%
+Protótipo – Início;principal;WAVE;Alerts;3;2;33,3%
+Protótipo – Início;principal;axe DevTools;Total Issues;6;0;100,0%
+Protótipo – Início;principal;axe DevTools;Regras violadas;3;0;100,0%
+Protótipo – Início;principal;axe DevTools;Issues de regras convencionais;6;0;100,0%
+Protótipo – Início;principal;axe DevTools;Issues de regras avançadas (IA);0;0;Não aplicável
+Protótipo – Sobre;complementar;Lighthouse;Pontuação (mediana);61;100;39 pontos
+Protótipo – Sobre;complementar;Lighthouse;Auditorias reprovadas;4;0;100,0%
+Protótipo – Sobre;complementar;Lighthouse;Auditorias reprovadas (WCAG 2.1 A/AA);3;0;100,0%
+Protótipo – Sobre;complementar;Lighthouse;Elementos afetados;7;0;100,0%
+Protótipo – Sobre;complementar;axe-core;Regras violadas;3;0;100,0%
+Protótipo – Sobre;complementar;axe-core;Elementos afetados;6;0;100,0%
+Protótipo – Sobre;complementar;axe-core;Regras inconclusivas (incomplete);1;0;100,0%
+Protótipo – Sobre;complementar;WAVE;Errors;3;0;100,0%
+Protótipo – Sobre;complementar;WAVE;Contrast Errors;3;0;100,0%
+Protótipo – Sobre;complementar;WAVE;Alerts;4;1;75,0%
+Protótipo – Sobre;complementar;axe DevTools;Total Issues;10;0;100,0%
+Protótipo – Sobre;complementar;axe DevTools;Regras violadas;4;0;100,0%
+Protótipo – Sobre;complementar;axe DevTools;Issues de regras convencionais;6;0;100,0%
+Protótipo – Sobre;complementar;axe DevTools;Issues de regras avançadas (IA);4;0;100,0%
+Protótipo – Dados;complementar;Lighthouse;Pontuação (mediana);78;100;22 pontos
+Protótipo – Dados;complementar;Lighthouse;Auditorias reprovadas;4;0;100,0%
+Protótipo – Dados;complementar;Lighthouse;Auditorias reprovadas (WCAG 2.1 A/AA);3;0;100,0%
+Protótipo – Dados;complementar;Lighthouse;Elementos afetados;6;0;100,0%
+Protótipo – Dados;complementar;axe-core;Regras violadas;2;0;100,0%
+Protótipo – Dados;complementar;axe-core;Elementos afetados;4;0;100,0%
+Protótipo – Dados;complementar;axe-core;Regras inconclusivas (incomplete);1;0;100,0%
+Protótipo – Dados;complementar;WAVE;Errors;1;0;100,0%
+Protótipo – Dados;complementar;WAVE;Contrast Errors;3;0;100,0%
+Protótipo – Dados;complementar;WAVE;Alerts;4;1;75,0%
+Protótipo – Dados;complementar;axe DevTools;Total Issues;6;0;100,0%
+Protótipo – Dados;complementar;axe DevTools;Regras violadas;3;0;100,0%
+Protótipo – Dados;complementar;axe DevTools;Issues de regras convencionais;4;0;100,0%
+Protótipo – Dados;complementar;axe DevTools;Issues de regras avançadas (IA);2;0;100,0%
+Protótipo – Contato;complementar;Lighthouse;Pontuação (mediana);59;100;41 pontos
+Protótipo – Contato;complementar;Lighthouse;Auditorias reprovadas;5;0;100,0%
+Protótipo – Contato;complementar;Lighthouse;Auditorias reprovadas (WCAG 2.1 A/AA);4;0;100,0%
+Protótipo – Contato;complementar;Lighthouse;Elementos afetados;9;0;100,0%
+Protótipo – Contato;complementar;axe-core;Regras violadas;4;0;100,0%
+Protótipo – Contato;complementar;axe-core;Elementos afetados;8;0;100,0%
+Protótipo – Contato;complementar;axe-core;Regras inconclusivas (incomplete);1;0;100,0%
+Protótipo – Contato;complementar;WAVE;Errors;4;0;100,0%
+Protótipo – Contato;complementar;WAVE;Contrast Errors;3;0;100,0%
+Protótipo – Contato;complementar;WAVE;Alerts;4;1;75,0%
+Protótipo – Contato;complementar;axe DevTools;Total Issues;10;0;100,0%
+Protótipo – Contato;complementar;axe DevTools;Regras violadas;5;0;100,0%
+Protótipo – Contato;complementar;axe DevTools;Issues de regras convencionais;8;0;100,0%
+Protótipo – Contato;complementar;axe DevTools;Issues de regras avançadas (IA);2;0;100,0%

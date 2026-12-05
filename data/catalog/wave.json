@@ -1,0 +1,381 @@
+{
+	"fonte": "WebAIM, documentação da API do WAVE (https://wave.webaim.org/api/docs), consultada em 4 de dezembro de 2026.",
+	"observacao": "Os critérios não aparecem nas capturas. Eles vêm da documentação pública da ferramenta, e só estão listados os tipos encontrados na coleta.",
+	"tipos": {
+		"Language missing or invalid": {
+			"categoria": "errors",
+			"criterios": [
+				"3.1.1"
+			]
+		},
+		"Linked image missing alternative text": {
+			"categoria": "errors",
+			"criterios": [
+				"1.1.1",
+				"2.4.4"
+			]
+		},
+		"Missing alternative text": {
+			"categoria": "errors",
+			"criterios": [
+				"1.1.1"
+			]
+		},
+		"Missing form label": {
+			"categoria": "errors",
+			"criterios": [
+				"1.1.1",
+				"1.3.1",
+				"2.4.6",
+				"3.3.2"
+			]
+		},
+		"Spacer image missing alternative text": {
+			"categoria": "errors",
+			"criterios": [
+				"1.1.1"
+			]
+		},
+		"Very low contrast": {
+			"categoria": "contrastErrors",
+			"criterios": [
+				"1.4.3"
+			]
+		},
+		"Device dependent event handler": {
+			"categoria": "alerts",
+			"criterios": [
+				"2.1.1"
+			]
+		},
+		"JavaScript jump menu": {
+			"categoria": "alerts",
+			"criterios": [
+				"2.1.1",
+				"3.2.2"
+			]
+		},
+		"Layout table": {
+			"categoria": "alerts",
+			"criterios": [
+				"1.3.1",
+				"1.3.2"
+			]
+		},
+		"Long alternative text": {
+			"categoria": "alerts",
+			"criterios": [
+				"1.1.1"
+			]
+		},
+		"No heading structure": {
+			"categoria": "alerts",
+			"criterios": [
+				"1.3.1",
+				"2.4.6"
+			]
+		},
+		"No page regions": {
+			"categoria": "alerts",
+			"criterios": [
+				"1.3.1",
+				"2.4.1"
+			]
+		},
+		"Noscript element": {
+			"categoria": "alerts",
+			"criterios": []
+		},
+		"Possible heading": {
+			"categoria": "alerts",
+			"criterios": [
+				"1.3.1",
+				"2.4.1",
+				"2.4.6"
+			]
+		},
+		"Redundant link": {
+			"categoria": "alerts",
+			"criterios": [
+				"2.4.4"
+			]
+		},
+		"Select missing label": {
+			"categoria": "alerts",
+			"criterios": [
+				"1.3.1",
+				"2.4.6",
+				"3.3.2"
+			]
+		},
+		"Suspicious alternative text": {
+			"categoria": "alerts",
+			"criterios": [
+				"1.1.1"
+			]
+		},
+		"Suspicious link text": {
+			"categoria": "alerts",
+			"criterios": [
+				"2.4.4"
+			]
+		},
+		"Very small text": {
+			"categoria": "alerts",
+			"criterios": []
+		},
+		"Alternative text": {
+			"categoria": "features",
+			"criterios": [
+				"1.1.1"
+			]
+		},
+		"Form label": {
+			"categoria": "features",
+			"criterios": [
+				"1.1.1",
+				"1.3.1",
+				"2.4.6"
+			]
+		},
+		"Language": {
+			"categoria": "features",
+			"criterios": [
+				"3.1.2"
+			]
+		},
+		"Linked image with alternative text": {
+			"categoria": "features",
+			"criterios": [
+				"1.1.1",
+				"2.4.4"
+			]
+		},
+		"Null or empty alternative text": {
+			"categoria": "features",
+			"criterios": [
+				"1.1.1"
+			]
+		},
+		"Skip link": {
+			"categoria": "features",
+			"criterios": [
+				"2.4.1"
+			]
+		},
+		"Skip link target": {
+			"categoria": "features",
+			"criterios": [
+				"2.4.1"
+			]
+		},
+		"Column header cell": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1"
+			]
+		},
+		"Data table": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1"
+			]
+		},
+		"Footer": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1",
+				"2.4.1"
+			]
+		},
+		"Header": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1",
+				"2.4.1"
+			]
+		},
+		"Heading level 1": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1",
+				"2.4.1",
+				"2.4.6"
+			]
+		},
+		"Heading level 2": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1",
+				"2.4.1",
+				"2.4.6"
+			]
+		},
+		"Heading level 3": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1",
+				"2.4.1",
+				"2.4.6"
+			]
+		},
+		"Main content": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1",
+				"2.4.1"
+			]
+		},
+		"Navigation": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1",
+				"2.4.1"
+			]
+		},
+		"Row header cell": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1"
+			]
+		},
+		"Table caption": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1"
+			]
+		},
+		"Unordered list": {
+			"categoria": "structuralElements",
+			"criterios": [
+				"1.3.1"
+			]
+		},
+		"ARIA": {
+			"categoria": "aria",
+			"criterios": [
+				"4.1.2"
+			]
+		},
+		"ARIA description": {
+			"categoria": "aria",
+			"criterios": [
+				"1.3.1",
+				"4.1.2"
+			]
+		},
+		"ARIA label": {
+			"categoria": "aria",
+			"criterios": [
+				"1.1.1",
+				"1.3.1",
+				"2.4.6",
+				"4.1.2",
+				"2.5.3"
+			]
+		},
+		"ARIA tabindex": {
+			"categoria": "aria",
+			"criterios": [
+				"2.1.1"
+			]
+		}
+	},
+	"falhas": [
+		{
+			"falha": "F1",
+			"erros": [
+				"Missing alternative text"
+			],
+			"alertas": [],
+			"situacao": "Detecção completa",
+			"justificativa": "Quantidade de erros igual à de imagens informativas sem texto alternativo."
+		},
+		{
+			"falha": "F2",
+			"erros": [
+				"Language missing or invalid"
+			],
+			"alertas": [],
+			"situacao": "Detecção completa",
+			"justificativa": "Um erro em cada uma das quatro páginas."
+		},
+		{
+			"falha": "F3",
+			"erros": [
+				"Very low contrast"
+			],
+			"alertas": [],
+			"situacao": "Detecção completa",
+			"justificativa": "Três erros de contraste em cada página, a mesma quantidade de textos catalogados."
+		},
+		{
+			"falha": "F4",
+			"erros": [
+				"Missing form label"
+			],
+			"alertas": [
+				"Select missing label"
+			],
+			"situacao": "Três erros e um alerta",
+			"justificativa": "Três campos apontados como erro e um, o campo de seleção, só como alerta. Alertas não contam como detecção."
+		},
+		{
+			"falha": "F5",
+			"erros": [],
+			"alertas": [],
+			"situacao": "Não sinalizada",
+			"justificativa": "Nenhum item sobre acesso por teclado."
+		},
+		{
+			"falha": "F6",
+			"erros": [],
+			"alertas": [],
+			"situacao": "Não sinalizada",
+			"justificativa": "Nenhum item sobre a indicação visual do foco."
+		},
+		{
+			"falha": "F7",
+			"erros": [],
+			"alertas": [
+				"No heading structure"
+			],
+			"situacao": "Alerta geral de estrutura de títulos",
+			"justificativa": "O alerta é geral, um por página, e não identifica os títulos visuais."
+		},
+		{
+			"falha": "F8",
+			"erros": [],
+			"alertas": [
+				"Redundant link"
+			],
+			"situacao": "Apontamento inconclusivo",
+			"justificativa": "O alerta indica links vizinhos com o mesmo destino, e não propósito insuficiente. Ele também aparece na versão acessível."
+		},
+		{
+			"falha": "F9",
+			"erros": [],
+			"alertas": [
+				"No page regions"
+			],
+			"situacao": "Apontamento inconclusivo",
+			"justificativa": "A ausência de regiões não comprova a ausência de um mecanismo para ignorar blocos."
+		},
+		{
+			"falha": "F10",
+			"erros": [],
+			"alertas": [
+				"Layout table"
+			],
+			"situacao": "Alerta associado a evidência estrutural complementar",
+			"justificativa": "A tabela de dados foi tratada como tabela de layout. Na versão acessível, o WAVE reconheceu a tabela de dados, a legenda e os cabeçalhos."
+		},
+		{
+			"falha": "F11",
+			"erros": [],
+			"alertas": [],
+			"situacao": "Não sinalizada",
+			"justificativa": "Auditoria estática. A mensagem só aparece depois do envio do formulário."
+		}
+	]
+}

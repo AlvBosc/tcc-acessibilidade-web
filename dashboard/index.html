@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Resultados | Avaliação de Acessibilidade Web</title>
+		<link rel="icon" href="../prototypes/shared/images/logo.svg" type="image/svg+xml">
+		<link rel="stylesheet" href="css/dashboard.css">
+		<script type="module" src="js/app.js"></script>
+	</head>
+	<body>
+		<a class="pular" href="#conteudo">
+			Ir para o conteúdo principal
+		</a>
+		<header class="cabecalho">
+			<div class="cabecalho__conteudo">
+				<p class="cabecalho__titulo">
+					Avaliação de acessibilidade em aplicações web
+				</p>
+				<p class="cabecalho__apoio">
+					Resultados do TCC, obtidos com Lighthouse, axe-core, axe DevTools e WAVE
+				</p>
+			</div>
+			<nav class="menu" aria-label="Seções do dashboard">
+				<ul id="menu" class="menu__lista"></ul>
+			</nav>
+		</header>
+		<main id="conteudo" tabindex="-1">
+			<p>
+				Carregando os resultados…
+			</p>
+			<noscript>
+				<p>
+					O dashboard precisa de JavaScript para ler os arquivos de resultados.
+				</p>
+			</noscript>
+		</main>
+		<footer class="rodape">
+			<p>
+				Zero erros ou uma pontuação alta não comprovam conformidade com a WCAG.
+			</p>
+		</footer>
+	</body>
+</html>

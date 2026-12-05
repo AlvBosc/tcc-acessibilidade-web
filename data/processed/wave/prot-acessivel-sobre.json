@@ -1,0 +1,112 @@
+{
+	"pagina": "prot-acessivel-sobre",
+	"resumo": {
+		"errors": 0,
+		"contrastErrors": 0,
+		"alerts": 1,
+		"features": 4,
+		"structuralElements": 11,
+		"aria": 6
+	},
+	"aimScore": 10,
+	"detalhes": {
+		"errors": [],
+		"contrastErrors": [],
+		"alerts": [
+			{
+				"tipo": "Redundant link",
+				"quantidade": 1
+			}
+		],
+		"features": [
+			{
+				"tipo": "Alternative text",
+				"quantidade": 2
+			},
+			{
+				"tipo": "Null or empty alternative text",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Language",
+				"quantidade": 1
+			}
+		],
+		"structuralElements": [
+			{
+				"tipo": "Heading level 1",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Heading level 2",
+				"quantidade": 2
+			},
+			{
+				"tipo": "Heading level 3",
+				"quantidade": 3
+			},
+			{
+				"tipo": "Unordered list",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Header",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Navigation",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Main content",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Footer",
+				"quantidade": 1
+			}
+		],
+		"aria": [
+			{
+				"tipo": "ARIA",
+				"quantidade": 1
+			},
+			{
+				"tipo": "ARIA label",
+				"quantidade": 4
+			},
+			{
+				"tipo": "ARIA tabindex",
+				"quantidade": 1
+			}
+		]
+	},
+	"data": "2026-12-04",
+	"semDetalhamento": [],
+	"capturas": [
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-sobre-print-1.png",
+			"conteudo": "Resumo e AIM Score",
+			"gravadoEm": "2026-12-04T04:32:31Z",
+			"sha256": "7c40ee09db4f51233c76334e882fe2e4795196762dc6b0f2d6e69443bc091c13"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-sobre-print-2.png",
+			"conteudo": "Alerts e Features",
+			"gravadoEm": "2026-12-04T04:33:01Z",
+			"sha256": "dfb223aa2913ed14d6b31a6f19e4ed51a5e70a814d1f8e753cdb00f5eabb1023"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-sobre-print-3.png",
+			"conteudo": "Structural Elements",
+			"gravadoEm": "2026-12-04T04:33:26Z",
+			"sha256": "bc033e3982b6da53a44b736c5c43715f7e6878c74acb779aa22bf0ad632e5358"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-acessivel-sobre-print-4.png",
+			"conteudo": "ARIA",
+			"gravadoEm": "2026-12-04T04:33:51Z",
+			"sha256": "0d85f0a0c8a2da64f7b5dd6fdb1891d32acb99fcedd659c1c3d93d8ce67463bc"
+		}
+	]
+}

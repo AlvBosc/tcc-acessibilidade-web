@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210" role="img" aria-label="Ocorrências no axe DevTools: páginas principais. Quantidade de ocorrências (Total Issues), com regras convencionais e avançadas. Demonstração W3C: Versão não acessível, 46; Versão acessível, 0. Protótipo – Início: Versão não acessível, 6; Versão acessível, 0." font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2d3d">
+<rect width="760" height="210" fill="#ffffff"/>
+<text x="0" y="20" font-size="17" font-weight="700" fill="#16324f">Ocorrências no axe DevTools: páginas principais</text>
+<text x="0" y="42" fill="#51616f">Quantidade de ocorrências (Total Issues), com regras convencionais e avançadas</text>
+<rect x="240" y="57" width="12" height="12" rx="3" fill="#c2571a"/>
+<text x="258" y="68">Versão não acessível</text>
+<rect x="430" y="57" width="12" height="12" rx="3" fill="#2a6fb5"/>
+<text x="448" y="68">Versão acessível</text>
+<text x="228" y="110" text-anchor="end">Demonstração W3C</text>
+<path fill="#c2571a" d="M240 86h426q4 0 4 4v10q0 4 -4 4h-426z"><title>Demonstração W3C, Versão não acessível: 46</title></path>
+<text x="678" y="100">46</text>
+
+<text x="248" y="120">0</text>
+<text x="228" y="170" text-anchor="end">Protótipo – Início</text>
+<path fill="#c2571a" d="M240 146h52q4 0 4 4v10q0 4 -4 4h-52z"><title>Protótipo – Início, Versão não acessível: 6</title></path>
+<text x="304" y="160">6</text>
+
+<text x="248" y="180">0</text>
+<path d="M240 80V198" stroke="#8fa0b0"/>
+</svg>

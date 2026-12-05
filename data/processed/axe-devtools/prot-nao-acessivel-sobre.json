@@ -1,0 +1,861 @@
+{
+	"url": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+	"extensionVersion": "4.141.0",
+	"axeVersion": "4.13.0",
+	"standard": "WCAG 2.1 AA",
+	"testingStartDate": "2026-12-04T01:26:34.020Z",
+	"testingEndDate": "2026-12-04T01:26:34.020Z",
+	"bestPracticesEnabled": false,
+	"experimentalEnabled": false,
+	"issueSummary": {
+		"critical": 2,
+		"serious": 8,
+		"moderate": 0,
+		"minor": 0,
+		"bestPractices": 0,
+		"needsReview": 0
+	},
+	"remainingTestingSummary": {
+		"run": false
+	},
+	"igtSummary": [],
+	"failedRules": [
+		{
+			"name": "color-contrast",
+			"count": 3,
+			"mode": "automated"
+		},
+		{
+			"name": "html-has-lang",
+			"count": 1,
+			"mode": "automated"
+		},
+		{
+			"name": "image-alt",
+			"count": 2,
+			"mode": "automated"
+		},
+		{
+			"name": "advanced/heading-markup",
+			"count": 4,
+			"mode": "automated"
+		}
+	],
+	"needsReview": [],
+	"source": {
+		"productName": "axe-devtools-html",
+		"productVersion": "4.141.0",
+		"productComponentName": "extension-chrome"
+	},
+	"testDetails": {
+		"testId": "",
+		"testName": "",
+		"axeVersion": "4.13.0",
+		"engine": "axe-core",
+		"standard": "WCAG 2.1 AA",
+		"createdBy": "[removido]",
+		"startDate": "2026-12-04T01:26:34.020Z",
+		"endDate": "2026-12-04T01:26:34.020Z",
+		"bestPracticesEnabled": false,
+		"experimentalEnabled": false,
+		"integrationTestId": null
+	},
+	"allIssues": [
+		{
+			"issueId": null,
+			"ruleId": "color-contrast",
+			"description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+			"help": "Elements must meet minimum color contrast ratio thresholds",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".texto-apoio"
+			],
+			"summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.31 (foreground color: #93a3b3, background color: #edf3f9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+			"source": "<p class=\"paragrafo texto-apoio\">\\n\t\t\t\t\t\tInformações institucionais de caráter fictício.\\n\t\t\t\t\t</p>",
+			"tags": [
+				"cat.color",
+				"wcag2aa",
+				"wcag143",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.4.3",
+				"ACT",
+				"RGAAv4",
+				"RGAA-3.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"7adaca6e324722b6c84ab0e0731ea8cb86921c27661a10c8d831db3fff2af6ff"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "color-contrast",
+						"data": {
+							"fgColor": "#93a3b3",
+							"bgColor": "#edf3f9",
+							"contrastRatio": 2.31,
+							"fontSize": "12.0pt (16px)",
+							"fontWeight": "normal",
+							"messageKey": null,
+							"expectedContrastRatio": "4.5:1"
+						},
+						"impact": "serious",
+						"message": "Element has insufficient color contrast of 2.31 (foreground color: #93a3b3, background color: #edf3f9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+						"relatedNodes": [
+							{
+								"html": "<div class=\"secao secao--destaque\">",
+								"target": [
+									".secao--destaque.secao:nth-child(1)"
+								],
+								"advanced": {
+									"visibleBoundingRect": {
+										"x": 0,
+										"y": 84,
+										"width": 872,
+										"height": 240.78125
+									},
+									"clippingRect": {
+										"x": 0,
+										"y": 0,
+										"width": 887,
+										"height": 1125
+									},
+									"windowCoordinate": {
+										"x": 0,
+										"y": 0
+									}
+								}
+							}
+						]
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": [
+				{
+					"selector": [
+						".secao--destaque.secao:nth-child(1)"
+					],
+					"source": "<div class=\"secao secao--destaque\">"
+				}
+			]
+		},
+		{
+			"issueId": null,
+			"ruleId": "color-contrast",
+			"description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+			"help": "Elements must meet minimum color contrast ratio thresholds",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".rodape__texto:nth-child(1)"
+			],
+			"summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.05 (foreground color: #5f7d9b, background color: #16324f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+			"source": "<p class=\"rodape__texto\">\\n\t\t\t\t\tCentral Cidadã Vale Claro: instituição fictícia, criada para fins acadêmicos.\\n\t\t\t\t</p>",
+			"tags": [
+				"cat.color",
+				"wcag2aa",
+				"wcag143",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.4.3",
+				"ACT",
+				"RGAAv4",
+				"RGAA-3.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"ee3b9e1d10e705335726340de710c21df762cd037e630b4bd0f51ff23bd7c558"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "color-contrast",
+						"data": {
+							"fgColor": "#5f7d9b",
+							"bgColor": "#16324f",
+							"contrastRatio": 3.05,
+							"fontSize": "12.0pt (16px)",
+							"fontWeight": "normal",
+							"messageKey": null,
+							"expectedContrastRatio": "4.5:1"
+						},
+						"impact": "serious",
+						"message": "Element has insufficient color contrast of 3.05 (foreground color: #5f7d9b, background color: #16324f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+						"relatedNodes": [
+							{
+								"html": "<div class=\"rodape\">",
+								"target": [
+									".rodape"
+								],
+								"advanced": {
+									"visibleBoundingRect": {
+										"x": 0,
+										"y": 1006.75,
+										"width": 872,
+										"height": 118.25
+									},
+									"clippingRect": {
+										"x": 0,
+										"y": 0,
+										"width": 887,
+										"height": 1125
+									},
+									"windowCoordinate": {
+										"x": 0,
+										"y": 0
+									}
+								}
+							}
+						]
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": [
+				{
+					"selector": [
+						".rodape"
+					],
+					"source": "<div class=\"rodape\">"
+				}
+			]
+		},
+		{
+			"issueId": null,
+			"ruleId": "color-contrast",
+			"description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+			"help": "Elements must meet minimum color contrast ratio thresholds",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".rodape__texto:nth-child(2)"
+			],
+			"summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.05 (foreground color: #5f7d9b, background color: #16324f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+			"source": "<p class=\"rodape__texto\">\\n\t\t\t\t\tNenhum serviço ou dado apresentado neste site é real.\\n\t\t\t\t</p>",
+			"tags": [
+				"cat.color",
+				"wcag2aa",
+				"wcag143",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.4.3",
+				"ACT",
+				"RGAAv4",
+				"RGAA-3.2.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"d7bf6a77bd3999e4ae66b963908fab66a14da4445d292f8cce4c27f93b67e7ea"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "color-contrast",
+						"data": {
+							"fgColor": "#5f7d9b",
+							"bgColor": "#16324f",
+							"contrastRatio": 3.05,
+							"fontSize": "12.0pt (16px)",
+							"fontWeight": "normal",
+							"messageKey": null,
+							"expectedContrastRatio": "4.5:1"
+						},
+						"impact": "serious",
+						"message": "Element has insufficient color contrast of 3.05 (foreground color: #5f7d9b, background color: #16324f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+						"relatedNodes": [
+							{
+								"html": "<div class=\"rodape\">",
+								"target": [
+									".rodape"
+								],
+								"advanced": {
+									"visibleBoundingRect": {
+										"x": 0,
+										"y": 1006.75,
+										"width": 872,
+										"height": 118.25
+									},
+									"clippingRect": {
+										"x": 0,
+										"y": 0,
+										"width": 887,
+										"height": 1125
+									},
+									"windowCoordinate": {
+										"x": 0,
+										"y": 0
+									}
+								}
+							}
+						]
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": [
+				{
+					"selector": [
+						".rodape"
+					],
+					"source": "<div class=\"rodape\">"
+				}
+			]
+		},
+		{
+			"issueId": null,
+			"ruleId": "html-has-lang",
+			"description": "Ensure every HTML document has a lang attribute",
+			"help": "<html> element must have a lang attribute",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=AxeChrome&lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"html"
+			],
+			"summary": "Fix any of the following:\\n  The <html> element does not have a lang attribute",
+			"source": "<html>",
+			"tags": [
+				"cat.language",
+				"wcag2a",
+				"wcag311",
+				"TTv5",
+				"TT11.a",
+				"EN-301-549",
+				"EN-9.3.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-8.3.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"21c2afdbf603d599dd86cc1c255db7ff929870f63d13cf6c5885582259e89e92"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-lang",
+						"data": {
+							"messageKey": "noLang"
+						},
+						"impact": "serious",
+						"message": "The <html> element does not have a lang attribute",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				".secao:nth-child(2) > .container > .colunas > .ilustracao[width=\"640\"][height=\"400\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img class=\"ilustracao\" src=\"../shared/images/sala-espera.svg\" width=\"640\" height=\"400\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"ef3d396725bd4cfff10b817e2df47c2ba05dd686f6b290207b208d4c8032d0c1"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "image-alt",
+			"description": "Ensure <img> elements have alternative text or a role of none or presentation",
+			"help": "Images must have alternative text",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=AxeChrome&lang=en",
+			"impact": "critical",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": false,
+			"selector": [
+				"img[src$=\"reuniao.svg\"]"
+			],
+			"summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+			"source": "<img class=\"ilustracao\" src=\"../shared/images/reuniao.svg\" width=\"640\" height=\"400\">",
+			"tags": [
+				"cat.text-alternatives",
+				"wcag2a",
+				"wcag111",
+				"section508",
+				"section508.22.a",
+				"TTv5",
+				"TT7.a",
+				"TT7.b",
+				"EN-301-549",
+				"EN-9.1.1.1",
+				"ACT",
+				"RGAAv4",
+				"RGAA-1.1.1"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"13a96e0090a17377de7474eda5dad90da944686b3d3294017dbc60317d56088b"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "has-alt",
+						"data": null,
+						"impact": "critical",
+						"message": "Element does not have an alt attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-label",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-label attribute does not exist or is empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "aria-labelledby",
+						"data": null,
+						"impact": "critical",
+						"message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+						"relatedNodes": []
+					},
+					{
+						"id": "non-empty-title",
+						"data": {
+							"messageKey": "noAttr"
+						},
+						"impact": "critical",
+						"message": "Element has no title attribute",
+						"relatedNodes": []
+					},
+					{
+						"id": "presentational-role",
+						"data": null,
+						"impact": "critical",
+						"message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+						"relatedNodes": []
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "advanced/heading-markup",
+			"description": "Ensure each heading is marked up as a heading element or with a heading role",
+			"help": "Headings must use heading markup",
+			"helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/heading-markup?lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": true,
+			"selector": [
+				".titulo-1"
+			],
+			"summary": "Fix any of the following:\\n  Change the element to a heading or add role=\"heading\" and aria-level (confidence: 96%)",
+			"source": "<div class=\"titulo-1\">\\n\t\t\t\t\t\tSobre a Central Cidadã\\n\t\t\t\t\t</div>",
+			"tags": [
+				"cat.semantics",
+				"wcag2aa",
+				"wcag131",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.3.1",
+				"RGAAv4",
+				"RGAA-9.1.3",
+				"advanced",
+				"non-deterministic",
+				"AI"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"060de87c662bd59baf5c89afd7010ecdf06cfea9c6f7a5f99fada88943a5c564",
+				"10609faea02e07370d8ba2df89e0cf56fc5f1cd5209ddfc317d0dba3125b1762"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "advanced/heading-markup",
+						"data": {
+							"iou": 0.6881827864757614,
+							"modelConfidence": 0.987170398235321,
+							"confidencePercentage": 96,
+							"roles": []
+						},
+						"message": "Change the element to a heading or add role=\"heading\" and aria-level (confidence: 96%)",
+						"impact": "serious"
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "advanced/heading-markup",
+			"description": "Ensure each heading is marked up as a heading element or with a heading role",
+			"help": "Headings must use heading markup",
+			"helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/heading-markup?lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": true,
+			"selector": [
+				".secao:nth-child(2) > .container > .colunas > div > .titulo-2"
+			],
+			"summary": "Fix any of the following:\\n  Change the element to a heading or add role=\"heading\" and aria-level (confidence: 94%)",
+			"source": "<div class=\"titulo-2\">\\n\t\t\t\t\t\t\t\tNossa história\\n\t\t\t\t\t\t\t</div>",
+			"tags": [
+				"cat.semantics",
+				"wcag2aa",
+				"wcag131",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.3.1",
+				"RGAAv4",
+				"RGAA-9.1.3",
+				"advanced",
+				"non-deterministic",
+				"AI"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"941663b72f941fa5dd25f3f41b319dd92e50cc398b57ab1fed34a5b1dfa67d72",
+				"4d586e76ae9edef54796325fe3631af6fa369a9b06e20ba51c7afbfa8ec93239"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "advanced/heading-markup",
+						"data": {
+							"iou": 0.7445853658536585,
+							"modelConfidence": 0.9806097149848938,
+							"confidencePercentage": 94,
+							"roles": []
+						},
+						"message": "Change the element to a heading or add role=\"heading\" and aria-level (confidence: 94%)",
+						"impact": "serious"
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "advanced/heading-markup",
+			"description": "Ensure each heading is marked up as a heading element or with a heading role",
+			"help": "Headings must use heading markup",
+			"helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/heading-markup?lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": true,
+			"selector": [
+				".secao:nth-child(2) > .container > .colunas > div > .titulo-3"
+			],
+			"summary": "Fix any of the following:\\n  Change the element to a heading or add role=\"heading\" and aria-level (confidence: 88%)",
+			"source": "<div class=\"titulo-3\">\\n\t\t\t\t\t\t\t\tAmpliação da unidade\\n\t\t\t\t\t\t\t</div>",
+			"tags": [
+				"cat.semantics",
+				"wcag2aa",
+				"wcag131",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.3.1",
+				"RGAAv4",
+				"RGAA-9.1.3",
+				"advanced",
+				"non-deterministic",
+				"AI"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"4edbc29d320ee544757b3bb96836ca2f5c22067c3d60641ef6b3a0ece8b117ec",
+				"8634171de52950ade3fd1763efc67315048b18812badff953200146cbcda5857"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "advanced/heading-markup",
+						"data": {
+							"iou": 0.7247654960840776,
+							"modelConfidence": 0.9593682885169983,
+							"confidencePercentage": 88,
+							"roles": []
+						},
+						"message": "Change the element to a heading or add role=\"heading\" and aria-level (confidence: 88%)",
+						"impact": "serious"
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		},
+		{
+			"issueId": null,
+			"ruleId": "advanced/heading-markup",
+			"description": "Ensure each heading is marked up as a heading element or with a heading role",
+			"help": "Headings must use heading markup",
+			"helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/heading-markup?lang=en",
+			"impact": "serious",
+			"needsReview": false,
+			"isManual": false,
+			"isAdvanced": true,
+			"selector": [
+				".secao--destaque.secao:nth-child(3) > .container > .colunas > div > .titulo-2"
+			],
+			"summary": "Fix any of the following:\\n  Change the element to a heading or add role=\"heading\" and aria-level (confidence: 89%)",
+			"source": "<div class=\"titulo-2\">\\n\t\t\t\t\t\t\t\tComo trabalhamos\\n\t\t\t\t\t\t\t</div>",
+			"tags": [
+				"cat.semantics",
+				"wcag2aa",
+				"wcag131",
+				"TTv5",
+				"TT13.c",
+				"EN-301-549",
+				"EN-9.1.3.1",
+				"RGAAv4",
+				"RGAA-9.1.3",
+				"advanced",
+				"non-deterministic",
+				"AI"
+			],
+			"igt": "",
+			"shareURL": null,
+			"createdAt": "2026-12-04T01:26:34.020Z",
+			"isExperimental": false,
+			"foundBy": "[removido]",
+			"integrationUrl": null,
+			"isIgnored": false,
+			"ignoreReason": null,
+			"ignoreNotes": null,
+			"fingerprints": [
+				"17d9a579747249fd8c0942fb16e550a72c5a69e4ae2b6f68bab9b241b339321f",
+				"7908382152be6d9e3d6db43660562fff3ce7884bbe70149fda79d7fa47c45044"
+			],
+			"remediation": {
+				"any": [
+					{
+						"id": "advanced/heading-markup",
+						"data": {
+							"iou": 0.6173871285658225,
+							"modelConfidence": 0.9649220705032349,
+							"confidencePercentage": 89,
+							"roles": []
+						},
+						"message": "Change the element to a heading or add role=\"heading\" and aria-level (confidence: 89%)",
+						"impact": "serious"
+					}
+				],
+				"all": [],
+				"none": []
+			},
+			"testUrl": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"axeVersion": "4.13.0",
+			"testPageTitle": "Sobre | Central Cidadã Vale Claro",
+			"screenshotURL": "[removido]",
+			"relatedNodes": []
+		}
+	]
+}

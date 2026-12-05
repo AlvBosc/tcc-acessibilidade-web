@@ -1,0 +1,48 @@
+# Dependências e saídas de teste
+node_modules/
+test-results/
+playwright-report/
+dist/
+.tmp/
+
+# Documento acadêmico sem autorização de publicação
+*.pdf
+*.doc
+*.docx
+*.odt
+*.rtf
+
+# Arquivos temporários do Office, do sistema e de ferramentas
+*.log
+*.tmp
+*.bak
+.claude/
+.vscode/
+.idea/
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Relatórios originais do axe DevTools: contêm o e-mail da conta usada na extensão.
+# As cópias sem dados pessoais estão em data/processed/axe-devtools.
+reports/axe/devtools/*.json
+
+# Componentes retirados na versão 2.0.0 e versões anteriores das planilhas
+historico/
+
+# Textos do TCC ainda não publicados e documentos internos
+/academic/
+/CLAUDE.md
+/TASKS.md
+/ENTREGA.md
+
+# Segredos (o projeto não usa nenhum; proteção preventiva)
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+.npmrc
+credentials*.json

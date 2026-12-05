@@ -1,0 +1,25 @@
+﻿Conjunto;Medida;Não acessível;Acessível;Diferença;Redução
+Protótipo (4 páginas por versão);Errors + Contrast Errors;23;0;-23;100,0%
+Protótipo (4 páginas por versão);Errors;11;0;-11;100,0%
+Protótipo (4 páginas por versão);Contrast Errors;12;0;-12;100,0%
+Protótipo (4 páginas por versão);Alerts;15;5;-10;66,7%
+Protótipo (4 páginas por versão);Features;4;16;12;Não se aplica
+Protótipo (4 páginas por versão);Structural Elements;0;47;47;Não se aplica
+Protótipo (4 páginas por versão);ARIA;0;27;27;Não se aplica
+Protótipo (4 páginas por versão);AIM Score (média);6,625;10,0;3,375;Não se aplica
+Demonstração W3C (1 página por versão);Errors + Contrast Errors;39;0;-39;100,0%
+Demonstração W3C (1 página por versão);Errors;37;0;-37;100,0%
+Demonstração W3C (1 página por versão);Contrast Errors;2;0;-2;100,0%
+Demonstração W3C (1 página por versão);Alerts;35;7;-28;80,0%
+Demonstração W3C (1 página por versão);Features;5;17;12;Não se aplica
+Demonstração W3C (1 página por versão);Structural Elements;3;14;11;Não se aplica
+Demonstração W3C (1 página por versão);ARIA;0;0;0;Não se aplica
+Demonstração W3C (1 página por versão);AIM Score (média);3,2;9,8;6,6;Não se aplica
+Todas (5 páginas por versão);Errors + Contrast Errors;62;0;-62;100,0%
+Todas (5 páginas por versão);Errors;48;0;-48;100,0%
+Todas (5 páginas por versão);Contrast Errors;14;0;-14;100,0%
+Todas (5 páginas por versão);Alerts;50;12;-38;76,0%
+Todas (5 páginas por versão);Features;9;33;24;Não se aplica
+Todas (5 páginas por versão);Structural Elements;3;61;58;Não se aplica
+Todas (5 páginas por versão);ARIA;0;27;27;Não se aplica
+Todas (5 páginas por versão);AIM Score (média);5,94;9,96;4,02;Não se aplica

@@ -1,0 +1,1082 @@
+{
+	"sessao": "2026-12-03T22-19-06",
+	"ferramenta": "axe DevTools",
+	"modo": "Extensão do Chrome operada pelo pesquisador. Os relatórios foram exportados por ela e importados sem nova análise.",
+	"configuracao": {
+		"padrao": "WCAG 2.1 AA",
+		"boasPraticas": false,
+		"regrasExperimentais": false
+	},
+	"fuso": "As datas dos relatórios estão em UTC. A identificação da sessão e as tabelas usam o horário de Brasília.",
+	"importadoEm": "2026-12-04T02:58:41.621Z",
+	"ambiente": {
+		"hashPrototipos": "05e7438907832ff68bca6acb1aa7a708c08b5177b54d7eb68f26a99d3990dda5"
+	},
+	"execucoes": [
+		{
+			"pagina": "bad-antes",
+			"execucao": 1,
+			"url": "https://www.w3.org/WAI/demos/bad/before/home.html?utm_source=chatgpt.com",
+			"dataHora": "2026-12-04T01:52:17.030Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/bad-antes.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-w3c-nao-acessivel.json",
+				"sha256": "ad85304420dd75dc73af4e15042cd36ddb9fcaf0331122b5c0afe4ed657b774d"
+			},
+			"captura": true,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {},
+				"itens": [
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": "tr[height=\"25px\"]:nth-child(2) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"] > font[color=\"#41545D\"][size=\"2\"] > b",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": "tr[height=\"25px\"]:nth-child(7) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"] > font[color=\"#41545D\"][size=\"2\"] > b",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "html-has-lang",
+						"tipo": "violations",
+						"seletor": "html",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "pagina"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"border_left_top.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"border_top.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"border_right_top.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"border_left.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"top_logo_next_end.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"top_weather.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"top_logo_next_start.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"mark.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "td[colspan=\"5\"][background=\"./img/marker2_w.gif\"][width=\"780px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "td[width=\"155px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[width=\"1\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[name=\"nav_home\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "tr[height=\"1px\"]:nth-child(3) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"nav_news.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "tr[height=\"1px\"]:nth-child(5) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[name=\"nav_facts\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "tr[height=\"1px\"]:nth-child(7) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"nav_survey.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "tr[height=\"1px\"]:nth-child(9) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "td[width=\"20px\"]:nth-child(2) > img[src$=\"blank_5x5.gif\"][height=\"5px\"][width=\"20px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": ".newsheadline:nth-child(1) > img[src$=\"headline_middle.gif\"][width=\"23\"][height=\"24\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": ".newsheadline:nth-child(2) > img[src$=\"headline_middle.gif\"][width=\"23\"][height=\"24\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": ".newsheadline:nth-child(3) > img[src$=\"headline_middle.gif\"][width=\"23\"][height=\"24\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "td[width=\"20px\"]:nth-child(4) > img[src$=\"blank_5x5.gif\"][height=\"5px\"][width=\"20px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"marker2_t.gif\"][height=\"30px\"][width=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "td[width=\"151px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"teaser_right1.jpg\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "td[background=\"./img/marker2_w.gif\"][width=\"150px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"teaser_right2.jpg\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"border_right.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"border_bottom_left.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"border_bottom.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"border_bottom_right.gif\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "link-name",
+						"tipo": "violations",
+						"seletor": "#home > a[onfocus=\"blur();\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "link-name",
+						"tipo": "violations",
+						"seletor": "#news > a[onfocus=\"blur();\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "link-name",
+						"tipo": "violations",
+						"seletor": "#tickets > a[onfocus=\"blur();\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "link-name",
+						"tipo": "violations",
+						"seletor": "#survey > a[onfocus=\"blur();\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "link-name",
+						"tipo": "violations",
+						"seletor": ".story:nth-child(1) > span > a[href$=\"news.html\"][onfocus=\"blur();\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "link-name",
+						"tipo": "violations",
+						"seletor": ".story:nth-child(2) > span > a[href$=\"news.html\"][onfocus=\"blur();\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "link-name",
+						"tipo": "violations",
+						"seletor": ".story:nth-child(3) > span > a[href$=\"news.html\"][onfocus=\"blur();\"]",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "select-name",
+						"tipo": "violations",
+						"seletor": "select",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".headline",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".subheadline",
+						"localizado": true,
+						"falhas": [],
+						"regiao": "demonstracao"
+					}
+				]
+			}
+		},
+		{
+			"pagina": "bad-depois",
+			"execucao": 1,
+			"url": "https://www.w3.org/WAI/demos/bad/after/home.html?utm_source=chatgpt.com",
+			"dataHora": "2026-12-04T02:01:41.092Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/bad-depois.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-w3c-accesivel.json",
+				"sha256": "52858af071e3d0267a7215c8213a666be2bb46814a4b2610f98090cccdd5ea62"
+			},
+			"captura": null,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {},
+				"itens": []
+			}
+		},
+		{
+			"pagina": "prot-nao-acessivel-index",
+			"execucao": 1,
+			"url": "http://127.0.0.1:4173/prototypes/non-accessible/index.html",
+			"dataHora": "2026-12-04T01:19:06.143Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-nao-acessivel-index.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-nao-acessivel-inicio.json",
+				"sha256": "1fa8a7244dda33987cbeed23b21f10ac40f8195a300330a57881664a6ba78f34"
+			},
+			"captura": false,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {
+					"F1": 2,
+					"F2": 1,
+					"F3": 3,
+					"F5": 2,
+					"F6": 6,
+					"F7": 5,
+					"F8": 2,
+					"F9": 1
+				},
+				"itens": [
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".texto-apoio",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(1)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(2)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "html-has-lang",
+						"tipo": "violations",
+						"seletor": "html",
+						"localizado": true,
+						"falhas": [
+							"F2",
+							"F9"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": ".secao--destaque.secao:nth-child(1) > .container > .colunas > .ilustracao[width=\"640\"][height=\"400\"]",
+						"localizado": true,
+						"falhas": [
+							"F1"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"entrada.svg\"]",
+						"localizado": true,
+						"falhas": [
+							"F1"
+						],
+						"regiao": null
+					}
+				]
+			}
+		},
+		{
+			"pagina": "prot-nao-acessivel-sobre",
+			"execucao": 1,
+			"url": "http://127.0.0.1:4173/prototypes/non-accessible/sobre.html",
+			"dataHora": "2026-12-04T01:26:34.020Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-nao-acessivel-sobre.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-nao-acessivel-sobre.json",
+				"sha256": "cb0af2b74e434379f2121428339c4884d182e5585b01f8728c8149d4c50a24d0"
+			},
+			"captura": true,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {
+					"F1": 2,
+					"F2": 1,
+					"F3": 3,
+					"F5": 1,
+					"F6": 5,
+					"F7": 6,
+					"F8": 1,
+					"F9": 1
+				},
+				"itens": [
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".texto-apoio",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(1)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(2)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "html-has-lang",
+						"tipo": "violations",
+						"seletor": "html",
+						"localizado": true,
+						"falhas": [
+							"F2",
+							"F9"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": ".secao:nth-child(2) > .container > .colunas > .ilustracao[width=\"640\"][height=\"400\"]",
+						"localizado": true,
+						"falhas": [
+							"F1"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"reuniao.svg\"]",
+						"localizado": true,
+						"falhas": [
+							"F1"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".titulo-1",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".secao:nth-child(2) > .container > .colunas > div > .titulo-2",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".secao:nth-child(2) > .container > .colunas > div > .titulo-3",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".secao--destaque.secao:nth-child(3) > .container > .colunas > div > .titulo-2",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					}
+				]
+			}
+		},
+		{
+			"pagina": "prot-nao-acessivel-dados",
+			"execucao": 1,
+			"url": "http://127.0.0.1:4173/prototypes/non-accessible/dados.html",
+			"dataHora": "2026-12-04T01:28:43.823Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-nao-acessivel-dados.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-nao-acessivel-dados.json",
+				"sha256": "43d0817fd16ac90ce190a91934bd5cbaa43a38f7551e1fd9c063798424d1fc5b"
+			},
+			"captura": true,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {
+					"F2": 1,
+					"F3": 3,
+					"F5": 1,
+					"F6": 4,
+					"F7": 2,
+					"F9": 1,
+					"F10": 1
+				},
+				"itens": [
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".texto-apoio",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(1)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(2)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "html-has-lang",
+						"tipo": "violations",
+						"seletor": "html",
+						"localizado": true,
+						"falhas": [
+							"F2",
+							"F9"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".titulo-1",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".titulo-2",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					}
+				]
+			}
+		},
+		{
+			"pagina": "prot-nao-acessivel-contato",
+			"execucao": 1,
+			"url": "http://127.0.0.1:4173/prototypes/non-accessible/contato.html",
+			"dataHora": "2026-12-04T01:30:37.074Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-nao-acessivel-contato.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-nao-acessivel-contato.json",
+				"sha256": "b6f74eae2091528d48c508d8428310c8f971aca8c72a9ea4df4d0625a70e491d"
+			},
+			"captura": true,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {
+					"F2": 1,
+					"F3": 3,
+					"F4": 4,
+					"F5": 2,
+					"F6": 4,
+					"F7": 2,
+					"F9": 1,
+					"F11": 1
+				},
+				"itens": [
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".texto-apoio",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(1)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(2)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "html-has-lang",
+						"tipo": "violations",
+						"seletor": "html",
+						"localizado": true,
+						"falhas": [
+							"F2",
+							"F9"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "label",
+						"tipo": "violations",
+						"seletor": "#nome",
+						"localizado": true,
+						"falhas": [
+							"F4"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "label",
+						"tipo": "violations",
+						"seletor": "#email",
+						"localizado": true,
+						"falhas": [
+							"F4"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "label",
+						"tipo": "violations",
+						"seletor": "#mensagem",
+						"localizado": true,
+						"falhas": [
+							"F4"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "select-name",
+						"tipo": "violations",
+						"seletor": "#assunto",
+						"localizado": true,
+						"falhas": [
+							"F4"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".titulo-1",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".titulo-2",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					}
+				]
+			}
+		},
+		{
+			"pagina": "prot-acessivel-index",
+			"execucao": 1,
+			"url": "http://127.0.0.1:4173/prototypes/accessible/",
+			"dataHora": "2026-12-04T01:32:25.720Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-acessivel-index.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-acessivel-inicio.json",
+				"sha256": "808f3673df0ba131bef6adf639d544911d124f08d5d9887162ac4232f5a7f4ad"
+			},
+			"captura": null,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {},
+				"itens": []
+			}
+		},
+		{
+			"pagina": "prot-acessivel-sobre",
+			"execucao": 1,
+			"url": "http://127.0.0.1:4173/prototypes/accessible/sobre.html",
+			"dataHora": "2026-12-04T01:45:44.078Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-acessivel-sobre.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-acessivel-sobre.json",
+				"sha256": "3bfac285038de369cbc997fc3a2384ffdd140c95265f95edbfaa899997d05c2c"
+			},
+			"captura": null,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {},
+				"itens": []
+			}
+		},
+		{
+			"pagina": "prot-acessivel-dados",
+			"execucao": 1,
+			"url": "http://127.0.0.1:4173/prototypes/accessible/dados.html",
+			"dataHora": "2026-12-04T01:47:05.061Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-acessivel-dados.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-acessivel-dados.json",
+				"sha256": "c931e3ac69b06e8a20e99985e8c6296110eb888b7a9a3416be14f20d3970a221"
+			},
+			"captura": null,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {},
+				"itens": []
+			}
+		},
+		{
+			"pagina": "prot-acessivel-contato",
+			"execucao": 1,
+			"url": "http://127.0.0.1:4173/prototypes/accessible/contato.html",
+			"dataHora": "2026-12-04T01:48:26.356Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-acessivel-contato.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-acessivel-contato.json",
+				"sha256": "a6bbd30403e8732fc578bac811cf49b324fdee6a55beb0a8c369ab163fbcaff6"
+			},
+			"captura": null,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {},
+				"itens": []
+			}
+		}
+	],
+	"retestes": [
+		{
+			"pagina": "prot-nao-acessivel-index",
+			"execucao": 2,
+			"url": "http://127.0.0.1:4173/prototypes/non-accessible/index.html",
+			"dataHora": "2026-12-04T02:54:07.675Z",
+			"versaoFerramenta": "4.141.0",
+			"versaoMotor": "4.13.0",
+			"arquivoJson": "data/processed/axe-devtools/prot-nao-acessivel-index-reteste.json",
+			"original": {
+				"arquivo": "reports/axe/devtools/axe-devtools-prototipo-nao-acessivel-reteste.json",
+				"sha256": "71f74177aac1a415069a7bf83c0c9dd6432cdc39fc086a52ad281e4a01dafa19"
+			},
+			"captura": true,
+			"valida": true,
+			"motivo": null,
+			"marcacao": {
+				"elementosPorFalha": {
+					"F1": 2,
+					"F2": 1,
+					"F3": 3,
+					"F5": 2,
+					"F6": 6,
+					"F7": 5,
+					"F8": 2,
+					"F9": 1
+				},
+				"itens": [
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".texto-apoio",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(1)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "color-contrast",
+						"tipo": "violations",
+						"seletor": ".rodape__texto:nth-child(2)",
+						"localizado": true,
+						"falhas": [
+							"F3"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "html-has-lang",
+						"tipo": "violations",
+						"seletor": "html",
+						"localizado": true,
+						"falhas": [
+							"F2",
+							"F9"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": ".secao--destaque.secao:nth-child(1) > .container > .colunas > .ilustracao[width=\"640\"][height=\"400\"]",
+						"localizado": true,
+						"falhas": [
+							"F1"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "image-alt",
+						"tipo": "violations",
+						"seletor": "img[src$=\"entrada.svg\"]",
+						"localizado": true,
+						"falhas": [
+							"F1"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".titulo-1",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".container > .titulo-2",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".card:nth-child(1) > .titulo-3",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					},
+					{
+						"regra": "advanced/heading-markup",
+						"tipo": "violations",
+						"seletor": ".card:nth-child(2) > .titulo-3",
+						"localizado": true,
+						"falhas": [
+							"F7"
+						],
+						"regiao": null
+					}
+				]
+			}
+		}
+	]
+}

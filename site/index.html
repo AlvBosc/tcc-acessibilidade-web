@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Avaliação de Acessibilidade em Aplicações Web</title>
+		<link rel="icon" href="../prototypes/shared/images/logo.svg" type="image/svg+xml">
+		<link rel="stylesheet" href="css/site.css">
+	</head>
+	<body>
+		<main>
+			<h1>
+				Avaliação de acessibilidade em aplicações web com ferramentas automáticas
+			</h1>
+			<p>
+				Prova de conceito de um Trabalho de Conclusão de Curso em Análise e Desenvolvimento
+				de Sistemas. O mesmo site fictício foi implementado em duas versões, para comparar
+				o que as ferramentas automáticas conseguem identificar.
+			</p>
+
+			<section class="cartao cartao--alerta" aria-labelledby="titulo-nao-acessivel">
+				<h2 id="titulo-nao-acessivel">
+					Versão não acessível
+				</h2>
+				<p>
+					Contém 11 falhas de acessibilidade inseridas de propósito, para fins acadêmicos.
+					Não deve ser usada como modelo.
+				</p>
+				<p>
+					<a href="../prototypes/non-accessible/index.html">
+						Abrir a versão não acessível
+					</a>
+				</p>
+			</section>
+
+			<section class="cartao" aria-labelledby="titulo-acessivel">
+				<h2 id="titulo-acessivel">
+					Versão acessível
+				</h2>
+				<p>
+					Corrige as 11 falhas com base na WCAG 2.1, níveis A e AA. As correções não
+					equivalem a uma declaração de conformidade integral.
+				</p>
+				<p>
+					<a href="../prototypes/accessible/index.html">
+						Abrir a versão acessível
+					</a>
+				</p>
+			</section>
+
+			<!-- INICIO-DASHBOARD -->
+			<section class="cartao" aria-labelledby="titulo-dashboard">
+				<h2 id="titulo-dashboard">
+					Resultados
+				</h2>
+				<p>
+					Dashboard com os resultados do Lighthouse, do axe-core, do axe DevTools e do WAVE.
+				</p>
+				<p>
+					<a href="../dashboard/index.html">
+						Abrir o dashboard de resultados
+					</a>
+				</p>
+			</section>
+			<!-- FIM-DASHBOARD -->
+
+			<p>
+				A instituição, os serviços e os dados dos protótipos são fictícios. Nenhuma
+				informação digitada é enviada ou armazenada.
+			</p>
+		</main>
+	</body>
+</html>

@@ -1,0 +1,14 @@
+﻿Alerta;Protótipo não acessível;Protótipo acessível;W3C não acessível;W3C acessível;Total;Critérios associados;Falha relacionada;Natureza
+Select missing label;1;0;1;0;2;"1.3.1; 2.4.6; 3.3.2";F4;Apontamento não conclusivo
+Suspicious alternative text;0;0;2;0;2;1.1.1;Nenhuma;Apontamento não conclusivo
+Long alternative text;0;0;1;0;1;1.1.1;Nenhuma;Apontamento não conclusivo
+No page regions;4;0;1;1;6;"1.3.1; 2.4.1";F9;Apontamento não conclusivo
+Possible heading;0;0;1;0;1;"1.3.1; 2.4.1; 2.4.6";Nenhuma;Apontamento não conclusivo
+Suspicious link text;0;0;2;0;2;2.4.4;Nenhuma;Apontamento não conclusivo
+Redundant link;5;5;6;4;20;2.4.4;F8;Apontamento não conclusivo
+Noscript element;0;0;2;1;3;Nenhum;Nenhuma;Apontamento não conclusivo
+Device dependent event handler;0;0;7;0;7;2.1.1;Nenhuma;Apontamento não conclusivo
+JavaScript jump menu;0;0;1;0;1;"2.1.1; 3.2.2";Nenhuma;Apontamento não conclusivo
+Very small text;0;0;1;1;2;Nenhum;Nenhuma;Apontamento não conclusivo
+Layout table;1;0;10;0;11;"1.3.1; 1.3.2";F10;Apontamento não conclusivo
+No heading structure;4;0;0;0;4;"1.3.1; 2.4.6";F7;Apontamento não conclusivo

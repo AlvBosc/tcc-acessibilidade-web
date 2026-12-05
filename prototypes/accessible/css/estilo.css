@@ -1,0 +1,40 @@
+/*
+ * VERSÃO ACESSÍVEL
+ * Correções correspondentes às falhas da versão não acessível.
+ */
+
+/* Correção F3: WCAG 2.1 - Critério 1.4.3 (mínimo de 4,5:1) */
+.texto-apoio {
+	color: #51616f;
+}
+
+.rodape__texto {
+	color: #d6e0ea;
+}
+
+/* Correção F6: WCAG 2.1 - Critério 2.4.7 (foco visível) */
+:focus-visible {
+	outline: 3px solid #b34700;
+	outline-offset: 3px;
+}
+
+/* Correção F9: WCAG 2.1 - Critério 2.4.1 (link para pular o menu) */
+.pular {
+	position: absolute;
+	top: 0.5rem;
+	left: -100rem;
+	z-index: 1;
+	padding: 0.75rem 1.25rem;
+	background: #ffffff;
+	color: #16324f;
+	font-weight: 700;
+}
+
+.pular:focus {
+	left: 0.5rem;
+}
+
+/* O conteúdo principal recebe foco só por script ou pelo link de pular */
+main:focus {
+	outline: none;
+}

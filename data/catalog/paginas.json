@@ -1,0 +1,106 @@
+{
+	"paginas": [
+		{
+			"id": "bad-antes",
+			"nome": "Demonstração W3C (não acessível)",
+			"grupo": "principal",
+			"origem": "w3c-bad",
+			"versao": "nao-acessivel",
+			"url": "https://www.w3.org/WAI/demos/bad/before/home.html",
+			"relatorioOficial": "https://www.w3.org/WAI/demos/bad/before/reports/home.html"
+		},
+		{
+			"id": "bad-depois",
+			"nome": "Demonstração W3C (acessível)",
+			"grupo": "principal",
+			"origem": "w3c-bad",
+			"versao": "acessivel",
+			"url": "https://www.w3.org/WAI/demos/bad/after/home.html",
+			"relatorioOficial": "https://www.w3.org/WAI/demos/bad/after/reports/home.html"
+		},
+		{
+			"id": "prot-nao-acessivel-index",
+			"nome": "Protótipo não acessível – Início",
+			"grupo": "principal",
+			"origem": "prototipo",
+			"versao": "nao-acessivel",
+			"pagina": "index",
+			"caminho": "prototypes/non-accessible/index.html"
+		},
+		{
+			"id": "prot-nao-acessivel-sobre",
+			"nome": "Protótipo não acessível – Sobre",
+			"grupo": "complementar",
+			"origem": "prototipo",
+			"versao": "nao-acessivel",
+			"pagina": "sobre",
+			"caminho": "prototypes/non-accessible/sobre.html"
+		},
+		{
+			"id": "prot-nao-acessivel-dados",
+			"nome": "Protótipo não acessível – Dados",
+			"grupo": "complementar",
+			"origem": "prototipo",
+			"versao": "nao-acessivel",
+			"pagina": "dados",
+			"caminho": "prototypes/non-accessible/dados.html"
+		},
+		{
+			"id": "prot-nao-acessivel-contato",
+			"nome": "Protótipo não acessível – Contato",
+			"grupo": "complementar",
+			"origem": "prototipo",
+			"versao": "nao-acessivel",
+			"pagina": "contato",
+			"caminho": "prototypes/non-accessible/contato.html"
+		},
+		{
+			"id": "prot-acessivel-index",
+			"nome": "Protótipo acessível – Início",
+			"grupo": "principal",
+			"origem": "prototipo",
+			"versao": "acessivel",
+			"pagina": "index",
+			"caminho": "prototypes/accessible/index.html"
+		},
+		{
+			"id": "prot-acessivel-sobre",
+			"nome": "Protótipo acessível – Sobre",
+			"grupo": "complementar",
+			"origem": "prototipo",
+			"versao": "acessivel",
+			"pagina": "sobre",
+			"caminho": "prototypes/accessible/sobre.html"
+		},
+		{
+			"id": "prot-acessivel-dados",
+			"nome": "Protótipo acessível – Dados",
+			"grupo": "complementar",
+			"origem": "prototipo",
+			"versao": "acessivel",
+			"pagina": "dados",
+			"caminho": "prototypes/accessible/dados.html"
+		},
+		{
+			"id": "prot-acessivel-contato",
+			"nome": "Protótipo acessível – Contato",
+			"grupo": "complementar",
+			"origem": "prototipo",
+			"versao": "acessivel",
+			"pagina": "contato",
+			"caminho": "prototypes/accessible/contato.html"
+		}
+	],
+	"indisponiveis": [
+		{
+			"id": "govbr-acessivel",
+			"nome": "gov.br – exemplo acessível",
+			"url": "https://www.gov.br/gestaodeconteudo/pt-br/modelo-de-capa/exemplo-de-pagina-acessivel"
+		},
+		{
+			"id": "govbr-nao-acessivel",
+			"nome": "gov.br – exemplo não acessível",
+			"url": "https://www.gov.br/gestaodeconteudo/pt-br/modelo-de-capa/exemplo-de-pagina-nao-acessivel"
+		}
+	]
+}

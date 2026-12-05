@@ -1,0 +1,8 @@
+﻿Conjunto;Páginas;Errors;Contrast Errors;Alerts;Features;Structural Elements;ARIA;AIM Score (média)
+Protótipo não acessível;4;11;12;15;4;0;0;6,625
+Protótipo acessível;4;0;0;5;16;47;27;10,0
+Demonstração W3C não acessível;1;37;2;35;5;3;0;3,2
+Demonstração W3C acessível;1;0;0;7;17;14;0;9,8
+Cinco páginas não acessíveis;5;48;14;50;9;3;0;5,94
+Cinco páginas acessíveis;5;0;0;12;33;61;27;9,96
+Total das dez páginas;10;48;14;62;42;64;27;7,95

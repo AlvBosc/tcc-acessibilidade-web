@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+	<rect width="640" height="400" fill="#e4ecf4"/>
+	<!-- Quadro branco com gráfico de barras -->
+	<rect x="220" y="30" width="200" height="104" rx="6" fill="#ffffff" stroke="#8fa6bc" stroke-width="5"/>
+	<path d="M258 114V88M298 114V70M338 114V80M378 114V52" stroke="#1d4f80" stroke-width="18"/>
+	<!-- Três pessoas -->
+	<circle cx="150" cy="170" r="32" fill="#e0ac86"/>
+	<path d="M116 168a34 36 0 0 1 68 0c-20-14-48-14-68 0z" fill="#3b2a20"/>
+	<path d="M90 300c0-60 24-92 60-92s60 32 60 92z" fill="#5c8f6b"/>
+	<circle cx="320" cy="180" r="32" fill="#6f4630"/>
+	<path d="M286 178a34 38 0 0 1 68 0c-20-14-48-14-68 0z" fill="#1c1411"/>
+	<path d="M260 310c0-60 24-92 60-92s60 32 60 92z" fill="#1d4f80"/>
+	<circle cx="490" cy="170" r="32" fill="#c98f68"/>
+	<path d="M456 168a34 36 0 0 1 68 0c-20-14-48-14-68 0z" fill="#8d8d8d"/>
+	<path d="M430 300c0-60 24-92 60-92s60 32 60 92z" fill="#a8643c"/>
+	<!-- Mesa com papéis -->
+	<ellipse cx="320" cy="322" rx="280" ry="56" fill="#7d95ac"/>
+	<path d="M170 304h60l-8 26h-64zM300 318h60v26h-64zM420 304h60l12 26h-64z" fill="#ffffff"/>
+</svg>

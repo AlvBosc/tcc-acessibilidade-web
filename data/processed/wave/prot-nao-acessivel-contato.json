@@ -1,0 +1,72 @@
+{
+	"pagina": "prot-nao-acessivel-contato",
+	"resumo": {
+		"errors": 4,
+		"contrastErrors": 3,
+		"alerts": 4,
+		"features": 1,
+		"structuralElements": 0,
+		"aria": 0
+	},
+	"aimScore": 6.3,
+	"detalhes": {
+		"errors": [
+			{
+				"tipo": "Missing form label",
+				"quantidade": 3
+			},
+			{
+				"tipo": "Language missing or invalid",
+				"quantidade": 1
+			}
+		],
+		"contrastErrors": [
+			{
+				"tipo": "Very low contrast",
+				"quantidade": 3
+			}
+		],
+		"alerts": [
+			{
+				"tipo": "Select missing label",
+				"quantidade": 1
+			},
+			{
+				"tipo": "No heading structure",
+				"quantidade": 1
+			},
+			{
+				"tipo": "No page regions",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Redundant link",
+				"quantidade": 1
+			}
+		],
+		"features": [
+			{
+				"tipo": "Null or empty alternative text",
+				"quantidade": 1
+			}
+		],
+		"structuralElements": [],
+		"aria": []
+	},
+	"data": "2026-12-04",
+	"semDetalhamento": [],
+	"capturas": [
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-nao-acessivel-contato-1.png",
+			"conteudo": "Resumo e AIM Score",
+			"gravadoEm": "2026-12-04T03:51:26Z",
+			"sha256": "c0383a8ba270cad1773dc060e0ce62320785c00b1291bb6637eee6f788ba9986"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-prototipo-nao-acessivel-contato-print-2.png",
+			"conteudo": "Errors, Contrast Errors, Alerts e Features",
+			"gravadoEm": "2026-12-04T03:52:21Z",
+			"sha256": "25ab668a225b39a6b98b9efce425da4512b690e38cdfe27675e32c4849e01f28"
+		}
+	]
+}

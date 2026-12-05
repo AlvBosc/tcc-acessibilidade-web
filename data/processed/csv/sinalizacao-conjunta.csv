@@ -1,0 +1,6 @@
+﻿Grupo;Quantidade;Falhas
+Detecção completa em ao menos uma ferramenta;5;"F1; F2; F3; F4; F10"
+Só detecção parcial;1;F7
+Só alerta ou apontamento inconclusivo;2;"F8; F9"
+Não sinalizada por nenhuma ferramenta;3;"F5; F6; F11"
+Com resultados diferentes entre as ferramentas;5;"F4; F7; F8; F9; F10"

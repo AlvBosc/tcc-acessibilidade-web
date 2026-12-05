@@ -1,0 +1,145 @@
+{
+	"pagina": "bad-antes",
+	"resumo": {
+		"errors": 37,
+		"contrastErrors": 2,
+		"alerts": 35,
+		"features": 5,
+		"structuralElements": 3,
+		"aria": 0
+	},
+	"aimScore": 3.2,
+	"detalhes": {
+		"errors": [
+			{
+				"tipo": "Missing alternative text",
+				"quantidade": 19
+			},
+			{
+				"tipo": "Linked image missing alternative text",
+				"quantidade": 7
+			},
+			{
+				"tipo": "Spacer image missing alternative text",
+				"quantidade": 10
+			},
+			{
+				"tipo": "Language missing or invalid",
+				"quantidade": 1
+			}
+		],
+		"contrastErrors": [
+			{
+				"tipo": "Very low contrast",
+				"quantidade": 2
+			}
+		],
+		"alerts": [
+			{
+				"tipo": "Select missing label",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Suspicious alternative text",
+				"quantidade": 2
+			},
+			{
+				"tipo": "Long alternative text",
+				"quantidade": 1
+			},
+			{
+				"tipo": "No page regions",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Possible heading",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Suspicious link text",
+				"quantidade": 2
+			},
+			{
+				"tipo": "Redundant link",
+				"quantidade": 6
+			},
+			{
+				"tipo": "Noscript element",
+				"quantidade": 2
+			},
+			{
+				"tipo": "Device dependent event handler",
+				"quantidade": 7
+			},
+			{
+				"tipo": "JavaScript jump menu",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Very small text",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Layout table",
+				"quantidade": 10
+			}
+		],
+		"features": [
+			{
+				"tipo": "Alternative text",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Linked image with alternative text",
+				"quantidade": 2
+			},
+			{
+				"tipo": "Skip link",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Skip link target",
+				"quantidade": 1
+			}
+		],
+		"structuralElements": [
+			{
+				"tipo": "Heading level 1",
+				"quantidade": 1
+			},
+			{
+				"tipo": "Unordered list",
+				"quantidade": 2
+			}
+		],
+		"aria": []
+	},
+	"data": "2026-12-04",
+	"semDetalhamento": [],
+	"capturas": [
+		{
+			"arquivo": "reports/wave/screenshots/wave-w3c-nao-acessivel-print-1.png",
+			"conteudo": "Resumo e AIM Score",
+			"gravadoEm": "2026-12-04T05:11:37Z",
+			"sha256": "8f2a0815d30419306a95cf68c3ec6fcd2d15111c1d1aea63af4a907c5a05b7cd"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-w3c-nao-acessivel-print-2.png",
+			"conteudo": "Errors e Contrast Errors",
+			"gravadoEm": "2026-12-04T05:12:57Z",
+			"sha256": "733bd3a61f3b6a08efcdd1bbe11dbd5c5d7532b0d11873d75df28d90009c6b4a"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-w3c-nao-acessivel-print-3.png",
+			"conteudo": "Alerts (parte)",
+			"gravadoEm": "2026-12-04T05:13:43Z",
+			"sha256": "ed05b6f49efa0f5c666af53f2f7e478301028211c4965d2f62fc5f0b609eab4f"
+		},
+		{
+			"arquivo": "reports/wave/screenshots/wave-w3c-nao-acessivel-print-4.png",
+			"conteudo": "Alerts (Layout table), Features e Structural Elements",
+			"gravadoEm": "2026-12-04T05:14:30Z",
+			"sha256": "13893f5d3f146a98b024a7c31f5e0274db4a6052d413b07a44e76f5d0083e7f5"
+		}
+	]
+}

@@ -1,0 +1,11 @@
+﻿Medida;Coleta original (principal);Cenário complementar
+Ocorrências;78;82
+Críticas;42;42
+Sérias;36;40
+Ocorrências convencionais;68;68
+Ocorrências avançadas (IA);10;14
+Regras distintas;7;7
+Ocorrências no protótipo não acessível;32;36
+F7: elementos apontados (detecção parcial);8/15 (53,3%);12/15 (80,0%)
+Cobertura estrita (principal);4/11 (36,4%);4/11 (36,4%)
+Cobertura ampliada (complementar);5/11 (45,5%);5/11 (45,5%)
